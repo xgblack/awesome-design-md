@@ -166,7 +166,7 @@ button {
   overflow: hidden;
 }
 .hero > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 .hero h1 {
@@ -213,11 +213,11 @@ button {
 }
 .pink small,
 .teal small {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.6px;
 }
 label {
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 28px;
 }
 select,
@@ -240,13 +240,13 @@ input {
 .planner-head {
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 14px;
   gap: 15px;
   border-bottom: 1px solid #ddd4c8;
   padding-bottom: 20px;
 }
 .planner-head span {
-  font-size: 10px;
+  font-size: 12px;
   color: #777;
 }
 .planner ol {
@@ -271,7 +271,7 @@ input {
   border: 1px solid #d9d0c1;
   color: #111;
   padding: 5px 9px;
-  font-size: 11px;
+  font-size: 13px;
   min-height: 34px;
   border-radius: 8px;
 }
@@ -290,7 +290,7 @@ input {
   width: 100%;
 }
 .planner form > p {
-  font-size: 12px;
+  font-size: 14px;
   color: #9a2b28;
 }
 .teal {
@@ -349,7 +349,7 @@ input {
   background: #ffb084;
 }
 .cards small {
-  font-size: 10px;
+  font-size: 12px;
 }
 .cards h3 {
   font-size: 29px;
@@ -375,7 +375,7 @@ footer {
   display: flex;
   justify-content: space-between;
   padding: 45px 6%;
-  font-size: 12px;
+  font-size: 14px;
 }
 footer strong {
   font-size: 27px;
@@ -392,7 +392,7 @@ footer strong {
     font-size: 29px;
   }
   header .button {
-    font-size: 11px;
+    font-size: 13px;
     padding: 12px;
     margin-left: auto;
   }
@@ -404,7 +404,7 @@ footer strong {
     letter-spacing: -2px;
   }
   .hero > span {
-    font-size: 8px;
+    font-size: 10px;
     letter-spacing: 0.5px;
   }
   .hero p {
@@ -499,7 +499,7 @@ footer strong {
   margin: 26px 0;
 }
 .field-choices legend {
-  font-size: 12px;
+  font-size: 14px;
 }
 .field-choices label {
   display: flex;
@@ -519,7 +519,7 @@ footer strong {
   border-collapse: collapse;
   width: 100%;
   text-align: left;
-  font-size: 12px;
+  font-size: 14px;
   min-width: 330px;
 }
 .data-scroll {
@@ -550,12 +550,12 @@ footer strong {
   margin-bottom: 6px;
 }
 .planner .source-note {
-  font-size: 11px;
+  font-size: 13px;
   color: #70685b;
   margin-top: 20px;
 }
 #error {
-  font-size: 12px;
+  font-size: 14px;
   margin: 16px 0 0;
 }
 @media (max-width: 800px) {
@@ -569,4 +569,13 @@ footer strong {
   .pink h2 {
     font-size: 39px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

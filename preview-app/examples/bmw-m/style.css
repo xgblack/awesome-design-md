@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -136,12 +136,12 @@ nav {
   gap: 35px;
 }
 nav a {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   text-decoration: none;
 }
 header > span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.1em;
 }
 .hero {
@@ -163,7 +163,7 @@ header > span {
   top: 30%;
 }
 .hero p {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.15em;
 }
 h1 {
@@ -176,7 +176,7 @@ h1 {
   border: 1px solid #ddd;
   display: inline-block;
   padding: 17px 26px;
-  font-size: 10px;
+  font-size: 12px;
   text-decoration: none;
   letter-spacing: 0.1em;
 }
@@ -187,7 +187,7 @@ h1 {
   gap: 35px;
 }
 .technical span {
-  font-size: 11px;
+  font-size: 13px;
   color: #777;
 }
 .technical h2 {
@@ -196,7 +196,7 @@ h1 {
   letter-spacing: 0.1em;
 }
 .technical p {
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
   line-height: 1.8;
 }
@@ -216,7 +216,7 @@ h1 {
   letter-spacing: 1px;
 }
 .story-heading label {
-  font-size: 10px;
+  font-size: 12px;
 }
 select {
   display: block;
@@ -247,7 +247,7 @@ select {
   object-fit: cover;
 }
 .stories article > p:first-of-type {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   margin-top: 22px;
 }
@@ -256,12 +256,12 @@ select {
   font-weight: 300;
 }
 .stories article > p:last-child {
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
   line-height: 1.8;
 }
 #track-status {
-  font-size: 11px;
+  font-size: 13px;
   color: #888;
   margin-top: 30px;
 }
@@ -274,13 +274,13 @@ select {
   font-weight: 700;
 }
 .statement p {
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
 }
 footer {
   padding: 40px 6%;
   border-top: 1px solid #333;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.15em;
 }
 dialog {
@@ -295,7 +295,7 @@ dialog button {
   color: #fff;
   border: 1px solid #666;
   padding: 8px 18px;
-  font-size: 10px;
+  font-size: 12px;
 }
 #viewer-close {
   float: right;
@@ -314,7 +314,7 @@ dialog > div {
   gap: 20px;
 }
 #gallery-caption {
-  font-size: 12px;
+  font-size: 14px;
 }
 @media (max-width: 650px) {
   header {
@@ -328,7 +328,7 @@ dialog > div {
   }
   nav {
     gap: 15px;
-    font-size: 9px;
+    font-size: 11px;
   }
   .hero {
     height: 720px;
@@ -439,7 +439,7 @@ dialog > div {
   left: 6%;
   right: 6%;
   color: #ccc;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.08em;
 }
 .filters {
@@ -475,7 +475,7 @@ dialog > div {
   align-items: center;
 }
 .engineering .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   margin-top: 32px;
 }
@@ -500,11 +500,11 @@ dialog > div {
   border-top: 1px solid #363a3d;
 }
 .engineering dt {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
 }
 .engineering dd {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 300;
   margin: 0;
   color: #aab0b4;
@@ -517,7 +517,7 @@ dialog > div {
   width: 100%;
 }
 .engineering figcaption {
-  font-size: 10px;
+  font-size: 12px;
   color: #aab0b4;
   margin-top: 18px;
 }
@@ -545,7 +545,7 @@ dialog > div {
     line-height: 1.8;
   }
   .hero-deck {
-    font-size: 12px !important;
+    font-size: 14px !important;
   }
   .filters {
     display: grid;
@@ -557,7 +557,7 @@ dialog > div {
     margin: 0;
   }
   .filters select {
-    font-size: 11px;
+    font-size: 13px;
     padding: 10px 8px;
   }
   .engineering {
@@ -587,5 +587,66 @@ dialog > div {
   }
   .engineering h2 {
     font-size: 36px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero {
+  background-position: 68% center;
+}
+.hero > div:first-child {
+  max-width: 760px;
+}
+@media (max-width: 650px) {
+  .hero {
+    background-position: 60% center;
+  }
+}
+
+.stories article:nth-child(2) .photo img {
+  object-fit: cover;
+  object-position: 80% 70%;
+  transform: scale(1.45);
+}
+.photo {
+  overflow: hidden;
+}
+
+@media (max-width: 650px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 110px 24px 34px;
+    gap: 28px;
+  }
+  .hero > div {
+    position: static;
+    order: -1;
+  }
+  .hero > img {
+    height: auto;
+    width: calc(100% + 48px);
+    max-width: calc(100% + 48px);
+    margin: 0 -24px;
+    object-fit: contain;
+    filter: none;
+  }
+  .hero h1 {
+    margin: 24px 0;
+  }
+  .hero > small {
+    position: static;
+    line-height: 1.8;
   }
 }

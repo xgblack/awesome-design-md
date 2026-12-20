@@ -12,7 +12,7 @@ const filter = () => {
     )
     if (!x.hidden) n++
   })
-  $('#filter-status').textContent = n ? `${n} 套概念套件` : '没有适配的演示套件，请清除条件。'
+  $('#filter-status').textContent = n ? `${n} 组产品参考` : '没有适配的演示套件，请清除条件。'
 }
 $('#use').onchange = filter
 $('#connection').onchange = filter
@@ -24,9 +24,9 @@ $('#reset').onclick = () => {
 const selected: string[] = []
 function renderComparison() {
   const data: Record<string, [string, string, string, string]> = {
-    'Edge Eight': ['8 GB', 'Ethernet / USB-C', '开放PCB + 散热器', '固定观察点'],
-    'Field Four': ['4 GB', 'Wi-Fi / USB-C', '双天线被动散热机箱', '移动采集'],
-    'Studio Twelve': ['12 GB', 'Wi-Fi / HDMI', '竖置散热机箱', '展览装置'],
+    'Jetson AGX Orin': ['系统模组', '依载板而定', '系统模组', '固定观察点'],
+    'Jetson Orin NX': ['系统模组', '依载板而定', '紧凑系统模组', '移动采集'],
+    'Jetson Orin Nano': ['开发者套件', '依设备配置而定', '开发者套件', '展览装置'],
   }
   $('#compare-list').replaceChildren(
     ...selected.map((name) => {
@@ -36,7 +36,7 @@ function renderComparison() {
         remove = document.createElement('button')
       h.textContent = name
       dl.className = 'compare-fields'
-      ;['概念内存', '接口', '结构', '部署方向'].forEach((key, i) => {
+      ;['产品形态', '接口', '结构', '部署方向'].forEach((key, i) => {
         const row = document.createElement('div'),
           dt = document.createElement('dt'),
           dd = document.createElement('dd')
@@ -70,7 +70,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-add]').forEach(
         return
       }
       selected.push(name)
-      $('#compare-status').textContent = `已选择 ${selected.length} 套概念套件。`
+      $('#compare-status').textContent = `已选择 ${selected.length} 组产品参考。`
       renderComparison()
     }),
 )

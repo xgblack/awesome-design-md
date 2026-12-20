@@ -92,14 +92,14 @@ header > a {
 nav {
   display: flex;
   gap: 30px;
-  font-size: 12px;
+  font-size: 14px;
   align-items: center;
 }
 nav a {
   text-decoration: none;
 }
 nav span {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--muted);
   letter-spacing: 1px;
 }
@@ -114,7 +114,7 @@ main {
   padding: 70px 0;
 }
 .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1.4px;
   font-weight: 600;
   color: var(--muted);
@@ -136,7 +136,7 @@ h1 {
   background: white;
   color: #111;
   padding: 13px 21px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   border-radius: 8px;
   text-decoration: none;
@@ -197,7 +197,7 @@ h1 {
   position: absolute;
   bottom: 0;
   left: 15%;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.5px;
   color: var(--muted);
 }
@@ -225,7 +225,7 @@ h1 {
 }
 .product-tabs span {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 400;
   margin-top: 8px;
   color: var(--muted);
@@ -259,7 +259,7 @@ h1 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 12px;
+  font-size: 14px;
   margin: 35px 0 15px;
 }
 .library-tools h3 {
@@ -272,7 +272,7 @@ select {
   border: 1px solid #434750;
   padding: 9px;
   border-radius: 6px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .resource {
   width: 100%;
@@ -288,7 +288,7 @@ select {
   font-size: 16px;
 }
 .resource small {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   letter-spacing: 1px;
 }
@@ -313,7 +313,7 @@ select {
   border: 1px solid #666;
   color: white;
   padding: 8px;
-  font-size: 11px;
+  font-size: 13px;
   border-radius: 6px;
 }
 #read-title {
@@ -352,7 +352,7 @@ select {
 footer {
   padding: 28px 5%;
   border-top: 1px solid var(--line);
-  font-size: 10px;
+  font-size: 12px;
   display: flex;
   justify-content: space-between;
   color: var(--muted);
@@ -384,7 +384,7 @@ footer {
     padding: 16px 5px;
   }
   .product-tabs span {
-    font-size: 8px;
+    font-size: 10px;
   }
   .identity {
     padding: 25px 20px;
@@ -398,10 +398,10 @@ footer {
     font-size: 23px;
   }
   .identity .eyebrow {
-    font-size: 8px;
+    font-size: 10px;
   }
   .identity p {
-    font-size: 11px;
+    font-size: 13px;
   }
   .resource {
     grid-template-columns: 75px 1fr 15px;
@@ -410,7 +410,7 @@ footer {
     padding: 23px 5px;
   }
   .resource small {
-    font-size: 8px;
+    font-size: 10px;
   }
   .principles {
     padding: 60px 0;
@@ -436,4 +436,13 @@ footer {
     font-size: clamp(38px, 12vw, 49px);
     overflow-wrap: anywhere;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

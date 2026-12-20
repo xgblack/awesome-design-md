@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -138,7 +138,7 @@ header input {
   font-size: 13px;
 }
 header > span {
-  font-size: 11px;
+  font-size: 13px;
   white-space: nowrap;
 }
 nav {
@@ -181,7 +181,7 @@ main {
   margin: 0 auto 0 0;
 }
 .feed-head label {
-  font-size: 11px;
+  font-size: 13px;
 }
 select {
   border: 1px solid #bbb;
@@ -226,7 +226,7 @@ select {
   margin: 0 0 10px;
 }
 .deal p {
-  font-size: 12px;
+  font-size: 14px;
   color: #6b7784;
   line-height: 1.7;
 }
@@ -275,14 +275,14 @@ select {
   color: white;
   border-radius: 99px;
   padding: 10px 20px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .expiry {
   display: inline-block;
   background: #e7f3e9;
   color: #267830;
   padding: 4px 7px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .expired {
   background: #eee;
@@ -303,23 +303,23 @@ aside h3 {
   margin-top: 35px;
 }
 aside p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.9;
 }
 .tip {
   margin-top: 25px;
   padding: 16px;
   background: #eaf4ed;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 #deal-status {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 footer {
   padding: 35px 5%;
-  font-size: 10px;
+  font-size: 12px;
   color: #6b7784;
 }
 dialog {
@@ -357,7 +357,7 @@ dialog p {
   }
   header > span {
     margin-left: auto;
-    font-size: 10px;
+    font-size: 12px;
   }
   nav {
     padding: 0 20px;
@@ -423,4 +423,13 @@ dialog p {
   .product-photo img {
     height: 180px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

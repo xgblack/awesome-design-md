@@ -1,6 +1,6 @@
 {
-  "title": "BRIK / A little more possible.",
-  "description": "模块化四轮电动厢式车目录与配置；用途、座椅/货架、车色联动，无购车、运输订单或性能承诺。",
+  "title": "Renault 5 / A little more possible.",
+  "description": "以 Renault 5 官方产品影像呈现城市电动车风格，按前侧、后侧与正面视角浏览图片。",
   "status": "ready",
   "features": {
     "moods": ["minimal", "tech"],
@@ -23,9 +23,11 @@
   "interactions": ["filter", "configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "原创虚构品牌与概念产品，非官方页面；操作仅在当前页面内存生效，不提交真实业务。",
-    "本地Manrope为NouvelR替代，保留展示700字重/约0.95行高与正文400。",
-    "三套内装模块、三车色均为原创四轮厢式车分层渲染；旧货运自行车素材保留未使用。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "三张图片为同一黄色 Renault 5 的不同观察角度，不是三个车漆版本，未保留旧虚构厢式车配置。"
   ],
   "references": [
     {
@@ -39,49 +41,19 @@
   ],
   "assets": [
     {
-      "file": "assets/brik-sun-family.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-yellow.webp",
+      "source": "Renault · https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/r5/my26/overview/renault-5-htb-ph1-my26-overview-desktop-003-1.jpg.ximg.largex2.webp/b1581ad1e8.webp · https://www.renault.co.uk/electric-vehicles/r5-e-tech-electric.html",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/brik-sun-studio.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-white.webp",
+      "source": "Renault · https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/r5/my26/overview/renault-5-htb-ph1-my26-overview-desktop-003-2.jpg.ximg.largex2.webp/9185ccadc9.webp · https://www.renault.co.uk/electric-vehicles/r5-e-tech-electric.html",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/brik-sun-cargo.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/brik-chalk-family.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/brik-chalk-studio.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/brik-chalk-cargo.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/brik-blue-family.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/brik-blue-studio.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/brik-blue-cargo.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-blue.webp",
+      "source": "Renault · https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/r5/my26/overview/renault-5-htb-ph1-my26-overview-desktop-003-3.jpg.ximg.largex2.webp/412f1c66a9.webp · https://www.renault.co.uk/electric-vehicles/r5-e-tech-electric.html",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

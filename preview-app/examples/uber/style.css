@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -122,7 +122,7 @@ header nav {
 }
 header > span {
   margin-left: auto;
-  font-size: 12px;
+  font-size: 14px;
 }
 .plan {
   padding: 70px 6%;
@@ -150,7 +150,7 @@ form {
 }
 form label {
   display: block;
-  font-size: 12px;
+  font-size: 14px;
   margin-bottom: 16px;
 }
 select {
@@ -203,7 +203,7 @@ select {
 .map > span {
   display: block;
   padding: 14px;
-  font-size: 11px;
+  font-size: 13px;
 }
 section:not(.plan) {
   padding: 72px 6%;
@@ -249,7 +249,7 @@ footer {
     display: none;
   }
   header > span {
-    font-size: 10px;
+    font-size: 12px;
   }
   .wordmark {
     font-size: 24px;
@@ -316,7 +316,7 @@ select[aria-invalid='true'] {
   margin-top: 20px;
 }
 #route-results > p {
-  font-size: 10px;
+  font-size: 12px;
   color: #666;
   line-height: 1.7;
 }
@@ -351,7 +351,7 @@ select[aria-invalid='true'] {
   margin: 12px 0 7px;
 }
 #route-results small {
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.6;
   color: #555;
 }
@@ -463,4 +463,13 @@ section.neighborhood {
   #route-results button[aria-pressed='true'] {
     padding: 11px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

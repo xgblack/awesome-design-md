@@ -3,92 +3,83 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Quiet One · 独立风格示例</title>
+    <title>HomePod mini · 独立风格示例</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <nav class="global">
-      <b>quiet /</b><a href="#sound">声音</a><a href="#compare">比较</a
+      <b>Apple</b><a href="#sound">声音</a><a href="#compare">比较</a
       ><a href="#accessories">配件</a>
     </nav>
-    <div class="subnav"><strong>Quiet One</strong><button id="compare-open">比较机型</button></div>
+    <div class="subnav">
+      <strong>HomePod mini</strong><button id="compare-open">比较配色</button>
+    </div>
     <main>
       <section class="hero">
         <p class="eyebrow">A LITTLE MORE ROOM FOR SOUND.</p>
-        <h1>听见。整个房间。</h1>
+        <h1 lang="zh-CN">听见。整个房间。</h1>
         <p class="lead">小巧的形体，宽阔的声场。</p>
         <a class="pill" href="#sound">探索声音</a>
         <div class="product">
-          <img id="speaker" src="./assets/speaker-chalk.webp" alt="粉笔白桌面音响原创渲染" />
+          <img id="speaker" src="./assets/official-hero.webp" alt="HomePod mini 官方五色产品影像" />
         </div>
         <div class="swatches" aria-label="音响颜色">
-          <button data-color="chalk" aria-pressed="true">粉笔白</button
-          ><button data-color="night" aria-pressed="false">夜幕黑</button
-          ><button data-color="tide" aria-pressed="false">潮汐蓝</button>
+          <button data-color="chalk" aria-pressed="false">白色</button
+          ><button data-color="night" aria-pressed="false">午夜色</button
+          ><button data-color="tide" aria-pressed="false">蓝色</button>
         </div>
-        <p id="color-name" role="status">粉笔白 · 为你的空间留白</p>
+        <p id="color-name" role="status">五种色彩，一样出色。</p>
       </section>
       <section id="sound" class="sound">
         <span>小空间。大有回响。</span>
         <h2>把每一层，听清楚。</h2>
         <div class="sound-grid">
           <div class="cutaway">
-            <img
-              src="./assets/speaker-exploded.webp"
-              alt="原创音响结构想象：触控顶盖、低频振膜、网孔声腔与底部导音盘分层展示"
-            />
+            <img src="./assets/official-room.webp" alt="Apple 官方家庭音响场景" />
           </div>
-          <p>
-            一枚低频单元与环绕导音结构，在桌面上展开声音。这里展示的是原创产品概念，不是实测音质或认证参数。
-          </p>
+          <p>从一首歌，到一部电影。让音乐走进房间的每一个角落，让每一个日常都有声音相伴。</p>
         </div>
       </section>
       <section id="accessories" class="accessories">
         <h2>你的声音，你的摆法。</h2>
         <div>
           <article>
-            <img
-              src="./assets/desk-stand.webp"
-              alt="银色桌面音响底座，托盘、支柱与椭圆金属基座的原创产品图"
-            />
-            <h3>轻型底座</h3>
-            <p>让声音稍稍离开桌面。</p>
+            <img src="./assets/official-blue.webp" alt="HomePod mini 蓝色编织表面官方特写" />
+            <h3>细节，丝丝入扣。</h3>
+            <p>紧密编织的网状表面，包裹小巧的声音世界。</p>
           </article>
           <article>
-            <img
-              src="./assets/braided-cable.webp"
-              alt="浅灰编织连接线卷成松弛线圈，两端为可见的原创连接器"
-            />
-            <h3>编织连接线</h3>
-            <p>把细节也整理得恰到好处。</p>
+            <img src="./assets/official-room.webp" alt="Apple 官方家庭音响场景影像" />
+            <h3>让声音，连成一片。</h3>
+            <p>探索空间与声音的关系。</p>
           </article>
         </div>
       </section>
       <section id="compare" class="end">
         <h2>为日常，留一点安静。</h2>
         <p>听音乐、听故事，或者只听一场雨。</p>
-        <button id="compare-bottom" class="pill">找到合适的 Quiet</button>
-        <p class="demo-note">原创虚构产品 · 本地演示，无购买或声学性能承诺。</p>
+        <button id="compare-bottom" class="pill">比较 HomePod mini 配色</button>
+        <p class="demo-note">非官方设计示例 · 产品影像 © Apple。本页不提供购买或声学性能承诺。</p>
       </section>
     </main>
     <dialog id="comparison">
       <button id="close">关闭比较</button>
-      <h2>哪一个，属于你的房间？</h2>
+      <h2>哪一种，属于你的房间？</h2>
       <div class="choice">
-        <label><input type="checkbox" value="One" checked />Quiet One</label
-        ><label><input type="checkbox" value="Mini" checked />Quiet Mini</label
-        ><label><input type="checkbox" value="Studio" />Quiet Studio</label>
+        <label><input type="checkbox" value="One" checked />白色</label
+        ><label><input type="checkbox" value="Mini" checked />午夜色</label
+        ><label><input type="checkbox" value="Studio" />蓝色</label>
       </div>
       <p id="compare-msg" role="status">已选择 2 款，最多同时比较 2 款。</p>
       <table>
         <caption>
-          虚构概念参数
+          HomePod mini 配色对照
         </caption>
         <thead>
           <tr>
-            <th>机型</th>
-            <th>高度</th>
-            <th>摆放建议</th>
+            <th>配色</th>
+            <th>表面</th>
+            <th>搭配灵感</th>
           </tr>
         </thead>
         <tbody id="comparison-rows">

@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -115,7 +115,7 @@ button {
   gap: 45px;
   align-items: center;
   justify-content: center;
-  font-size: 12px;
+  font-size: 14px;
 }
 .global a {
   text-decoration: none;
@@ -148,7 +148,7 @@ button {
   font-size: 17px;
 }
 .subnav button {
-  font-size: 12px;
+  font-size: 14px;
   padding: 8px 16px;
 }
 .hero {
@@ -156,7 +156,7 @@ button {
   padding: 70px 24px 48px;
 }
 .eyebrow {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.12em;
 }
 h1 {
@@ -224,7 +224,7 @@ h2 {
 .sound p {
   font-size: 21px;
   line-height: 1.7;
-  color: #ccc;
+  color: #515154;
 }
 .cutaway {
   display: flex;
@@ -318,7 +318,7 @@ th {
 }
 caption {
   text-align: left;
-  font-size: 12px;
+  font-size: 14px;
   padding: 16px 8px;
 }
 @media (max-width: 600px) {
@@ -423,7 +423,72 @@ h1 {
   }
   td,
   th {
-    font-size: 12px;
+    font-size: 14px;
     padding: 12px 6px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero {
+  padding-top: 64px;
+  background: #fff;
+}
+.hero .product {
+  max-width: 1100px;
+  height: 440px;
+  margin-top: 26px;
+  overflow: hidden;
+}
+.hero .product img {
+  object-fit: contain;
+}
+.sound {
+  background: #f5f5f7;
+  color: #1d1d1f;
+  padding-block: 112px;
+}
+.cutaway {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.cutaway img {
+  width: 100%;
+  height: auto;
+}
+.accessories article {
+  background: #f5f5f7;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 24px;
+}
+.accessories article img {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  object-fit: cover;
+}
+@media (max-width: 650px) {
+  .hero {
+    padding-top: 48px;
+  }
+  .hero .product {
+    height: 280px;
+    margin-top: 24px;
+  }
+  .sound {
+    padding-block: 64px;
+  }
+  .accessories article {
+    padding: 16px;
   }
 }

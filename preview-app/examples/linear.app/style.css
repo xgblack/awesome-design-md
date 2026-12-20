@@ -161,7 +161,7 @@ main {
   font-size: 18px;
 }
 .eyebrow {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 1.5px;
   color: #a4a4b3;
 }
@@ -198,7 +198,7 @@ main {
 .rail-foot {
   margin: 100px 10px 12px;
   color: #8c8c9a;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 .rail small {
@@ -247,7 +247,7 @@ main {
 }
 .filters label {
   color: #a5a5b4;
-  font-size: 12px;
+  font-size: 14px;
 }
 select {
   display: block;
@@ -280,11 +280,11 @@ select {
   background: #181921;
 }
 .issue small {
-  font-size: 11px;
+  font-size: 13px;
   color: #9b9cac;
 }
 .issue .status {
-  font-size: 12px;
+  font-size: 14px;
   color: #babaf7;
 }
 .notes {
@@ -338,7 +338,7 @@ footer {
   border-top: 1px solid #24252d;
   padding: 35px 6%;
   color: #a6a7b4;
-  font-size: 12px;
+  font-size: 14px;
 }
 .empty {
   padding: 24px;
@@ -398,4 +398,13 @@ footer {
   .notes article {
     margin-top: 22px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

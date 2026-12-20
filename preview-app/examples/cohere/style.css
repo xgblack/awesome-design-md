@@ -97,7 +97,7 @@ header > a span {
 nav {
   display: flex;
   gap: 28px;
-  font-size: 12px;
+  font-size: 14px;
   align-items: center;
 }
 nav a {
@@ -108,13 +108,13 @@ nav a {
   color: white;
   padding: 12px 20px;
   border-radius: 999px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .intro {
   padding: 75px 6% 45px;
 }
 .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.5px;
   color: var(--dim);
 }
@@ -143,7 +143,7 @@ h1 {
   min-width: 0;
 }
 .search-card > span {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--dim);
   letter-spacing: 1px;
 }
@@ -158,7 +158,7 @@ h2 {
 }
 .search-card label {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   margin-bottom: 11px;
 }
 form {
@@ -176,7 +176,7 @@ input {
   min-width: 0;
   background: none;
   padding: 8px 14px;
-  font-size: 12px;
+  font-size: 14px;
 }
 form button {
   background: var(--green);
@@ -199,10 +199,10 @@ form button {
   border: 1px solid #bfc8bf;
   border-radius: 999px;
   padding: 7px 11px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .search-card > p {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   margin: 25px 0 0;
 }
@@ -235,7 +235,7 @@ figcaption {
 }
 figcaption span {
   display: block;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0;
   margin-top: 12px;
 }
@@ -260,7 +260,7 @@ figcaption span {
   border: 1px solid #adbbae;
   border-radius: 999px;
   padding: 9px 14px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .evidence {
   margin-top: 20px;
@@ -342,12 +342,12 @@ figcaption span {
   align-items: start;
 }
 .archive time {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   padding-top: 6px;
 }
 .tag {
-  font-size: 8px;
+  font-size: 10px;
   background: #f2dcd1;
   color: #633b2d;
   border-radius: 999px;
@@ -360,7 +360,7 @@ figcaption span {
   margin: 0;
 }
 .archive p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
   margin: 0;
 }
@@ -369,7 +369,7 @@ footer {
   padding: 28px 5%;
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 @media (max-width: 650px) {
@@ -386,7 +386,7 @@ footer {
     font-size: 23px;
   }
   .black {
-    font-size: 10px;
+    font-size: 12px;
     padding: 10px 14px;
   }
   .intro {
@@ -397,7 +397,7 @@ footer {
     letter-spacing: -2px;
   }
   .intro > p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .searchroom {
     grid-template-columns: 1fr;
@@ -441,14 +441,14 @@ footer {
   }
   footer {
     gap: 20px;
-    font-size: 9px;
+    font-size: 11px;
     line-height: 1.8;
   }
 }
 
 #domain {
   font: inherit;
-  font-size: 12px;
+  font-size: 14px;
   width: 100%;
   background: transparent;
   border: 0;
@@ -468,4 +468,13 @@ footer {
 #domain:focus-visible {
   outline: 3px solid #7b96d3;
   outline-offset: 4px;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

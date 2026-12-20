@@ -3,8 +3,8 @@ import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) =>
   document.querySelector<T>(selector)!
 import '@fontsource-variable/manrope'
-const documentPrinter = new URL('./assets/document-printer.webp', import.meta.url).href,
-  photoPrinter = new URL('./assets/photo-printer.webp', import.meta.url).href
+const documentPrinter = new URL('./assets/official-deskjet.webp', import.meta.url).href,
+  photoPrinter = new URL('./assets/official-tank.webp', import.meta.url).href
 $('#wizard').onsubmit = (e) => {
   e.preventDefault()
   const kind = $<HTMLSelectElement>('#print-kind').value,
@@ -19,7 +19,7 @@ $('#wizard').onsubmit = (e) => {
   }
   const photo = kind === 'photo'
   $('#recommendation').innerHTML =
-    `<article class="recommended-setup"><img id="recommended-device" src="${photo ? photoPrinter : documentPrinter}" alt="${photo ? 'Colorway 48 照片印制机' : 'Everyday 24 文档打印机'}推荐概念组合"><div><h3>${photo ? 'Colorway 48 / 六色照片印制' : 'Everyday 24 / 黑白文档印制'}</h3><p>${volume === 'large' ? '大容量进纸' : '单张精细进纸'} · ${photo ? '涂层图文纸样本' : '100gsm文档纸样本'}${binding === 'yes' ? ' · 骑马钉装订台' : ''}</p><small>这是虚构器材与纸张组合，不是采购、耗材兼容或性能承诺。</small></div></article>`
+    `<article class="recommended-setup"><img id="recommended-device" src="${photo ? photoPrinter : documentPrinter}" alt="${photo ? 'HP Smart Tank 7602 打印机' : 'HP DeskJet 4255e 文档打印机'}推荐概念组合"><div><h3>${photo ? 'HP Smart Tank 7602 / 图文印制场景' : 'HP DeskJet 4255e / 日常文档场景'}</h3><p>${volume === 'large' ? '多页任务样本' : '少量任务样本'} · ${photo ? '涂层图文纸样本' : '100gsm文档纸样本'}${binding === 'yes' ? ' · 骑马钉装订台' : ''}</p><small>官方产品影像用于视觉参考，纸张与装订组合为演示，不是采购、兼容或性能承诺。</small></div></article>`
 }
 const diagnoses: Record<string, string> = {
   pale: '颜色偏淡：先核对纸张类型 → 查看设备说明中的校准选项 → 再核对耗材状态。不要在运行中拆机。',

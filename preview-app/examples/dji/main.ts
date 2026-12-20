@@ -3,15 +3,15 @@ import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!
 import '@fontsource-variable/source-sans-3'
 const images = {
-  air: new URL('./assets/tern-air.svg', import.meta.url).href,
-  pocket: new URL('./assets/tern-pocket.svg', import.meta.url).href,
+  air: new URL('./assets/official-air.webp', import.meta.url).href,
+  pocket: new URL('./assets/official-pocket.webp', import.meta.url).href,
 }
 const tasks: Record<
   string,
   { name: string; tier: string; desc: string; form: string; mode: string; image: 'air' | 'pocket' }
 > = {
   landscape: {
-    name: 'Tern Air 04',
+    name: 'DJI Mini 4 Pro',
     tier: 'AIR SERIES',
     desc: '广阔视野与稳定云台，为山海旅程保留全景叙事。',
     form: '四旋翼无人机',
@@ -19,7 +19,7 @@ const tasks: Record<
     image: 'air',
   },
   portrait: {
-    name: 'Tern Air 04 · Light',
+    name: 'DJI Mini 4 Pro · 轻装示例',
     tier: 'AIR / TRAVEL CONFIGURATION',
     desc: '保留飞行器与遥控器，将配件控制在轻量旅程需要的范围。',
     form: '轻装四旋翼配置',
@@ -27,7 +27,7 @@ const tasks: Record<
     image: 'air',
   },
   studio: {
-    name: 'Tern Pocket',
+    name: 'Osmo Pocket 3',
     tier: 'POCKET SERIES',
     desc: '从桌面手作到室内访谈，用手持云台记录近距离故事。',
     form: '手持三轴稳定器',
@@ -47,13 +47,13 @@ function update() {
   $('#form-factor').textContent = t.form
   $('#record-mode').textContent = t.mode
   $('#kit-image').setAttribute('src', images[t.image])
-  $('#kit-image').setAttribute('alt', t.name + ' 器材原创渲染')
+  $('#kit-image').setAttribute('alt', t.name + ' 官方产品影像')
   const items =
     task === 'studio'
-      ? ['Tern Pocket 稳定器概念 ×1', '保护壳 ×1', '腕带 ×1']
+      ? ['Osmo Pocket 3 稳定器 ×1', '保护壳 ×1', '腕带 ×1']
       : bundle.value === 'field'
-        ? ['Tern Air 04 无人机概念 ×1', '遥控器概念 ×1', '备用电池概念 ×2', '防护箱 ×1']
-        : ['Tern Air 04 无人机概念 ×1', '遥控器概念 ×1']
+        ? ['DJI Mini 4 Pro 无人机 ×1', '遥控器 ×1', '备用电池 ×2', '防护箱 ×1']
+        : ['DJI Mini 4 Pro 无人机 ×1', '遥控器 ×1']
   $('#box-items').replaceChildren(
     ...items.map((text) => {
       const li = document.createElement('li')

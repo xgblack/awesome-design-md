@@ -149,7 +149,7 @@ nav {
   display: flex;
   gap: 27px;
   margin-left: auto;
-  font-size: 12px;
+  font-size: 14px;
 }
 .pill {
   display: inline-block;
@@ -189,7 +189,7 @@ nav {
   padding-top: 15px;
 }
 .hero-copy > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 .hero h1 {
@@ -224,7 +224,7 @@ nav {
   top: 0;
 }
 .ticket small {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.6px;
 }
 .ticket strong {
@@ -236,7 +236,7 @@ nav {
 }
 .ticket > span {
   display: block;
-  font-size: 8px;
+  font-size: 10px;
   margin-top: 25px;
 }
 .ticket > i {
@@ -260,7 +260,7 @@ nav {
   z-index: 2;
 }
 .ledger-preview > span {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
 }
 .ledger-preview > div {
@@ -272,7 +272,7 @@ nav {
 }
 .ledger-preview small {
   color: #526477;
-  font-size: 11px;
+  font-size: 13px;
 }
 .ledger-preview b {
   font-weight: 500;
@@ -302,7 +302,7 @@ nav {
 .method span,
 .sandbox-title > span,
 .payload > div > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: #53667a;
 }
@@ -341,7 +341,7 @@ nav {
   align-items: center;
 }
 form label {
-  font-size: 12px;
+  font-size: 14px;
   margin-bottom: 20px;
 }
 input {
@@ -372,7 +372,7 @@ input {
   border: 0;
   border-radius: 100px;
   padding: 10px 15px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .event-tabs button[aria-pressed='true'] {
   background: #533afd;
@@ -392,7 +392,7 @@ input {
   margin: 0;
 }
 .entries > p {
-  font-size: 11px;
+  font-size: 13px;
   color: #526477;
 }
 .payload {
@@ -424,7 +424,7 @@ input {
   border-radius: 100px;
   padding: 13px 20px;
   color: #0d253d;
-  font-size: 12px;
+  font-size: 14px;
 }
 .payload pre {
   background: #112d47;
@@ -442,7 +442,7 @@ footer {
   padding: 40px 7%;
   display: flex;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 13px;
   color: #526477;
 }
 footer strong {
@@ -450,7 +450,7 @@ footer strong {
   color: #0d253d;
 }
 #error {
-  font-size: 12px;
+  font-size: 14px;
   color: #a73229;
 }
 @media (max-width: 700px) {
@@ -466,7 +466,7 @@ footer strong {
   }
   header .pill {
     margin-left: auto;
-    font-size: 11px;
+    font-size: 13px;
     padding: 12px;
   }
   .hero {
@@ -481,7 +481,7 @@ footer strong {
     font-size: 16px;
   }
   .hero-copy > span {
-    font-size: 8px;
+    font-size: 10px;
   }
   .layered {
     margin-top: 50px;
@@ -502,14 +502,14 @@ footer strong {
     padding: 19px;
   }
   .ledger-preview > div {
-    font-size: 11px;
+    font-size: 13px;
     padding: 16px 0;
   }
   .code {
     width: 220px;
     bottom: -5px;
     right: 0;
-    font-size: 9px;
+    font-size: 11px;
     padding: 20px;
   }
   .method {
@@ -539,10 +539,10 @@ footer strong {
     font-size: 17px;
   }
   .entries dl > div {
-    font-size: 12px;
+    font-size: 14px;
   }
   .event-tabs button {
-    font-size: 11px;
+    font-size: 13px;
     padding: 10px 12px;
   }
   .payload {
@@ -553,7 +553,7 @@ footer strong {
     font-size: 34px;
   }
   .payload pre {
-    font-size: 10px;
+    font-size: 12px;
     margin-top: 30px;
     padding: 22px;
   }
@@ -564,4 +564,13 @@ footer strong {
     display: block;
     margin-top: 15px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

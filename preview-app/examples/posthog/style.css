@@ -95,7 +95,7 @@ nav {
   display: flex;
   gap: 25px;
   align-items: center;
-  font-size: 12px;
+  font-size: 14px;
 }
 nav a {
   text-decoration: none;
@@ -115,11 +115,11 @@ main {
   gap: 55px;
 }
 .sidebar {
-  font-size: 12px;
+  font-size: 14px;
   padding-top: 10px;
 }
 .sidebar > span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: var(--dim);
   display: block;
@@ -141,7 +141,7 @@ main {
   margin-top: 65px;
 }
 .sidebar p {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   line-height: 1.8;
   max-width: 150px;
@@ -188,10 +188,10 @@ h1 em {
   border-radius: 6px;
   padding: 18px 22px;
   margin: 27px 0 0;
-  font-size: 12px;
+  font-size: 14px;
 }
 .callout p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.9;
   margin-bottom: 0;
   color: #5f6b4c;
@@ -234,7 +234,7 @@ h2 {
   letter-spacing: -0.8px;
 }
 .sample-shop p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
 }
 .sample-shop > div {
@@ -248,7 +248,7 @@ h2 {
   padding: 10px 16px;
   background: var(--yellow);
   color: #3e2c00;
-  font-size: 11px;
+  font-size: 13px;
 }
 .outline {
   background: none;
@@ -256,7 +256,7 @@ h2 {
   color: var(--ink);
 }
 #shop-status {
-  font-size: 10px;
+  font-size: 12px;
   margin: 17px 0 0;
 }
 .event-log {
@@ -278,10 +278,10 @@ h2 {
   border: 0;
   background: none;
   color: inherit;
-  font-size: 10px;
+  font-size: 12px;
 }
 .event-log p {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--dim);
   margin-top: 23px;
 }
@@ -301,7 +301,7 @@ h2 {
 .event-log li small {
   display: block;
   color: var(--dim);
-  font-size: 9px;
+  font-size: 11px;
 }
 .langs {
   display: flex;
@@ -312,7 +312,7 @@ h2 {
   background: white;
   border-radius: 4px;
   padding: 7px 10px;
-  font-size: 9px;
+  font-size: 11px;
   color: var(--dim);
 }
 .langs button[aria-pressed='true'] {
@@ -344,7 +344,7 @@ h2 {
   margin: 25px 0 5px;
 }
 #copied {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   min-height: 15px;
 }
@@ -358,7 +358,7 @@ footer {
   display: flex;
   justify-content: space-between;
   border-top: 1px solid var(--line);
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 @media (max-width: 650px) {
@@ -392,7 +392,7 @@ footer {
     display: none;
   }
   .sidebar a {
-    font-size: 9px;
+    font-size: 11px;
     padding: 8px;
     margin: 0;
   }
@@ -429,7 +429,16 @@ footer {
   }
   footer {
     gap: 20px;
-    font-size: 9px;
+    font-size: 11px;
     line-height: 1.8;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

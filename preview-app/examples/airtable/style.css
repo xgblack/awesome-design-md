@@ -167,7 +167,7 @@ button {
 }
 .hero > p,
 .section-intro > span {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 1px;
 }
 .hero h1 {
@@ -228,7 +228,7 @@ button {
   border-bottom: 1px solid #ddd;
 }
 .app-title span {
-  font-size: 11px;
+  font-size: 13px;
   color: #41454d;
 }
 .app-controls {
@@ -276,7 +276,7 @@ th {
   background: #f5e9d4;
   border-radius: 6px;
   padding: 5px 8px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .kanban {
   display: grid;
@@ -292,7 +292,7 @@ th {
   border-radius: 6px;
 }
 .kanban h3 {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
 }
 .kanban button {
@@ -338,7 +338,7 @@ th {
   padding: 80px 9%;
 }
 .cream small {
-  font-size: 11px;
+  font-size: 13px;
 }
 .cream h2 {
   margin: 24px 0;
@@ -393,7 +393,7 @@ footer {
 }
 footer p {
   color: #626772;
-  font-size: 12px;
+  font-size: 14px;
 }
 dialog p {
   color: #626772;
@@ -414,7 +414,7 @@ dialog dl {
   header > .button {
     margin-left: auto;
     padding: 9px 12px;
-    font-size: 11px;
+    font-size: 13px;
   }
   .hero {
     padding: 45px 22px 55px;
@@ -455,7 +455,7 @@ dialog dl {
   }
   .app-controls {
     padding: 12px;
-    font-size: 12px;
+    font-size: 14px;
   }
   .app-controls button {
     padding: 8px;
@@ -467,10 +467,10 @@ dialog dl {
   th,
   td {
     padding: 14px 10px;
-    font-size: 11px;
+    font-size: 13px;
   }
   .row-link {
-    font-size: 12px;
+    font-size: 14px;
   }
   .kanban {
     display: block;
@@ -493,7 +493,7 @@ dialog dl {
     gap: 8px;
   }
   .relation b {
-    font-size: 11px;
+    font-size: 13px;
     padding: 13px;
   }
   .forest {
@@ -507,4 +507,13 @@ dialog dl {
     display: block;
     padding: 40px 24px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

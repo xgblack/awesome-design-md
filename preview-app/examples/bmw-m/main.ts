@@ -3,14 +3,14 @@ import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!
 const frames = [
   {
-    src: new URL('../_shared/photos/car.webp', import.meta.url).href,
-    alt: '四门汽车侧后方许可摄影，非封闭赛道实拍',
-    caption: 'GT / 车身观察 · 许可道路摄影，仅作文化参考',
+    src: new URL('./assets/official-bmw-m4.webp', import.meta.url).href,
+    alt: 'BMW M4 实车摄影，Vauxford，CC BY-SA 4.0',
+    caption: 'M4 / 车身观察 · Vauxford，CC BY-SA 4.0',
   },
   {
-    src: new URL('../_shared/photos/sportscar.webp', import.meta.url).href,
-    alt: '室内停放的双门跑车许可摄影',
-    caption: 'COUPÉ / 整备车库 · 许可静态摄影参考',
+    src: new URL('./assets/official-bmw-m4.webp', import.meta.url).href,
+    alt: 'BMW M4 静态展示摄影',
+    caption: 'M4 / 静态展示 · 同一实车摄影的构图观察',
   },
   {
     src: new URL('./assets/closed-course.svg', import.meta.url).href,

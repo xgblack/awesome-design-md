@@ -163,7 +163,7 @@ nav {
   padding: 65px 8% 60px;
 }
 .hero > span {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 1.2px;
   font-weight: 500;
 }
@@ -194,7 +194,7 @@ nav {
   padding: 15px 20px;
   background: #fff;
   border-bottom: 1px solid #ddd;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.6px;
 }
 .editor-top > div {
@@ -207,7 +207,7 @@ nav {
   color: #333;
   border-radius: 4px;
   padding: 8px 13px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .editor-top button[aria-pressed='true'] {
   background: #171717;
@@ -225,17 +225,17 @@ nav {
 }
 .layers > span,
 .properties > span {
-  font-size: 9px;
+  font-size: 11px;
   color: #666;
   letter-spacing: 1px;
 }
 .layers p {
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 28px;
 }
 .layers small {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   color: #666;
   margin: 18px 0 0 12px;
 }
@@ -278,7 +278,7 @@ nav {
   overflow-wrap: anywhere;
 }
 .poster p {
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.5;
 }
 .poster-copy > span {
@@ -353,7 +353,7 @@ nav {
   min-width: 0;
 }
 .properties label {
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 26px;
 }
 input,
@@ -366,23 +366,23 @@ select {
   padding: 11px 10px;
   color: #222;
   margin-top: 8px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .properties button {
   width: 100%;
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 15px;
   padding: 13px 10px;
 }
 .properties > small {
   display: block;
-  font-size: 9px;
+  font-size: 11px;
   color: #666;
   line-height: 1.7;
   margin-top: 18px;
 }
 #error {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.6;
   color: #734126;
   margin-top: 20px;
@@ -400,7 +400,7 @@ select {
   overflow: hidden;
 }
 .category > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   position: relative;
   z-index: 1;
@@ -481,7 +481,7 @@ footer {
   padding: 40px 6%;
   display: flex;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 13px;
   color: #666;
 }
 footer strong {
@@ -501,14 +501,14 @@ footer strong {
   }
   header .button {
     margin-left: auto;
-    font-size: 10px;
+    font-size: 12px;
     padding: 12px;
   }
   .hero {
     padding: 40px 24px;
   }
   .hero > span {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.6px;
   }
   .hero h1 {
@@ -522,7 +522,7 @@ footer strong {
   }
   .editor-top {
     padding: 12px;
-    font-size: 8px;
+    font-size: 10px;
     gap: 12px;
   }
   .editor-top > span {
@@ -534,7 +534,7 @@ footer strong {
   }
   .editor-top button {
     padding: 8px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .editor-body {
     display: block;
@@ -640,7 +640,7 @@ footer strong {
   align-items: center;
   padding: 19px 25px;
   border-bottom: 1px solid var(--web-line);
-  font-size: 9px;
+  font-size: 11px;
   gap: 12px;
 }
 .web-nav strong {
@@ -655,7 +655,7 @@ footer strong {
   padding: 34px 25px;
 }
 .web-hero small {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.6px;
 }
 .web-hero h2 {
@@ -667,7 +667,7 @@ footer strong {
   font-weight: 600;
 }
 .web-hero p {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.6;
   max-width: 320px;
 }
@@ -675,7 +675,7 @@ footer strong {
   display: inline-block;
   min-height: 44px;
   padding-top: 15px;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   text-decoration: underline;
 }
@@ -711,7 +711,7 @@ footer strong {
   padding-top: 15px;
 }
 .web-projects small {
-  font-size: 8px;
+  font-size: 10px;
 }
 .web-projects h3 {
   font-size: 18px;
@@ -720,7 +720,7 @@ footer strong {
   margin: 10px 0;
 }
 .web-projects p {
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.6;
   margin-bottom: 4px;
 }
@@ -730,7 +730,7 @@ footer strong {
   gap: 12px;
   padding: 19px 25px;
   border-top: 1px solid var(--web-line);
-  font-size: 8px;
+  font-size: 10px;
 }
 .web-footer strong {
   font-weight: 500;
@@ -818,4 +818,13 @@ footer strong {
   .web-footer span {
     display: block;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -146,7 +146,7 @@ header {
   white-space: nowrap;
 }
 .brand > span {
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 500;
   margin-left: 6px;
 }
@@ -154,10 +154,10 @@ nav {
   display: flex;
   gap: 25px;
   margin-left: auto;
-  font-size: 12px;
+  font-size: 14px;
 }
 .nav-action {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 .hero {
@@ -183,7 +183,7 @@ nav {
   right: 7%;
 }
 .hero span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.9px;
 }
 .hero h1 {
@@ -234,7 +234,7 @@ nav {
   z-index: 1;
 }
 .story-text small {
-  font-size: 9px;
+  font-size: 11px;
 }
 .story-text h2 {
   font-size: 42px;
@@ -267,7 +267,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
   margin-top: 22px;
 }
@@ -301,7 +301,7 @@ nav {
 }
 .exp-heading small {
   width: 100%;
-  font-size: 10px;
+  font-size: 12px;
 }
 .exp-heading h2 {
   font-size: 42px;
@@ -348,7 +348,7 @@ nav {
   width: 90px;
   padding: 10px;
   color: #201b19;
-  font-size: 12px;
+  font-size: 14px;
 }
 .experience button[aria-pressed='true'] {
   background: #201b19;
@@ -365,7 +365,7 @@ nav {
   justify-content: space-between;
 }
 .itinerary span {
-  font-size: 10px;
+  font-size: 12px;
   color: #645b56;
 }
 .itinerary p {
@@ -373,7 +373,7 @@ nav {
   margin: 10px 0 0;
 }
 .itinerary small {
-  font-size: 12px;
+  font-size: 14px;
   max-width: 240px;
   color: #87431f;
 }
@@ -383,7 +383,7 @@ nav {
   padding: 80px 10%;
 }
 .closing > p {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 .closing h2 {
@@ -404,7 +404,7 @@ footer {
   padding: 45px 7%;
   display: flex;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 13px;
 }
 footer strong {
   font-size: 25px;
@@ -415,7 +415,7 @@ dialog {
   border-radius: 25px;
 }
 dialog small {
-  font-size: 10px;
+  font-size: 12px;
 }
 dialog h2 {
   margin-top: 25px;
@@ -442,7 +442,7 @@ dialog button {
     display: none;
   }
   .nav-action {
-    font-size: 10px;
+    font-size: 12px;
     margin-left: auto;
   }
   .hero {
@@ -460,10 +460,10 @@ dialog button {
     font-size: 44px;
   }
   .hero span {
-    font-size: 8px;
+    font-size: 10px;
   }
   .hero p {
-    font-size: 11px;
+    font-size: 13px;
   }
   .satellite {
     width: 48px;
@@ -499,7 +499,7 @@ dialog button {
     padding-top: 50px;
   }
   .portrait span {
-    font-size: 10px;
+    font-size: 12px;
   }
   .portrait i {
     width: 28px;
@@ -529,7 +529,7 @@ dialog button {
   .experience > p {
     grid-column: 1;
     grid-row: 3;
-    font-size: 12px;
+    font-size: 14px;
   }
   .experience h3 {
     font-size: 21px;
@@ -564,7 +564,7 @@ dialog button {
 
 /* Native product context revision */
 .business-label {
-  font-size: 12px;
+  font-size: 14px;
   margin: 25px 0 30px;
 }
 .business-label select {
@@ -590,7 +590,7 @@ dialog button {
   white-space: nowrap;
 }
 .itinerary #requirements {
-  font-size: 11px;
+  font-size: 13px;
   color: #696969;
 }
 .solution-summary {
@@ -602,7 +602,7 @@ dialog button {
 }
 .experiences > #notice {
   color: #9a3a0a;
-  font-size: 12px;
+  font-size: 14px;
   min-height: 20px;
 }
 .portrait.craft > img {
@@ -650,4 +650,13 @@ dialog button {
     min-width: 0;
     width: 100%;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -92,7 +92,7 @@ nav {
   display: flex;
   gap: 30px;
   align-items: center;
-  font-size: 12px;
+  font-size: 14px;
 }
 nav a {
   text-decoration: none;
@@ -105,7 +105,7 @@ nav a {
   border-radius: 6px;
   padding: 12px 18px;
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
 }
 .hero {
@@ -114,7 +114,7 @@ nav a {
   overflow: hidden;
 }
 .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.3px;
   color: var(--dim);
 }
@@ -169,7 +169,7 @@ h1 span {
   white-space: pre-wrap;
 }
 .sql > span {
-  font-size: 9px;
+  font-size: 11px;
   color: #aaa;
 }
 .mini-table {
@@ -182,7 +182,7 @@ h1 span {
   background: #fff;
   padding: 18px;
   box-shadow: 0 8px 25px #00000005;
-  font-size: 11px;
+  font-size: 13px;
 }
 .mini-table > div {
   font-weight: 500;
@@ -191,7 +191,7 @@ h1 span {
 .mini-table > div > span {
   float: right;
   color: #777;
-  font-size: 9px;
+  font-size: 11px;
 }
 .mini-table p {
   display: grid;
@@ -200,7 +200,7 @@ h1 span {
   border-top: 1px solid var(--line);
   margin: 0;
   padding: 11px 7px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .mini-table p:nth-child(2) {
   color: #777;
@@ -239,11 +239,11 @@ h2 {
   flex-wrap: wrap;
   gap: 10px;
   align-items: center;
-  font-size: 11px;
+  font-size: 13px;
   margin-bottom: 20px;
 }
 .table-tools label {
-  font-size: 10px;
+  font-size: 12px;
   width: 100%;
 }
 input,
@@ -253,7 +253,7 @@ select {
   padding: 10px 12px;
   background: #fff;
   color: var(--ink);
-  font-size: 12px;
+  font-size: 14px;
   max-width: 100%;
 }
 .table-tools input {
@@ -270,17 +270,17 @@ select {
   background: white;
   text-align: left;
   padding: 18px 10px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .row.active {
   background: #f0faf5;
 }
 .row small {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--dim);
 }
 #empty {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
 }
 #edit {
@@ -289,7 +289,7 @@ select {
 }
 #edit > label {
   display: block;
-  font-size: 11px;
+  font-size: 13px;
   margin: 22px 0 9px;
 }
 #edit > input {
@@ -299,7 +299,7 @@ select {
   margin-top: 25px;
 }
 #feedback {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.8;
   color: var(--dim);
 }
@@ -331,7 +331,7 @@ select {
   border: 1px solid #ccc;
   border-radius: 6px;
   padding: 8px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .method {
   padding: 60px 6% 90px;
@@ -349,13 +349,13 @@ select {
   font-weight: 500;
 }
 .method p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
 }
 footer {
   padding: 30px 5%;
   border-top: 1px solid var(--line);
-  font-size: 10px;
+  font-size: 12px;
   display: flex;
   justify-content: space-between;
   color: var(--dim);
@@ -378,7 +378,7 @@ footer {
     padding: 55px 6% 0;
   }
   .hero > p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .stack {
     height: 320px;
@@ -388,7 +388,7 @@ footer {
     padding: 17px;
   }
   .sql pre {
-    font-size: 10px;
+    font-size: 12px;
   }
   .mini-table {
     top: 150px;
@@ -396,7 +396,7 @@ footer {
     padding: 12px;
   }
   .mini-table p {
-    font-size: 9px;
+    font-size: 11px;
     gap: 8px;
   }
   .archive {
@@ -415,14 +415,14 @@ footer {
   }
   .row {
     grid-template-columns: 1fr 1fr 60px;
-    font-size: 11px;
+    font-size: 13px;
   }
   #edit {
     padding: 22px;
   }
   .stream p {
     padding-right: 0;
-    font-size: 10px;
+    font-size: 12px;
   }
   .stream button {
     position: static;
@@ -436,7 +436,7 @@ footer {
     gap: 0;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.8;
   }
@@ -456,4 +456,13 @@ footer {
   .row {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 60px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

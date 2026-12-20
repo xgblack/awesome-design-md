@@ -3,21 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>PACE / City Running · 独立风格示例</title>
+    <title>Nike / Running · 独立风格示例</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <header>
-      <a href="#">PACE /</a>
+      <a href="#">NIKE /</a>
       <nav><a href="#gear">装备</a><a href="#story">城市跑记</a></nav>
       <button id="kit-open">训练包 <span id="kit-count">0</span></button>
     </header>
     <main>
       <section class="hero">
-        <img src="../_shared/photos/running.webp" alt="跑者运动摄影，作为城市跑步主题参考" />
+        <picture
+          ><source media="(max-width: 650px)" srcset="./assets/official-run-1.webp" />
+          <img src="./assets/official-hero.webp" alt="Nike 官方跑步主题影像"
+        /></picture>
         <div>
           <p>DON'T WAIT FOR THE PERFECT DAY.</p>
-          <h1>MAKE<br />YOUR<br />MOVE.</h1>
+          <h1 lang="en">MAKE<br />YOUR<br />MOVE.</h1>
           <a href="#gear">找到你的装备</a>
         </div>
       </section>
@@ -26,43 +29,37 @@
           <h2>每一种路面，<br />都有出发的理由。</h2>
           <div>
             <button data-surface="all" aria-pressed="true">全部</button
-            ><button data-surface="road">城市道路</button
-            ><button data-surface="trail">轻越野</button>
+            ><button data-surface="road">竞速跑鞋</button
+            ><button data-surface="trail">训练跑鞋</button>
           </div>
         </div>
         <div class="products">
           <article data-surface-product="road">
-            <button class="shoe-open" data-shoe="City Flow">
-              <img src="./assets/city-flow.svg" alt="City Flow 低帮网面与曲面缓震中底原创跑鞋" />
+            <button class="shoe-open" data-shoe="Alphafly 4">
+              <img src="./assets/official-alphafly.webp" alt="Nike Alphafly 4 官方产品影像" />
             </button>
-            <h3>City Flow</h3>
-            <p>城市跑步 / 日常训练</p>
-            <button class="choose" data-shoe="City Flow">选择尺码</button>
+            <h3>Alphafly 4</h3>
+            <p>竞速跑鞋 / Alphafly</p>
+            <button class="choose" data-shoe="Alphafly 4">选择尺码</button>
           </article>
           <article data-surface-product="trail">
-            <button class="shoe-open trail" data-shoe="Trail Note">
-              <img
-                src="./assets/trail-note.svg"
-                alt="Trail Note 高护踝、多层保护片与深齿鞋底原创轻越野鞋"
-              />
+            <button class="shoe-open trail" data-shoe="Zoom Fly 6">
+              <img src="./assets/official-zoom-fly.webp" alt="Nike Zoom Fly 6 官方产品影像" />
             </button>
-            <h3>Trail Note</h3>
-            <p>轻越野 / 自然路面</p>
-            <button class="choose" data-shoe="Trail Note">选择尺码</button>
+            <h3>Zoom Fly 6</h3>
+            <p>训练跑鞋 / Zoom Fly</p>
+            <button class="choose" data-shoe="Zoom Fly 6">选择尺码</button>
           </article>
           <article data-surface-product="road">
-            <button class="shoe-open night" data-shoe="After Hours">
-              <img
-                src="./assets/after-hours.svg"
-                alt="After Hours 修长楦型、深色织面与橙色推进中底原创跑鞋"
-              />
+            <button class="shoe-open night" data-shoe="Vaporfly 4">
+              <img src="./assets/official-vaporfly.webp" alt="Nike Vaporfly 4 官方产品影像" />
             </button>
-            <h3>After Hours</h3>
-            <p>城市道路 / 傍晚训练</p>
-            <button class="choose" data-shoe="After Hours">选择尺码</button>
+            <h3>Vaporfly 4</h3>
+            <p>竞速跑鞋 / Vaporfly</p>
+            <button class="choose" data-shoe="Vaporfly 4">选择尺码</button>
           </article>
         </div>
-        <p id="surface-status" role="status">3 款原创概念装备</p>
+        <p id="surface-status" role="status">3 款跑鞋参考</p>
       </section>
       <section id="story" class="story">
         <div>
@@ -76,12 +73,17 @@
       </section>
     </main>
     <footer>
-      PACE / ORIGINAL RUNNING GEAR STUDY<br />原创鞋款SVG与许可运动摄影；非实际商品，无库存、支付或订单。
+      NIKE RUNNING / 非官方设计示例<br />产品与跑步影像 ©
+      Nike。训练包仅在本页演示，无库存、支付或订单。
     </footer>
     <dialog id="shoe-detail">
       <button id="shoe-close">关闭</button>
       <h2 id="shoe-name"></h2>
-      <img id="shoe-image" src="./assets/city-flow.svg" alt="City Flow 原创跑鞋概念细节" />
+      <img
+        id="shoe-image"
+        src="./assets/official-alphafly.webp"
+        alt="Nike Alphafly 4 官方产品影像"
+      />
       <p id="shoe-description"></p>
       <label
         >尺码<select id="size">

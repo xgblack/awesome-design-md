@@ -136,7 +136,7 @@ h1 {
 }
 .micro {
   display: block;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
   line-height: 1.7;
   margin-top: 17px;
@@ -150,7 +150,7 @@ h1 {
 }
 .workspace-title {
   padding: 13px 18px;
-  font-size: 11px;
+  font-size: 13px;
   border-bottom: 1px solid var(--line);
   display: flex;
   align-items: center;
@@ -174,7 +174,7 @@ select {
   min-width: 0;
 }
 .pane-label {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: var(--muted);
   padding: 20px 15px;
@@ -185,7 +185,7 @@ select {
   background: none;
   text-align: left;
   width: 100%;
-  font-size: 11px;
+  font-size: 13px;
   padding: 11px 15px;
 }
 .file.selected {
@@ -193,7 +193,7 @@ select {
 }
 .tree-note {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   padding: 110px 15px 20px;
   line-height: 1.8;
 }
@@ -207,7 +207,7 @@ select {
   align-items: center;
   padding: 12px 15px;
   border-bottom: 1px solid var(--line);
-  font-size: 11px;
+  font-size: 13px;
   gap: 8px;
 }
 .code-title button {
@@ -215,7 +215,7 @@ select {
   border: 0;
   background: none;
   border-radius: 3px;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
 }
 .code-title button[aria-pressed='true'] {
@@ -236,11 +236,11 @@ pre {
 .terminal {
   padding: 16px 20px;
   border-top: 1px solid var(--line);
-  font-size: 11px;
+  font-size: 13px;
 }
 .terminal > span {
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
 }
 .terminal p {
@@ -257,12 +257,12 @@ pre {
   font-weight: 500;
 }
 #context {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--muted);
   line-height: 1.9;
 }
 .phase {
-  font-size: 11px;
+  font-size: 13px;
   display: flex;
   gap: 8px;
   align-items: center;
@@ -280,7 +280,7 @@ pre {
   border-radius: 5px;
   padding: 12px 14px;
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .notes {
   display: grid;
@@ -307,7 +307,7 @@ h2 {
 }
 .notes a {
   display: block;
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 35px;
   text-underline-offset: 6px;
 }
@@ -330,7 +330,7 @@ footer {
   border-top: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
 }
 .mobile-tabs {
@@ -376,7 +376,7 @@ footer {
   }
   .workspace-title {
     padding: 10px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .mobile-tabs {
     display: flex;
@@ -388,7 +388,7 @@ footer {
     border-right: 1px solid var(--line);
     padding: 13px;
     flex: 1;
-    font-size: 12px;
+    font-size: 14px;
   }
   .mobile-tabs button[aria-pressed='true'] {
     background: #f0efe9;
@@ -412,7 +412,7 @@ footer {
     border: 0;
   }
   pre {
-    font-size: 11px;
+    font-size: 13px;
     padding: 25px 15px;
     min-height: 230px;
   }
@@ -487,7 +487,16 @@ footer {
     padding: 14px;
   }
   .agent-timeline li {
-    font-size: 8px;
+    font-size: 10px;
     padding: 5px 8px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

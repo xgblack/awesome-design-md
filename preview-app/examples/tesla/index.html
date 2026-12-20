@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Still Electric / The everyday, reimagined. · 独立风格示例</title>
+    <title>Tesla / Electric, by design. · 独立风格示例</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <header>
-      <a class="wordmark" href="#">S T I L L</a>
+      <a class="wordmark" href="#">T E S L A</a>
       <nav>
         <a href="#vehicles">Vehicles</a><a href="#energy">Energy</a><a href="#visit">Experience</a>
       </nav>
@@ -20,14 +20,11 @@
           ><source
             id="mobile-scene"
             media="(max-width:650px)"
-            srcset="./assets/mobile-s-pearl.svg" />
-          <img
-            id="scene-image"
-            src="./assets/scene-s-pearl.svg"
-            alt="Still S 珍珠白原创电动车，山麓环境渲染"
+            srcset="./assets/model3-mobile.webp" />
+          <img id="scene-image" src="./assets/model3-road.webp" alt="Tesla Model 3 官方公路摄影"
         /></picture>
         <div class="model-heading">
-          <h1 id="model-name">Still S</h1>
+          <h1 id="model-name" lang="en">Model 3</h1>
           <p id="model-line">把日常，开向更远。</p>
           <a href="#configure">探索全电动出行</a>
         </div>
@@ -35,17 +32,14 @@
           <a class="light" href="#configure">选择外观</a
           ><a class="dark" href="#visit">试驾意向草稿</a>
         </div>
-        <span class="scene-label">原创车辆与环境概念渲染，非实车摄影。</span>
       </section>
       <section class="model second">
         <picture
-          ><source media="(max-width:650px)" srcset="./assets/mobile-x-graphite.svg" />
-          <img
-            src="./assets/scene-x-graphite.svg"
-            alt="Still X 石墨灰原创跨界电动车，独立高车顶车身"
+          ><source media="(max-width:650px)" srcset="./assets/modely-mobile.webp" />
+          <img src="./assets/modely-road.webp" alt="Tesla Model Y 官方公路摄影"
         /></picture>
         <div class="model-heading">
-          <h2>Still X</h2>
+          <h2>Model Y</h2>
           <p>更多空间，同样从容。</p>
           <span>为家人、行李，和计划之外的路。</span>
         </div>
@@ -56,41 +50,41 @@
       </section>
       <section class="config" id="configure">
         <div class="config-image">
-          <img id="car-image" src="./assets/s-pearl.svg" alt="Still S 珍珠白电动车独立产品渲染" />
+          <img id="car-image" src="./assets/model3-road.webp" alt="Tesla Model 3 官方公路摄影" />
         </div>
         <div class="config-options">
-          <p>THE VEHICLE STUDY</p>
-          <h2>Your Still.</h2>
+          <p>EXPLORE TESLA</p>
+          <h2>Your perspective.</h2>
           <label for="model-select">车型</label
           ><select id="model-select">
-            <option value="s">Still S / 双门轿跑</option>
-            <option value="x">Still X / 高车顶跨界</option>
+            <option value="s">Model 3 / 运动轿车</option>
+            <option value="x">Model Y / 中型 SUV</option>
           </select>
-          <div class="paint-options" aria-label="外观颜色">
-            <button data-paint="pearl" aria-pressed="true">珍珠白</button
-            ><button data-paint="graphite" aria-pressed="false">石墨灰</button
-            ><button data-paint="red" aria-pressed="false">暮光红</button>
+          <div class="view-options" aria-label="观察视角">
+            <button data-view="road" aria-pressed="true">公路</button
+            ><button data-view="exterior" aria-pressed="false">外观</button
+            ><button data-view="interior" aria-pressed="false">座舱</button>
           </div>
-          <p id="paint-note" role="status">Still S / 珍珠白</p>
+          <p id="view-note" role="status">Model 3 / 公路</p>
           <dl>
             <div>
               <dt>座舱构型</dt>
-              <dd id="seats">2 + 2</dd>
+              <dd id="seats">5 SEATS</dd>
             </div>
             <div>
               <dt>车身设计</dt>
-              <dd id="body-style">低风阻双门概念</dd>
+              <dd id="body-style">四门运动轿车</dd>
             </div>
             <div>
               <dt>动力语境</dt>
-              <dd>全电动设计研究</dd>
+              <dd>纯电动</dd>
             </div>
           </dl>
-          <p class="demo-note">参数为设计构型，不提供续航、售价或性能实测。</p>
+          <p class="demo-note">官方影像仅供设计参考，不提供售价或性能承诺。</p>
         </div>
       </section>
       <section class="energy" id="energy">
-        <img src="./assets/home-energy.svg" alt="原创家庭能源环境：屋顶光伏阵列与墙面家储设备" />
+        <img src="./assets/solar-roof.webp" alt="Tesla Solar Roof 官方住宅摄影" />
         <div class="model-heading">
           <h2>Home, powered.</h2>
           <p>让家的每一天，连接阳光。</p>
@@ -128,8 +122,8 @@
       </section>
     </main>
     <footer>
-      Still Electric · Original vehicle & energy study.
-      <p>原创虚构品牌；渲染非实拍，非汽车销售、能源安装或真实试驾预约。</p>
+      Tesla · Design study
+      <p>非官方设计示例。产品影像 © Tesla，权利归原品牌。意向仅在本页保存。</p>
     </footer>
     <script type="module" src="./main.ts"></script>
   </body>

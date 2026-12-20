@@ -1,6 +1,6 @@
 {
-  "title": "Tern Imaging / More perspective. Less to carry.",
-  "description": "无人机、稳定器与麦克风器材展厅；按拍摄任务选器材与组合，无购买、飞行或实测承诺。",
+  "title": "DJI / More perspective.",
+  "description": "以 DJI Mini 4 Pro 与 Osmo Pocket 3 官方产品影像组织展厅，保留本地任务清单演示。",
   "status": "ready",
   "features": {
     "moods": ["minimal", "tech"],
@@ -16,16 +16,18 @@
     "headingWeight": ["bold"],
     "geometry": ["pill", "square", "small-radius"],
     "layering": ["lines"],
-    "visualMedia": ["render", "photo"],
+    "visualMedia": ["render"],
     "motion": ["feedback"],
     "scenarios": ["product"]
   },
   "interactions": ["configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "原创虚构品牌与概念产品，非官方页面；操作仅在当前页面内存生效，不提交真实业务。",
-    "本地Source Sans 3替代未安装的Open Sans，保留600/400字重与紧字距；海岸仅为许可情境参考，非设备实拍。",
-    "全新四旋翼/云台镜头/手持稳定器/无线麦克风为独立原创产品渲染。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "场景清单、配件组合与不兼容反馈为本页演示规则，不代表品牌官方套装或硬件兼容认证。"
   ],
   "references": [
     {
@@ -39,24 +41,14 @@
   ],
   "assets": [
     {
-      "file": "assets/tern-air.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-air.webp",
+      "source": "DJI · https://www-cdn.djiits.com/cms/uploads/45f19fc551ff012f6e54abcdbc5d6ef2.png · https://www.dji.com/mini-4-pro",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/tern-pocket.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/tern-mic.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "../_shared/photos/ocean.webp",
-      "source": "共享 photos/sources.json；海岸参考场景",
-      "license": "Unsplash License"
+      "file": "assets/official-pocket.webp",
+      "source": "DJI · https://www-cdn.djiits.com/cms/uploads/b90b3104e760ca9cdc033c7dfc89342b@374*374.png · https://www.dji.com/osmo-pocket-3",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

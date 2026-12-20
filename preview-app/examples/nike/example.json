@@ -1,6 +1,6 @@
 {
-  "title": "PACE / City Running",
-  "description": "「PACE 城市跑步装备图录」——按路面和训练场景找装备并组合训练包。",
+  "title": "Nike / Running",
+  "description": "以 Nike 官方跑步主题和 Alphafly 4、Zoom Fly 6、Vaporfly 4 产品影像呈现跑鞋图录与本地训练包。",
   "status": "ready",
   "features": {
     "moods": ["cinematic"],
@@ -23,10 +23,11 @@
   "interactions": ["filter", "configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "本地Saira Condensed800替代Bebas/Anton型运动展示字，不使用品牌标识。",
-    "原创鞋款SVG概念渲染，跑者与城市摄影为许可参考；不提供真实商品与训练/医疗建议。",
-    "三款鞋为独立原创鞋楦/鞋面/鞋底结构，不再用同一鞋渲染CSS滤色；详情显示对应实物概念。",
-    "训练包支持逐项移除，所有选码/增删只在本页生效。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "鞋款名称与官方页面对应。尺码、训练包增删仅作交互演示，不对应库存或下单。"
   ],
   "references": [
     {
@@ -36,34 +37,29 @@
   ],
   "assets": [
     {
-      "file": "assets/pace-shoe.svg",
-      "source": "本项目原创矢量产品/场景插画",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-vaporfly.webp",
+      "source": "Nike · https://static.nike.com/a/images/f_auto,cs_srgb/w_960,c_limit/41ada0fe-2c5c-4aaa-a08f-bc628d42e3c2/running.png · https://www.nike.com/running",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "../_shared/photos/running.webp",
-      "source": "共享photos/sources.json",
-      "license": "Unsplash License"
+      "file": "assets/official-zoom-fly.webp",
+      "source": "Nike · https://static.nike.com/a/images/f_auto,cs_srgb/w_960,c_limit/12a3581d-4b50-404e-8f7b-c694619f9f9c/running.png · https://www.nike.com/running",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "../_shared/photos/city.webp",
-      "source": "共享photos/sources.json",
-      "license": "Unsplash License"
+      "file": "assets/official-alphafly.webp",
+      "source": "Nike · https://static.nike.com/a/images/f_auto,cs_srgb/w_960,c_limit/e848eb5e-726f-4ae6-a179-7d53d6149af6/running.png · https://www.nike.com/running",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/city-flow.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-hero.webp",
+      "source": "Nike · https://static.nike.com/a/images/f_auto,cs_srgb/w_1920,c_limit/edd3828b-93fe-44c2-8e1a-6bb240a5ef04/running.jpg · https://www.nike.com/running",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/trail-note.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/after-hours.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-run-1.webp",
+      "source": "Nike · https://static.nike.com/a/images/f_auto,cs_srgb/w_1536,c_limit/61a06a48-71dd-42b3-9bc1-8066ff3ff6a3/running.jpg · https://www.nike.com/running",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

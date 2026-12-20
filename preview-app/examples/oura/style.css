@@ -66,7 +66,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   opacity: 0.72;
 }
@@ -125,7 +125,7 @@ nav {
 }
 nav a {
   text-decoration: none;
-  font-size: 11px;
+  font-size: 13px;
 }
 .blue {
   display: inline-block;
@@ -134,12 +134,12 @@ nav a {
   border-radius: 99px;
   background: var(--blue);
   color: white;
-  font-size: 12px;
+  font-size: 14px;
   padding: 15px 24px;
   line-height: 1.3;
 }
 .blue.small {
-  font-size: 10px;
+  font-size: 12px;
   padding: 13px 19px;
 }
 .hero {
@@ -154,7 +154,7 @@ nav a {
   padding-left: 6%;
 }
 .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.6px;
   line-height: 1.8;
 }
@@ -174,7 +174,7 @@ h1 {
 }
 .fine {
   display: block;
-  font-size: 9px;
+  font-size: 11px;
   color: #8b8071;
   margin-top: 22px;
 }
@@ -226,7 +226,7 @@ h2 {
   line-height: 1.9;
 }
 .living span {
-  font-size: 10px;
+  font-size: 12px;
   display: block;
   margin-top: 35px;
 }
@@ -278,7 +278,7 @@ h2 {
   padding: 10px 3px;
   border: 0;
   background: none;
-  font-size: 10px;
+  font-size: 12px;
   display: grid;
   gap: 13px;
   justify-items: center;
@@ -302,12 +302,12 @@ h2 {
 }
 #finish-note {
   line-height: 1.8;
-  font-size: 12px;
+  font-size: 14px;
   margin: 25px 0 35px;
 }
 .ring-options label {
   display: block;
-  font-size: 11px;
+  font-size: 13px;
   margin-bottom: 10px;
 }
 .ring-options select {
@@ -317,10 +317,10 @@ h2 {
   border: 1px solid #8d999c;
   color: var(--ink);
   border-radius: 5px;
-  font-size: 12px;
+  font-size: 14px;
 }
 #size-note {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.8;
 }
 .details {
@@ -368,7 +368,7 @@ h2 {
 .days button {
   border: 0;
   background: none;
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.8;
   padding: 9px 17px;
   border-radius: 99px;
@@ -378,7 +378,7 @@ h2 {
   color: white;
 }
 #record-date {
-  font-size: 9px;
+  font-size: 11px;
   color: #776d60;
   margin: 28px 0;
 }
@@ -390,7 +390,7 @@ h2 {
   padding-bottom: 25px;
 }
 .paper dt {
-  font-size: 9px;
+  font-size: 11px;
   color: #776d60;
 }
 .paper dd {
@@ -407,7 +407,7 @@ h2 {
   min-height: 78px;
 }
 .paper label {
-  font-size: 11px;
+  font-size: 13px;
   display: block;
 }
 .paper textarea {
@@ -427,7 +427,7 @@ h2 {
   margin-top: 16px;
 }
 #note-status {
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.8;
   color: #706552;
 }
@@ -444,7 +444,7 @@ h2 {
     serif;
 }
 .closing > span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.5px;
 }
 footer {
@@ -472,7 +472,7 @@ footer p {
     gap: 18px;
   }
   nav a {
-    font-size: 9px;
+    font-size: 11px;
   }
   nav a:first-child {
     display: none;
@@ -558,7 +558,7 @@ footer p {
     padding: 22px 18px;
   }
   .paper dd {
-    font-size: 11px;
+    font-size: 13px;
   }
   .paper blockquote {
     font-size: 18px;
@@ -577,10 +577,48 @@ footer p {
     margin-top: 25px;
   }
   .eyebrow {
-    font-size: 8px;
+    font-size: 10px;
     letter-spacing: 1.2px;
   }
 }
 #entry {
   overflow-wrap: anywhere;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero figure > img {
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
+}
+.living > img {
+  object-fit: cover;
+  object-position: center 55%;
+}
+#ring-image {
+  width: 100%;
+  max-height: 540px;
+  object-fit: contain;
+}
+.details > img {
+  object-fit: contain;
+  background: #eee9df;
+}
+@media (max-width: 650px) {
+  .hero figure > img {
+    height: 330px;
+  }
+  #ring-image {
+    max-height: 350px;
+  }
 }

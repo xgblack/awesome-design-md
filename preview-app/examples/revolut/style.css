@@ -165,7 +165,7 @@ nav {
   overflow: hidden;
 }
 .hero > div > span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: #aaa;
 }
@@ -201,7 +201,7 @@ nav {
   box-shadow: 25px 30px 35px #000a;
 }
 .pass > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 .pass b {
@@ -211,7 +211,7 @@ nav {
   letter-spacing: -2px;
 }
 .pass > small {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.7px;
 }
 .silver {
@@ -248,7 +248,7 @@ nav {
   column-gap: 15%;
 }
 .benefits span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   grid-column: 1/3;
 }
@@ -273,7 +273,7 @@ nav {
   padding-top: 35px;
 }
 .benefit-grid b {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
   color: #777;
 }
@@ -291,7 +291,7 @@ nav {
   padding: 90px 7%;
 }
 .plans-title span {
-  font-size: 10px;
+  font-size: 12px;
   color: #aaa;
   letter-spacing: 1px;
 }
@@ -308,7 +308,7 @@ nav {
   align-items: end;
 }
 label {
-  font-size: 11px;
+  font-size: 13px;
   color: #aaa;
 }
 select {
@@ -344,7 +344,7 @@ select {
   background: #242038;
 }
 .tier > small {
-  font-size: 9px;
+  font-size: 11px;
   color: #a9a4ba;
 }
 .tier h3 {
@@ -354,7 +354,7 @@ select {
   margin: 23px 0;
 }
 .tier > p {
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
   min-height: 62px;
   line-height: 1.7;
@@ -372,7 +372,7 @@ select {
   color: white;
   padding: 12px;
   width: 100%;
-  font-size: 12px;
+  font-size: 14px;
 }
 .tier button[aria-pressed='true'] {
   background: white;
@@ -383,11 +383,11 @@ select {
   justify-content: space-between;
   align-items: center;
   margin-top: 30px;
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
 }
 .disclaimer {
-  font-size: 10px;
+  font-size: 12px;
   color: #999;
   margin-top: 30px;
 }
@@ -396,7 +396,7 @@ footer {
   display: flex;
   justify-content: space-between;
   padding: 40px 6%;
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
 }
 dialog {
@@ -440,7 +440,7 @@ dialog button {
     font-size: 24px;
   }
   header .pill {
-    font-size: 10px;
+    font-size: 12px;
     padding: 12px;
     margin-left: auto;
   }
@@ -532,7 +532,7 @@ dialog button {
     font-size: 23px;
   }
   .tier > p {
-    font-size: 11px;
+    font-size: 13px;
     min-height: 75px;
   }
   .tier > strong {
@@ -573,7 +573,7 @@ dialog button {
 .tier .fee {
   border-top: 1px solid #454548;
   padding-top: 19px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
   color: #d3d3d6;
 }
@@ -591,7 +591,7 @@ dialog button {
   font-size: 45px;
 }
 .comparison-detail {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 @media (max-width: 700px) {
@@ -601,4 +601,13 @@ dialog button {
   .tier .fee {
     min-height: 95px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

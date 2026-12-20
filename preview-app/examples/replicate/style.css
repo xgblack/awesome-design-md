@@ -91,14 +91,14 @@ header > a {
   text-decoration: none;
 }
 header > a span {
-  font-size: 12px;
+  font-size: 14px;
   vertical-align: super;
   margin-left: 4px;
 }
 nav {
   display: flex;
   gap: 28px;
-  font-size: 11px;
+  font-size: 13px;
   align-items: center;
 }
 nav a {
@@ -138,7 +138,7 @@ h1 {
   line-height: 1.7;
 }
 .hero > div a {
-  font-size: 11px;
+  font-size: 13px;
   text-underline-offset: 6px;
 }
 .hero-number {
@@ -171,7 +171,7 @@ h1 {
   border-radius: 999px;
   background: transparent;
   padding: 10px 14px;
-  font-size: 11px;
+  font-size: 13px;
   max-width: 100%;
 }
 .gallery {
@@ -311,7 +311,7 @@ h1 {
   color: #cac3b7;
 }
 .recipe .note {
-  font-size: 11px;
+  font-size: 13px;
   color: #aaa498;
   margin-top: 30px;
 }
@@ -325,7 +325,7 @@ h1 {
   border: 1px solid #68645c;
   border-radius: 999px;
   color: #ded8cc;
-  font-size: 10px;
+  font-size: 12px;
   padding: 9px 17px;
 }
 .langs button[aria-pressed='true'] {
@@ -354,7 +354,7 @@ h1 {
   border: 0;
   background: none;
   color: #f7ebd8;
-  font-size: 10px;
+  font-size: 12px;
 }
 .code pre {
   font:
@@ -367,7 +367,7 @@ h1 {
 }
 .code > p {
   padding: 0 25px;
-  font-size: 10px;
+  font-size: 12px;
   min-height: 16px;
 }
 .closing {
@@ -380,7 +380,7 @@ h1 {
   font-weight: 600;
 }
 .closing a {
-  font-size: 12px;
+  font-size: 14px;
   text-underline-offset: 6px;
 }
 footer {
@@ -388,7 +388,7 @@ footer {
   border-top: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 .sr-only {
@@ -446,7 +446,7 @@ footer {
   }
   .toolbar select {
     max-width: 140px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .gallery {
     grid-template-columns: 1fr;
@@ -464,7 +464,7 @@ footer {
     font-size: 39px;
   }
   .code pre {
-    font-size: 10px;
+    font-size: 12px;
     padding: 20px;
   }
   .closing {
@@ -475,7 +475,7 @@ footer {
     letter-spacing: -2px;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.8;
   }
@@ -530,7 +530,16 @@ footer {
   color: #b6ad9e;
 }
 .prompt-block p {
-  font-size: 12px;
+  font-size: 14px;
   max-width: 420px;
   line-height: 1.8;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -97,7 +97,7 @@ nav {
   display: flex;
   gap: 28px;
   align-items: center;
-  font-size: 11px;
+  font-size: 13px;
 }
 nav a {
   text-decoration: none;
@@ -109,7 +109,7 @@ nav a {
   border-radius: 5px;
   display: inline-block;
   text-decoration: none;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.3px;
 }
@@ -121,7 +121,7 @@ nav a {
   min-height: 560px;
 }
 .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.4px;
 }
 .hero > .eyebrow {
@@ -205,7 +205,7 @@ h2 {
   border: 1px solid var(--night);
   border-radius: 5px;
   padding: 12px 17px;
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.3px;
 }
@@ -236,13 +236,13 @@ h2 {
   letter-spacing: -0.7px;
 }
 .diagnostic > p {
-  font-size: 12px;
+  font-size: 14px;
   color: #71677d;
 }
 .stack-tools {
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
   margin: 28px 0 17px;
   gap: 15px;
   align-items: center;
@@ -269,7 +269,7 @@ h2 {
   background: #f7f5fa;
 }
 #frames > p {
-  font-size: 11px;
+  font-size: 13px;
   padding: 20px;
 }
 .frame {
@@ -284,7 +284,7 @@ h2 {
 }
 .frame b {
   display: block;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
 }
 .frame small {
@@ -327,7 +327,7 @@ h2 {
   border-radius: 5px;
   padding: 10px 15px;
   margin-top: 22px;
-  font-size: 9px;
+  font-size: 11px;
 }
 .learn {
   padding: 65px 7%;
@@ -359,7 +359,7 @@ footer {
   padding: 25px 5%;
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
 }
 @media (max-width: 650px) {
   header {
@@ -376,7 +376,7 @@ footer {
   }
   .white {
     padding: 11px 13px;
-    font-size: 8px;
+    font-size: 10px;
   }
   .hero {
     padding: 55px 7% 65px;
@@ -390,7 +390,7 @@ footer {
     padding: 0 7px;
   }
   .hero p {
-    font-size: 12px;
+    font-size: 14px;
     position: relative;
     z-index: 2;
   }
@@ -421,14 +421,14 @@ footer {
     margin: 20px 0;
   }
   .drill-heading button {
-    font-size: 8px;
+    font-size: 10px;
     padding: 11px;
   }
   .diagnostic {
     padding: 19px;
   }
   .issue-head {
-    font-size: 8px;
+    font-size: 10px;
     gap: 12px;
   }
   .diagnostic h3 {
@@ -451,7 +451,7 @@ footer {
     gap: 0;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.7;
   }
@@ -468,4 +468,13 @@ footer {
   .hero h1 {
     font-size: clamp(42px, 14vw, 55px);
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

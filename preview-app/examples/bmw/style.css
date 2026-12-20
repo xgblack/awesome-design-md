@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -126,7 +126,7 @@ nav a {
 }
 header > span {
   margin-left: auto;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.1em;
 }
 .hero {
@@ -140,7 +140,7 @@ header > span {
 }
 .hero p:first-child,
 .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.15em;
 }
 .hero h1 {
@@ -182,7 +182,7 @@ h2 {
   margin: 40px 0;
 }
 .filters label {
-  font-size: 12px;
+  font-size: 14px;
   min-width: 180px;
 }
 select {
@@ -199,7 +199,7 @@ button {
   border: 1px solid #777;
   background: white;
   padding: 12px 25px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .models {
   display: grid;
@@ -215,17 +215,17 @@ button {
   font-weight: 300;
 }
 .models p {
-  font-size: 12px;
+  font-size: 14px;
   color: #666;
 }
 .models a {
   display: inline-block;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.1em;
   margin-top: 20px;
 }
 #model-status {
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 35px;
 }
 .configure {
@@ -236,7 +236,7 @@ button {
   gap: 30px;
 }
 .configure > div > p {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.1em;
 }
 .configure img {
@@ -278,7 +278,7 @@ button {
 }
 footer {
   padding: 40px 5%;
-  font-size: 11px;
+  font-size: 13px;
   background: #eee;
   line-height: 2;
 }
@@ -294,7 +294,7 @@ footer {
     display: none;
   }
   header > span {
-    font-size: 8px;
+    font-size: 10px;
   }
   .hero {
     grid-template-columns: 1fr;
@@ -400,5 +400,66 @@ footer {
   }
   .hero {
     min-height: 620px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Keep the complete vehicle visible in a two-column composition. */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 38fr) minmax(0, 62fr);
+  gap: 4%;
+  background: #101a24;
+  padding: 64px 5%;
+  min-height: 660px;
+}
+.hero > div {
+  position: relative;
+  width: auto;
+  padding: 0;
+  background: none;
+}
+.hero > img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+  opacity: 1;
+}
+.hero h1 {
+  font-size: 48px;
+}
+.models .model-render {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 16 / 10;
+}
+#configured-car {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+@media (max-width: 650px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 48px 24px 32px;
+    min-height: 0;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero > img {
+    max-height: none;
   }
 }

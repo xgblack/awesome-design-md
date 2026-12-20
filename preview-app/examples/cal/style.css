@@ -174,7 +174,7 @@ nav {
   background: #fafafa;
   padding: 7px 10px;
   border-radius: 100px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .hero h1 {
   font-size: 64px;
@@ -191,7 +191,7 @@ nav {
   display: block;
   margin-top: 18px;
   color: #6b6b73;
-  font-size: 11px;
+  font-size: 13px;
 }
 .calendar {
   border: 1px solid #ddd;
@@ -225,7 +225,7 @@ nav {
 .host small,
 .host span:last-child {
   color: #686868;
-  font-size: 12px;
+  font-size: 14px;
 }
 .calendar-content {
   display: grid;
@@ -238,7 +238,7 @@ nav {
 }
 .month > span {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   color: #666;
   margin-top: 4px;
 }
@@ -249,7 +249,7 @@ nav {
   gap: 3px;
 }
 .week {
-  font-size: 10px;
+  font-size: 12px;
   color: #777;
   text-align: center;
   margin: 20px 0 8px;
@@ -260,7 +260,7 @@ nav {
   border-radius: 6px;
   min-height: 33px;
   padding: 4px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .dates button:disabled {
   background: transparent;
@@ -271,7 +271,7 @@ nav {
   color: #fff;
 }
 .zone-label {
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 20px;
   color: #5b5b5b;
 }
@@ -282,11 +282,11 @@ nav {
   width: 100%;
   padding: 8px;
   margin-top: 6px;
-  font-size: 12px;
+  font-size: 14px;
   background: white;
 }
 .times h3 {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   margin: 0 0 18px;
 }
@@ -299,14 +299,14 @@ nav {
   color: #111;
   border-radius: 7px;
   padding: 10px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .times button:disabled {
   color: #888;
   text-decoration: line-through;
 }
 .times p {
-  font-size: 10px;
+  font-size: 12px;
   color: #777;
 }
 .how {
@@ -323,7 +323,7 @@ nav {
   font-weight: 600;
 }
 .eyebrow {
-  font-size: 11px;
+  font-size: 13px;
   color: #666;
   letter-spacing: 1px;
 }
@@ -341,7 +341,7 @@ nav {
 }
 .how li > span {
   grid-row: 1/3;
-  font-size: 12px;
+  font-size: 14px;
   color: #777;
   padding-top: 4px;
 }
@@ -384,7 +384,7 @@ footer h2 {
 }
 footer span {
   color: #aaa;
-  font-size: 12px;
+  font-size: 14px;
 }
 footer a {
   float: right;
@@ -412,7 +412,7 @@ footer a {
 }
 #error {
   color: #a32d20;
-  font-size: 12px;
+  font-size: 14px;
   margin: 10px 0;
 }
 #draft {
@@ -438,7 +438,7 @@ footer a {
   }
   header .button {
     margin-left: auto;
-    font-size: 11px;
+    font-size: 13px;
     padding: 12px;
   }
   .brand {
@@ -474,7 +474,7 @@ footer a {
     gap: 8px;
   }
   .times p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .how {
     display: block;
@@ -503,4 +503,13 @@ footer a {
     display: block;
     margin-top: 22px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -1,6 +1,6 @@
 {
-  "title": "RIFT / Beyond the line",
-  "description": "原创楔形超级跑车发布与涂装探索；真实本地无声短片，无驾驶、订单或性能实测。",
+  "title": "Lamborghini / Beyond the line.",
+  "description": "使用 Revuelto 官方外观、座舱与空气动力细节影像，组织可切换视角的沉浸式展厅。",
   "status": "ready",
   "features": {
     "moods": ["luxury", "cinematic"],
@@ -16,16 +16,18 @@
     "headingWeight": ["bold"],
     "geometry": ["cut", "square"],
     "layering": ["lines"],
-    "visualMedia": ["render"],
+    "visualMedia": ["photo"],
     "motion": ["feedback", "transition"],
     "scenarios": ["product"]
   },
-  "interactions": ["media", "configure"],
+  "interactions": ["configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "原创虚构品牌与概念产品，非官方页面；操作仅在当前页面内存生效，不提交真实业务。",
-    "Saira Condensed 700 / Inter为本地替代。",
-    "6秒无声短片由本页原创新汽车渲染生成有限镜头运动，不是真实车辆或行驶录像；媒体状态由真实video事件驱动。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "以实际摄影画廊替换旧合成视频，视角切换反映外观、座舱与车尾细节，不模拟车漆。"
   ],
   "references": [
     {
@@ -39,29 +41,24 @@
   ],
   "assets": [
     {
-      "file": "assets/rift-titan.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-hero.webp",
+      "source": "Automobili Lamborghini · https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/og.jpg · https://www.lamborghini.com/en-en/models/revuelto",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/rift-obsidian.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-exterior.webp",
+      "source": "Automobili Lamborghini · https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-H_Card-Rear-last-optim.jpg · https://www.lamborghini.com/en-en/models/revuelto",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/rift-white.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-interior.webp",
+      "source": "Automobili Lamborghini · https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-H_Chapter-Main_Still-B-optim.jpg · https://www.lamborghini.com/en-en/models/revuelto",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/rift-aero.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/rift-reveal.mp4",
-      "source": "原创 RIFT 车身SVG渲染的6秒镜头运动",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-aero.webp",
+      "source": "Automobili Lamborghini · https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/27_03_2026/Revuelto_01-Aero-H_Card-RearSpoiler_Opened-last-optim.jpg · https://www.lamborghini.com/en-en/models/revuelto",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

@@ -96,13 +96,13 @@ nav {
   display: flex;
   gap: 28px;
   align-items: center;
-  font-size: 11px;
+  font-size: 13px;
 }
 nav a {
   text-decoration: none;
 }
 nav > span {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 1px;
   color: #a8acb0;
 }
@@ -112,7 +112,7 @@ nav > span {
   padding: 24px 4% 30px;
 }
 .film-heading {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 1.3px;
   display: flex;
   justify-content: space-between;
@@ -150,7 +150,7 @@ h1 {
   margin: 0 0 16px;
 }
 .screen-caption p {
-  font-size: 11px;
+  font-size: 13px;
   color: #e1e4e6;
   margin: 0;
 }
@@ -160,7 +160,7 @@ h1 {
   align-items: center;
   flex-wrap: wrap;
   padding: 22px 0 10px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .screen-tools button {
   background: transparent;
@@ -168,7 +168,7 @@ h1 {
   border-radius: 4px;
   color: #eee;
   padding: 10px 15px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .screen-tools button:first-child {
   background: white;
@@ -180,7 +180,7 @@ h1 {
   display: flex;
   align-items: center;
   gap: 13px;
-  font-size: 8px;
+  font-size: 10px;
   color: #b0b5b9;
 }
 #scrub {
@@ -188,27 +188,27 @@ h1 {
   accent-color: white;
 }
 #time {
-  font-size: 8px;
+  font-size: 10px;
   color: #b0b5b9;
   min-width: 75px;
   text-align: right;
 }
 #state,
 .boundary {
-  font-size: 9px;
+  font-size: 11px;
   color: #a0a7ad;
   line-height: 1.8;
   margin: 10px 0;
 }
 .boundary {
-  font-size: 8px;
+  font-size: 10px;
   color: #959ba0;
 }
 .films {
   padding: 75px 6%;
 }
 .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.3px;
   color: var(--dim);
 }
@@ -253,7 +253,7 @@ h2 {
   padding: 20px 0 0;
 }
 .film-grid span {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 1px;
   color: var(--dim);
 }
@@ -285,7 +285,7 @@ h2 {
   padding-top: 30px;
 }
 .shot-list > span {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 1px;
   color: var(--dim);
   display: block;
@@ -304,7 +304,7 @@ h2 {
   text-align: left;
 }
 .shot-list b {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 400;
   color: var(--dim);
 }
@@ -315,7 +315,7 @@ h2 {
   margin: 0;
 }
 .shot-list p {
-  font-size: 10px;
+  font-size: 12px;
   margin: 10px 0 0;
 }
 .shot-list button > span {
@@ -340,7 +340,7 @@ h2 {
 }
 .closing a {
   display: inline-block;
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 25px;
   text-underline-offset: 6px;
 }
@@ -351,7 +351,7 @@ footer {
   padding: 25px 5%;
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
 }
 @media (max-width: 650px) {
   header {
@@ -387,14 +387,14 @@ footer {
     letter-spacing: -0.8px;
   }
   .screen-caption p {
-    font-size: 9px;
+    font-size: 11px;
   }
   .screen-tools {
     gap: 8px;
     padding-top: 18px;
   }
   .screen-tools button {
-    font-size: 9px;
+    font-size: 11px;
     padding: 9px 11px;
   }
   .scrub-label {
@@ -411,7 +411,7 @@ footer {
     min-width: 70px;
   }
   #state {
-    font-size: 8px;
+    font-size: 10px;
   }
   .boundary {
     font-size: 7px;
@@ -442,7 +442,7 @@ footer {
     padding: 50px 7%;
   }
   .notes p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .shot-list {
     padding-top: 15px;
@@ -455,7 +455,7 @@ footer {
     letter-spacing: -1.7px;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.7;
   }
@@ -476,14 +476,14 @@ footer {
   letter-spacing: 0.5px;
 }
 .direction > p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
   margin: 0;
   max-width: 700px;
 }
 .direction > small {
   grid-column: 2;
-  font-size: 10px;
+  font-size: 12px;
   color: #666;
   line-height: 1.8;
 }
@@ -495,4 +495,13 @@ footer {
   .direction > small {
     grid-column: 1;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

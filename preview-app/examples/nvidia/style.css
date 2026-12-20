@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -130,7 +130,7 @@ header a {
 }
 header > span {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 12px;
 }
 .hero {
   background: #050706;
@@ -157,7 +157,7 @@ header > span {
   max-width: 440px;
 }
 .hero > div > p:first-child {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.12em;
 }
 .hero img {
@@ -180,7 +180,7 @@ main > section:not(.hero) {
   padding: 72px 5%;
 }
 .eyebrow {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
 }
 h2 {
@@ -195,7 +195,7 @@ h2 {
   margin: 36px 0;
 }
 .filters label {
-  font-size: 12px;
+  font-size: 14px;
 }
 select {
   display: block;
@@ -232,7 +232,7 @@ select {
   background: var(--accent);
 }
 article > span {
-  font-size: 10px;
+  font-size: 12px;
   color: #666;
 }
 h3 {
@@ -243,7 +243,7 @@ article p {
   font-size: 14px;
 }
 dl {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
   margin: 32px 0;
 }
@@ -286,7 +286,7 @@ article button {
   gap: 50px;
 }
 .guide p {
-  font-size: 11px;
+  font-size: 13px;
 }
 .guide ol {
   list-style: decimal-leading-zero;
@@ -298,7 +298,7 @@ footer {
   background: #0a0a0a;
   color: #fff;
   padding: 55px 5%;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 footer b {
@@ -313,7 +313,7 @@ footer b {
     display: none;
   }
   header > span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .hero {
     grid-template-columns: 1fr;
@@ -389,7 +389,7 @@ footer b {
 }
 .compare-fields {
   margin: 16px 0;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.9;
 }
 .compare-fields > div {
@@ -405,7 +405,7 @@ footer b {
   border: 0;
   background: none;
   text-decoration: underline;
-  font-size: 11px;
+  font-size: 13px;
 }
 @media (max-width: 650px) {
   .interfaces {
@@ -418,5 +418,40 @@ footer b {
   }
   .resources .kit-product {
     height: 220px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero {
+  background: #000;
+  grid-template-columns: 1fr 1.3fr;
+  min-height: 650px;
+}
+.hero > img {
+  width: 100%;
+  height: 440px;
+  object-fit: contain;
+}
+.resources .kit-product {
+  background: #101010;
+  object-fit: contain;
+}
+@media (max-width: 650px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .hero > img {
+    height: 280px;
   }
 }

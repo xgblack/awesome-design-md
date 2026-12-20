@@ -66,7 +66,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   opacity: 0.72;
 }
@@ -113,7 +113,7 @@ header {
 }
 .logo span {
   display: block;
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 400;
   letter-spacing: 0.2px;
   margin-top: 3px;
@@ -124,7 +124,7 @@ nav {
 }
 nav a {
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 header > .yellow {
@@ -141,7 +141,7 @@ header > .yellow {
   background: var(--yellow);
   color: black;
   padding: 17px 22px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
 }
 .black {
@@ -162,7 +162,7 @@ header > .yellow {
   z-index: 1;
 }
 .hero > div > p:first-child {
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 700;
 }
 .hero h1 {
@@ -187,7 +187,7 @@ header > .yellow {
   position: absolute;
   bottom: 35px;
   right: 6%;
-  font-size: 9px;
+  font-size: 11px;
   color: #777;
 }
 .range {
@@ -210,7 +210,7 @@ h2 {
 .range-head label {
   display: grid;
   gap: 12px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .range-head select {
   min-width: 230px;
@@ -218,7 +218,7 @@ h2 {
   border: 1px solid #aaa;
   background: transparent;
   border-radius: 0;
-  font-size: 12px;
+  font-size: 14px;
   color: black;
 }
 .range-cards {
@@ -243,7 +243,7 @@ h2 {
   margin: 24px 0 13px;
 }
 .range-cards p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
   color: #666;
 }
@@ -251,12 +251,12 @@ h2 {
   border: 1px solid black;
   background: none;
   padding: 10px 16px;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   margin-top: 10px;
 }
 #range-status {
-  font-size: 10px;
+  font-size: 12px;
   color: #777;
   margin-top: 30px;
 }
@@ -270,7 +270,7 @@ h2 {
   padding: 90px 6%;
 }
 .story > div > p:first-child {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
 }
 .story h2 {
@@ -307,7 +307,7 @@ h2 {
   flex-direction: column;
 }
 .configuration-visual > p:first-child {
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 700;
 }
 .configuration-visual h2 {
@@ -321,7 +321,7 @@ h2 {
   margin: 20px auto 0;
 }
 #config-caption {
-  font-size: 11px;
+  font-size: 13px;
   color: #666;
   text-align: center;
 }
@@ -330,7 +330,7 @@ h2 {
   font-size: 13px;
 }
 .overline {
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.7;
 }
 .options h3 {
@@ -345,7 +345,7 @@ h2 {
   border-top: 1px solid #ddd;
 }
 .options legend {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   padding: 0 0 6px;
 }
@@ -361,7 +361,7 @@ h2 {
   display: block;
   width: 100%;
   padding-left: 29px;
-  font-size: 11px;
+  font-size: 13px;
   color: #777;
   margin-top: -7px;
 }
@@ -379,14 +379,14 @@ h2 {
   padding: 10px 13px;
   background: white;
   border: 1px solid #aaa;
-  font-size: 10px;
+  font-size: 12px;
 }
 .colors [aria-pressed='true'] {
   background: var(--yellow);
   border-color: black;
 }
 .options #compatibility {
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.8;
   color: #696969;
 }
@@ -395,7 +395,7 @@ h2 {
   border-bottom: 1px solid #eee;
   display: flex;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 13px;
   gap: 15px;
 }
 .options dt {
@@ -406,7 +406,7 @@ h2 {
   text-align: right;
 }
 .options .demo-note {
-  font-size: 10px;
+  font-size: 12px;
   margin-top: 30px;
 }
 footer {
@@ -419,7 +419,7 @@ footer > p {
   margin: 25px 0 0;
 }
 footer .demo-note {
-  font-size: 10px;
+  font-size: 12px;
   color: #aaa;
 }
 @media (max-width: 650px) {
@@ -442,7 +442,7 @@ footer .demo-note {
     margin-left: auto;
   }
   nav a {
-    font-size: 10px;
+    font-size: 12px;
   }
   nav a:nth-child(2) {
     display: none;
@@ -460,7 +460,7 @@ footer .demo-note {
     font-size: 15px;
   }
   .hero .black {
-    font-size: 11px;
+    font-size: 13px;
   }
   .hero > img {
     height: 280px;
@@ -470,7 +470,7 @@ footer .demo-note {
     position: static;
     display: block;
     text-align: right;
-    font-size: 8px;
+    font-size: 10px;
   }
   .range {
     padding: 60px 24px;
@@ -533,12 +533,66 @@ footer .demo-note {
     gap: 8px;
   }
   .colors button {
-    font-size: 10px;
+    font-size: 12px;
   }
   footer {
     padding: 45px 24px;
   }
   .story p {
     font-size: 13px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero {
+  background: #f6f6f3;
+  min-height: 760px;
+  padding-block: 72px;
+}
+.hero > img {
+  object-fit: cover;
+  height: 480px;
+  border-radius: 2px;
+}
+.logo {
+  font-size: 26px;
+  letter-spacing: -1px;
+}
+.range-cards img,
+.story > img {
+  object-fit: cover;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+.configuration-visual img {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+#view-next {
+  border: 0;
+  margin-top: 24px;
+  width: 100%;
+}
+@media (max-width: 650px) {
+  .hero {
+    min-height: 0;
+    padding-block: 48px;
+  }
+  .hero > img {
+    height: 310px;
+  }
+  .logo {
+    font-size: 20px;
   }
 }

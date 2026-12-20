@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -134,7 +134,7 @@ header [aria-pressed='true'] {
   border-bottom: 2px solid;
 }
 header > span {
-  font-size: 12px;
+  font-size: 14px;
 }
 main {
   padding: 32px 5%;
@@ -151,7 +151,7 @@ main {
   gap: 16px;
 }
 #searchbar label {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   flex: 1;
   min-width: 0;
@@ -176,7 +176,7 @@ select {
   font-size: 13px;
 }
 #search-status {
-  font-size: 12px;
+  font-size: 14px;
   text-align: center;
   margin: 18px;
 }
@@ -186,7 +186,7 @@ select {
   gap: 24px;
   border-top: 1px solid #eee;
   padding: 28px 0 20px;
-  font-size: 12px;
+  font-size: 14px;
   color: var(--muted);
 }
 h1 {
@@ -241,7 +241,7 @@ h1 {
   margin: 0;
 }
 .stays span {
-  font-size: 12px;
+  font-size: 14px;
 }
 .stays p {
   color: var(--muted);
@@ -272,7 +272,7 @@ h1 {
 }
 .destinations small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 footer {
   padding: 30px 5%;
@@ -281,7 +281,7 @@ footer {
   font-size: 13px;
 }
 footer span {
-  font-size: 11px;
+  font-size: 13px;
   color: #666;
 }
 dialog {
@@ -325,7 +325,7 @@ dialog li {
     gap: 8px;
   }
   header button {
-    font-size: 12px !important;
+    font-size: 14px !important;
   }
   main {
     padding: 24px 20px;
@@ -348,7 +348,7 @@ dialog li {
     justify-content: flex-start;
     overflow: auto;
     white-space: nowrap;
-    font-size: 11px;
+    font-size: 13px;
     gap: 24px;
   }
   .stays {
@@ -368,4 +368,13 @@ dialog li {
   footer {
     padding: 28px 20px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

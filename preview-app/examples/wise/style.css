@@ -155,7 +155,7 @@ nav {
   border: 1px solid #163300;
   border-radius: 100px;
   padding: 12px 19px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .hero {
   display: grid;
@@ -165,7 +165,7 @@ nav {
   align-items: center;
 }
 .hero > div > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.5px;
 }
 .hero h1 {
@@ -203,7 +203,7 @@ nav {
   margin-bottom: 25px;
 }
 .converter label {
-  font-size: 11px;
+  font-size: 13px;
   color: #53614b;
 }
 input,
@@ -230,7 +230,7 @@ select {
   margin: 22px 0;
 }
 .currency-row select {
-  font-size: 12px;
+  font-size: 14px;
   padding: 12px 7px;
 }
 .currency-row button {
@@ -247,7 +247,7 @@ select {
 .fee-row {
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 14px;
   padding: 12px 0;
   color: #53614b;
   border-bottom: 1px solid #e3e8de;
@@ -265,12 +265,12 @@ select {
   font-variant-numeric: tabular-nums;
 }
 #rate {
-  font-size: 11px;
+  font-size: 13px;
   color: #53614b;
   line-height: 1.6;
 }
 #error {
-  font-size: 12px;
+  font-size: 14px;
   color: #9e2920;
 }
 .converter > .green {
@@ -286,7 +286,7 @@ select {
   align-items: center;
 }
 .clarity small {
-  font-size: 10px;
+  font-size: 12px;
 }
 .clarity h2 {
   font-size: 45px;
@@ -308,7 +308,7 @@ select {
   align-items: center;
 }
 .trip > div > span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.6px;
 }
 .trip h2 {
@@ -319,7 +319,7 @@ select {
   margin: 25px 0;
 }
 .trip > div > label {
-  font-size: 12px;
+  font-size: 14px;
   max-width: 300px;
   margin-top: 30px;
 }
@@ -356,18 +356,18 @@ select {
   margin-top: 23px;
 }
 .trip-total > span {
-  font-size: 12px;
+  font-size: 14px;
 }
 .trip-total output {
   font-size: 26px;
   font-weight: 600;
 }
 .budget p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
 }
 .budget > small {
-  font-size: 9px;
+  font-size: 11px;
   color: #53614b;
 }
 .closing {
@@ -388,7 +388,7 @@ select {
 }
 footer {
   padding: 35px 7%;
-  font-size: 11px;
+  font-size: 13px;
   color: #53614b;
 }
 @media (max-width: 700px) {
@@ -404,7 +404,7 @@ footer {
   }
   .small-pill {
     margin-left: auto;
-    font-size: 11px;
+    font-size: 13px;
     padding: 11px 15px;
   }
   .hero {
@@ -416,7 +416,7 @@ footer {
     letter-spacing: -4px;
   }
   .hero > div > span {
-    font-size: 8px;
+    font-size: 10px;
     letter-spacing: 0;
   }
   .hero > div > p {
@@ -431,7 +431,7 @@ footer {
     grid-template-columns: 1fr 38px 1fr;
   }
   .currency-row select {
-    font-size: 10px;
+    font-size: 12px;
     padding: 10px 4px;
   }
   .currency-row button {
@@ -444,7 +444,7 @@ footer {
     font-size: 27px;
   }
   .fee-row {
-    font-size: 10px;
+    font-size: 12px;
   }
   .clarity {
     display: block;
@@ -483,4 +483,13 @@ footer {
   .closing p {
     font-size: 14px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

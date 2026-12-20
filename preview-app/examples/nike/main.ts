@@ -3,17 +3,17 @@ import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!
 import '@fontsource/saira-condensed/800.css'
 const shoeData: Record<string, [string, string]> = {
-  'City Flow': [
-    new URL('./assets/city-flow.svg', import.meta.url).href,
-    '低帮网面、柔和曲面中底，为城市日常训练设计的原创鞋型。',
+  'Alphafly 4': [
+    new URL('./assets/official-alphafly.webp', import.meta.url).href,
+    'Nike Alphafly 4。通过官方侧面产品影像观察鞋面与中底的形体关系。',
   ],
-  'Trail Note': [
-    new URL('./assets/trail-note.svg', import.meta.url).href,
-    '高护踝、分层保护片与深齿外底，为自然路面设计的独立鞋型。',
+  'Zoom Fly 6': [
+    new URL('./assets/official-zoom-fly.webp', import.meta.url).href,
+    'Nike Zoom Fly 6。通过官方侧面产品影像观察训练跑鞋的轮廓与配色。',
   ],
-  'After Hours': [
-    new URL('./assets/after-hours.svg', import.meta.url).href,
-    '修长楦型、深色织面与橙色推进中底，另一种城市步伐。',
+  'Vaporfly 4': [
+    new URL('./assets/official-vaporfly.webp', import.meta.url).href,
+    'Nike Vaporfly 4。通过官方侧面产品影像观察竞速跑鞋的线条。',
   ],
 }
 let current = '',
@@ -47,7 +47,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-shoe]').forEach(
       current = b.dataset.shoe!
       $('#shoe-name').textContent = current
       $('#shoe-image').setAttribute('src', shoeData[current][0])
-      $('#shoe-image').setAttribute('alt', current + ' 原创跑鞋细节')
+      $('#shoe-image').setAttribute('alt', current + ' Nike 官方产品影像')
       $('#shoe-description').textContent = shoeData[current][1]
       $<HTMLSelectElement>('#size').value = ''
       $('#shoe-status').textContent = '尺码仅供本地演示，无库存承诺。'
@@ -87,7 +87,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-surface]').forEach(
         x.hidden = v !== 'all' && x.dataset.surfaceProduct !== v
         if (!x.hidden) n++
       })
-      $('#surface-status').textContent = `${n} 款原创概念装备`
+      $('#surface-status').textContent = `${n} 款跑鞋参考`
       document
         .querySelectorAll('[data-surface]')
         .forEach((x) => x.setAttribute('aria-pressed', String(x === b)))

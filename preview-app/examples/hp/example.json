@@ -1,6 +1,6 @@
 {
-  "title": "Papertrail / 社区印制工坊",
-  "description": "以具体打印机、纸张与装订器为主体，三问形成对应印制器材组合，分支帮助可以恢复。",
+  "title": "HP / Everyday printing.",
+  "description": "用 HP DeskJet 4255e、Smart Tank 7602 和家庭印制官方影像组织本地工坊场景与组合问答。",
   "status": "ready",
   "features": {
     "moods": ["minimal", "tech"],
@@ -16,16 +16,18 @@
     "headingWeight": ["medium"],
     "geometry": ["small-radius", "rounded"],
     "layering": ["solid"],
-    "visualMedia": ["render", "photo"],
+    "visualMedia": ["photo", "render"],
     "motion": ["feedback"],
     "scenarios": ["product", "tool"]
   },
-  "interactions": ["configure", "form"],
+  "interactions": ["form", "configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "本项目独立虚构演示，非品牌官方页面；业务操作仅在当前页面内存中生效。",
-    "Inter Variable 为本地可分发替代，不含品牌专有字体。",
-    "原创文档/照片打印机、纸张层叠/装订器/墨盒静物替代简单空壳；帮助信息不执行设备命令或冒充维修。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "纸张、工作量与装订组合均为本地工坊示例，不构成采购、耗材兼容或进纸性能承诺。"
   ],
   "references": [
     {
@@ -35,24 +37,19 @@
   ],
   "assets": [
     {
-      "file": "assets/document-printer.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-hero.webp",
+      "source": "HP · https://www.hp.com/content/dam/sites/worldwide/printers/home-printers/redesign-v2/Hero_Banner_Desktop.jpg · https://www.hp.com/us-en/printers/home-printers.html",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/paper-binder-kit.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-deskjet.webp",
+      "source": "HP · https://www.hp.com/content/dam/sites/worldwide/printers/home-printers/faceted-search/desk_jet_4255_e.png · https://www.hp.com/us-en/printers/home-printers.html",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/photo-printer.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "../_shared/photos/workshop.webp",
-      "source": "共享photos/sources.json",
-      "license": "Unsplash License"
+      "file": "assets/official-tank.webp",
+      "source": "HP · https://www.hp.com/content/dam/sites/worldwide/printers/smart-tank-us-update/7602.png · https://www.hp.com/us-en/printers/home-printers.html",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

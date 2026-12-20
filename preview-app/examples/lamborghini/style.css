@@ -66,7 +66,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   opacity: 0.72;
 }
@@ -113,7 +113,7 @@ header button {
 }
 header button,
 header > a:last-child {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   border: 0;
   background: none;
@@ -161,7 +161,7 @@ header > a:last-child {
 .overline,
 .film-controls span,
 .chapter-side {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 2px;
 }
 .hero-copy h1 {
@@ -178,7 +178,7 @@ header > a:last-child {
   padding: 20px 24px;
   display: inline-flex;
   gap: 50px;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 1px;
 }
@@ -202,7 +202,7 @@ header > a:last-child {
   min-width: 250px;
 }
 .film-controls span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.2px;
 }
 .film-controls progress {
@@ -213,7 +213,7 @@ header > a:last-child {
   accent-color: white;
 }
 .film-controls p {
-  font-size: 9px;
+  font-size: 11px;
   color: #999;
   margin: 10px 0 0;
 }
@@ -222,7 +222,7 @@ header > a:last-child {
   bottom: 65px;
   right: 5%;
   writing-mode: vertical-rl;
-  font-size: 8px;
+  font-size: 10px;
   color: #aaa;
 }
 .form {
@@ -266,12 +266,12 @@ dl > div {
   gap: 20px;
 }
 dt {
-  font-size: 9px;
+  font-size: 11px;
   color: #888;
   letter-spacing: 1px;
 }
 dd {
-  font-size: 11px;
+  font-size: 13px;
   margin: 0;
 }
 .aero {
@@ -311,7 +311,7 @@ dd {
   justify-content: center;
 }
 .finishes button {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   display: grid;
   gap: 15px;
@@ -339,7 +339,7 @@ dd {
 }
 #finish-note {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   color: #aaa;
   margin-top: 30px;
 }
@@ -352,7 +352,7 @@ footer {
   gap: 50px;
 }
 footer > span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 footer p {
@@ -370,7 +370,7 @@ dialog > button {
   background: none;
   border: 0;
   letter-spacing: 1px;
-  font-size: 11px;
+  font-size: 13px;
 }
 dialog > a {
   display: block;
@@ -383,7 +383,7 @@ dialog > a {
   border-bottom: 1px solid #333;
 }
 dialog p {
-  font-size: 12px;
+  font-size: 14px;
   color: #aaa;
 }
 @media (max-width: 650px) {
@@ -419,7 +419,7 @@ dialog p {
     margin: 23px 0;
   }
   .gold {
-    font-size: 10px;
+    font-size: 12px;
     padding: 17px 21px;
     gap: 30px;
   }
@@ -486,11 +486,11 @@ dialog p {
   }
   .finishes button {
     padding: 8px;
-    font-size: 9px;
+    font-size: 11px;
   }
   #finish-note {
     line-height: 1.9;
-    font-size: 10px;
+    font-size: 12px;
   }
   footer {
     display: block;
@@ -500,6 +500,120 @@ dialog p {
     margin-top: 22px;
   }
   .hero-copy > span {
-    font-size: 9px;
+    font-size: 11px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.sigil {
+  font-size: 23px;
+  font-family:
+    Inter Variable,
+    sans-serif;
+  transform: none;
+  letter-spacing: -0.8px;
+}
+.reveal {
+  min-height: 820px;
+  height: 100svh;
+  overflow: hidden;
+}
+.reveal > img {
+  padding: 0;
+  object-fit: cover;
+  object-position: 60% center;
+}
+.reveal::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #000b, #0000 72%);
+}
+.hero-copy {
+  top: 27%;
+}
+.finish > img {
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  width: 100%;
+}
+.finishes button {
+  min-width: 130px;
+}
+#gallery-next {
+  clip-path: none;
+  border-radius: 50%;
+}
+#gallery-status {
+  color: #fff;
+  font-size: 13px;
+}
+@media (max-width: 650px) {
+  .sigil {
+    font-size: 16px;
+  }
+  .reveal {
+    min-height: 760px;
+  }
+  .reveal > img {
+    padding: 0;
+    object-position: 60% center;
+  }
+  .hero-copy {
+    top: 22%;
+  }
+  .hero-copy h1 {
+    font-size: 84px;
+  }
+  .film-controls > div {
+    min-width: 0;
+  }
+  .finishes button {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .reveal {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    padding: 115px 24px 120px;
+  }
+  .reveal::after {
+    display: none;
+  }
+  .hero-copy {
+    position: static;
+    order: -1;
+  }
+  .hero-copy .gold {
+    margin-top: 0;
+  }
+  .reveal > img {
+    position: relative;
+    inset: auto;
+    width: calc(100% + 48px);
+    max-width: calc(100% + 48px);
+    height: auto;
+    margin: 28px -24px 0;
+    object-fit: contain;
+    z-index: 0;
+  }
+  .film-controls {
+    bottom: 32px;
   }
 }

@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test'
-test('ferrari: 车漆对应渲染', async ({ page }) => {
+test('ferrari: 车型选择对应实车摄影', async ({ page }) => {
   await page.goto('examples/ferrari/index.html')
   await page.locator('[data-paint=bianco]').click()
-  await expect(page.locator('#paint-car')).toHaveAttribute('alt', /Bianco/)
-  await expect(page.locator('#paint-note')).toContainText('明亮车身')
+  await expect(page.locator('#paint-car')).toHaveAttribute('alt', /Roma/)
+  await expect(page.locator('#paint-note')).toContainText('Grand Touring')
 })
 test('ferrari: 车款组合筛选和无结果恢复', async ({ page }) => {
   await page.goto('examples/ferrari/index.html')

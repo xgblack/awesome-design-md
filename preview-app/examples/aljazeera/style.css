@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -126,13 +126,13 @@ header {
   background: var(--accent);
 }
 .masthead span {
-  font-size: 9px;
+  font-size: 11px;
   max-width: 60px;
   line-height: 1.6;
   letter-spacing: 0.1em;
 }
 header > span {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   margin-left: auto;
 }
@@ -142,7 +142,7 @@ header button {
   color: white;
   border-radius: 99px;
   padding: 8px 20px;
-  font-size: 12px;
+  font-size: 14px;
 }
 nav {
   padding: 0 5%;
@@ -169,14 +169,14 @@ main {
   align-items: center;
   padding: 18px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 12px;
+  font-size: 14px;
 }
 .breaking b {
   color: var(--red);
 }
 .breaking span:last-child {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
 }
 .lead-grid {
@@ -196,7 +196,7 @@ main {
 .eyebrow {
   padding-left: 13px;
   border-left: 8px solid var(--accent);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 300;
   margin: 24px 0 15px;
 }
@@ -216,7 +216,7 @@ h2 {
   color: #444;
 }
 .lead-story > span {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
 }
 .lead-grid aside {
@@ -258,7 +258,7 @@ aside p {
   line-height: 1;
 }
 #issue-status {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
 }
 .replay {
@@ -280,7 +280,7 @@ aside p {
   border: 0;
   border-radius: 99px;
   padding: 12px 20px;
-  font-size: 12px;
+  font-size: 14px;
   background: #111;
   color: white;
   margin: 8px 8px 0 0;
@@ -312,7 +312,7 @@ aside p {
 #updates time {
   font-weight: 900;
   color: var(--red);
-  font-size: 12px;
+  font-size: 14px;
 }
 #updates h3 {
   font-size: 20px;
@@ -332,7 +332,7 @@ aside p {
 footer {
   padding: 35px 5%;
   border-top: 1px solid var(--line);
-  font-size: 10px;
+  font-size: 12px;
   color: #666;
 }
 @media (max-width: 700px) {
@@ -363,7 +363,7 @@ footer {
     padding: 0 20px;
   }
   .breaking {
-    font-size: 10px;
+    font-size: 12px;
     gap: 10px;
   }
   .breaking span:last-child {
@@ -416,7 +416,7 @@ footer {
   padding: 12px 18px;
   border: 0;
   margin-top: 23px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .full-report {
   padding: 65px 6%;
@@ -429,7 +429,7 @@ footer {
   line-height: 1.25;
 }
 .report-byline {
-  font-size: 11px;
+  font-size: 13px;
   color: #888;
 }
 .report-prose {
@@ -457,7 +457,7 @@ footer {
   background: #171717;
   color: white;
   padding: 13px 19px;
-  font-size: 12px;
+  font-size: 14px;
 }
 @media (max-width: 650px) {
   .full-report {
@@ -476,4 +476,13 @@ footer {
   .report-prose blockquote {
     font-size: 20px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

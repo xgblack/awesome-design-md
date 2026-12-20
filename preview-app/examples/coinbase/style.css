@@ -168,7 +168,7 @@ nav {
   overflow: hidden;
 }
 .hero > div > p:first-child {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.8px;
   color: #b1b6be;
 }
@@ -202,7 +202,7 @@ nav {
   border: 1px solid #31343a;
 }
 .budget-card > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #b4b8c0;
 }
 .budget-card h2 {
@@ -217,7 +217,7 @@ nav {
   color: #aaa;
 }
 .budget-card p {
-  font-size: 11px;
+  font-size: 13px;
   color: #aaa;
 }
 .budget-card > div {
@@ -225,7 +225,7 @@ nav {
   justify-content: space-between;
   border-top: 1px solid #35373e;
   padding: 16px 0;
-  font-size: 12px;
+  font-size: 14px;
 }
 .budget-card b {
   font-family: 'JetBrains Mono Variable', monospace;
@@ -237,7 +237,7 @@ nav {
   padding: 12px;
   text-align: center;
   border-radius: 100px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .coin {
   background: #0052ff;
@@ -267,7 +267,7 @@ nav {
   z-index: 2;
 }
 .mini span {
-  font-size: 11px;
+  font-size: 13px;
   color: #666;
 }
 .mini strong {
@@ -277,7 +277,7 @@ nav {
   margin: 20px 0;
 }
 .mini i {
-  font-size: 9px;
+  font-size: 11px;
   font-style: normal;
   color: #555;
 }
@@ -289,7 +289,7 @@ nav {
 }
 .method > span {
   grid-column: 1/3;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 .method h2 {
@@ -315,7 +315,7 @@ nav {
   margin-bottom: 40px;
 }
 .practice-head p {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: #5b616e;
 }
@@ -325,7 +325,7 @@ nav {
   letter-spacing: -0.6px;
 }
 .practice-head label {
-  font-size: 11px;
+  font-size: 13px;
 }
 select {
   display: block;
@@ -389,11 +389,11 @@ output {
   letter-spacing: -1px;
 }
 .balance p {
-  font-size: 12px;
+  font-size: 14px;
   min-height: 38px;
 }
 .balance small {
-  font-size: 10px;
+  font-size: 12px;
   display: block;
   color: #5b616e;
   margin-top: 15px;
@@ -408,7 +408,7 @@ output {
   align-items: center;
 }
 .story span {
-  font-size: 10px;
+  font-size: 12px;
   color: #aaa;
 }
 .story h2 {
@@ -427,7 +427,7 @@ footer {
   display: flex;
   justify-content: space-between;
   padding: 40px 6%;
-  font-size: 12px;
+  font-size: 14px;
   color: #5b616e;
 }
 footer strong {
@@ -447,7 +447,7 @@ footer strong {
   }
   header .pill {
     margin-left: auto;
-    font-size: 11px;
+    font-size: 13px;
     padding: 12px;
   }
   .hero {
@@ -492,7 +492,7 @@ footer strong {
     padding: 60px 24px;
   }
   .method > span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .method h2 {
     font-size: 39px;
@@ -525,7 +525,7 @@ footer strong {
     margin-top: 12px;
   }
   .fields label {
-    font-size: 12px;
+    font-size: 14px;
   }
   .fields input {
     width: 115px;
@@ -569,11 +569,11 @@ footer strong {
 }
 .asset-quantities strong {
   font-family: 'JetBrains Mono Variable', monospace;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
 }
 .sample-prices {
-  font-size: 11px;
+  font-size: 13px;
   max-width: 800px;
   color: #5b616e;
   margin-top: 38px;
@@ -590,6 +590,15 @@ footer strong {
     width: 100%;
   }
   .asset-quantities strong {
-    font-size: 11px;
+    font-size: 13px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

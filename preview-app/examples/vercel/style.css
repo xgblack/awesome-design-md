@@ -93,7 +93,7 @@ nav {
   display: flex;
   gap: 28px;
   align-items: center;
-  font-size: 12px;
+  font-size: 14px;
 }
 nav a {
   text-decoration: none;
@@ -105,7 +105,7 @@ nav a {
   padding: 12px 20px;
   border-radius: 100px;
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
   display: inline-block;
 }
 .hero {
@@ -206,7 +206,7 @@ h1 {
   font-weight: 500;
 }
 .hero-card a {
-  font-size: 11px;
+  font-size: 13px;
   text-decoration: none;
 }
 .delivery {
@@ -225,7 +225,7 @@ h2 {
   font-weight: 600;
 }
 .title label {
-  font-size: 10px;
+  font-size: 12px;
 }
 select {
   display: block;
@@ -234,7 +234,7 @@ select {
   border-radius: 6px;
   padding: 10px;
   background: white;
-  font-size: 11px;
+  font-size: 13px;
   max-width: 100%;
 }
 .pipeline {
@@ -268,7 +268,7 @@ select {
   font-weight: 500;
 }
 .pipeline small {
-  font-size: 10px;
+  font-size: 12px;
   color: #777;
 }
 .pipeline .active {
@@ -314,7 +314,7 @@ select {
   flex-wrap: wrap;
 }
 .actions button {
-  font-size: 10px;
+  font-size: 12px;
   border-radius: 6px;
   padding: 10px 13px;
 }
@@ -326,11 +326,11 @@ select {
   display: flex;
   gap: 5px;
   align-items: center;
-  font-size: 9px;
+  font-size: 11px;
   color: #666;
 }
 .console > p {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 .preview-bar {
@@ -350,7 +350,7 @@ select {
   color: #3c3a31;
 }
 #page-preview > span:first-child {
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 1.4px;
 }
 #page-preview h3 {
@@ -362,10 +362,10 @@ select {
   margin: 22px 0;
 }
 #page-preview p {
-  font-size: 11px;
+  font-size: 13px;
 }
 #page-preview small {
-  font-size: 8px;
+  font-size: 10px;
   color: #777;
 }
 .preview-rule {
@@ -398,7 +398,7 @@ select {
 }
 footer {
   padding: 28px 5%;
-  font-size: 10px;
+  font-size: 12px;
   display: flex;
   justify-content: space-between;
   color: #666;
@@ -417,7 +417,7 @@ footer {
     gap: 0;
   }
   nav .pill {
-    font-size: 10px;
+    font-size: 12px;
     padding: 10px 13px;
   }
   .hero {
@@ -472,8 +472,17 @@ footer {
     gap: 0;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.8;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

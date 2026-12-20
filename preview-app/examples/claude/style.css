@@ -101,7 +101,7 @@ nav {
   display: flex;
   align-items: center;
   gap: 28px;
-  font-size: 12px;
+  font-size: 14px;
 }
 nav a {
   text-decoration: none;
@@ -121,7 +121,7 @@ nav a {
   min-height: 600px;
 }
 .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1.3px;
   color: var(--muted);
 }
@@ -169,7 +169,7 @@ h1 {
   align-items: center;
   justify-content: space-between;
   gap: 18px;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
 }
 select {
@@ -178,7 +178,7 @@ select {
   border-radius: 6px;
   padding: 9px 12px;
   color: var(--ink);
-  font-size: 11px;
+  font-size: 13px;
   margin-left: 8px;
 }
 .reading-grid {
@@ -201,7 +201,7 @@ select {
   background: transparent;
   color: var(--muted);
   padding: 8px 18px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .tabs button[aria-pressed='true'] {
   background: var(--ink);
@@ -231,10 +231,10 @@ h2 {
   padding: 7px 11px;
   border-radius: 5px;
   color: var(--ink);
-  font-size: 11px;
+  font-size: 13px;
 }
 .summary .small {
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.7;
   color: var(--muted);
   min-height: 0;
@@ -298,7 +298,7 @@ h3 {
   letter-spacing: -1.5px;
 }
 .closing a {
-  font-size: 12px;
+  font-size: 14px;
   text-underline-offset: 7px;
 }
 footer {
@@ -307,7 +307,7 @@ footer {
   padding: 28px 6%;
   display: flex;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 13px;
 }
 @media (max-width: 650px) {
   header {
@@ -346,7 +346,7 @@ footer {
   .desk-head {
     padding: 16px;
     flex-wrap: wrap;
-    font-size: 9px;
+    font-size: 11px;
   }
   .reading-grid {
     grid-template-columns: 1fr;
@@ -383,8 +383,17 @@ footer {
     font-size: 48px;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.8;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -66,7 +66,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   opacity: 0.72;
 }
@@ -103,7 +103,7 @@ body {
   text-align: center;
   background: #fafafa;
   padding: 12px 24px;
-  font-size: 12px;
+  font-size: 14px;
 }
 .announcement a {
   color: var(--blue);
@@ -152,7 +152,7 @@ header > .pill {
   padding: 40px 24px 20px;
 }
 .rank {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   font-weight: 500;
   color: var(--rank);
@@ -183,7 +183,7 @@ h1 {
   margin: -30px auto -25px;
 }
 .hero-note {
-  font-size: 10px;
+  font-size: 12px;
   color: #677580;
   display: block;
 }
@@ -291,7 +291,7 @@ h2 {
   margin-bottom: 27px;
 }
 .kit-options dt {
-  font-size: 11px;
+  font-size: 13px;
   color: #8c8c8c;
 }
 .kit-options dd {
@@ -299,7 +299,7 @@ h2 {
   margin: 12px 0 0;
 }
 .kit-options label {
-  font-size: 12px;
+  font-size: 14px;
   display: block;
   margin-bottom: 10px;
 }
@@ -313,7 +313,7 @@ h2 {
   font-size: 14px;
 }
 #kit-status {
-  font-size: 11px;
+  font-size: 13px;
   min-height: 36px;
   color: #576c7a;
 }
@@ -324,7 +324,7 @@ h2 {
 }
 .kit-options ul {
   padding-left: 18px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.9;
   color: #595959;
 }
@@ -348,7 +348,7 @@ h2 {
   object-fit: cover;
 }
 .explore .demo-note {
-  font-size: 10px;
+  font-size: 12px;
   display: block;
   margin-top: 25px;
 }
@@ -361,7 +361,7 @@ footer .logo {
   color: #fff;
 }
 footer > p {
-  font-size: 12px;
+  font-size: 14px;
   color: #aeb6ba;
   margin-top: 25px;
 }
@@ -370,7 +370,7 @@ footer .demo-note {
 }
 @media (max-width: 650px) {
   .announcement {
-    font-size: 10px;
+    font-size: 12px;
     padding: 11px 15px;
     line-height: 1.7;
   }
@@ -389,7 +389,7 @@ footer .demo-note {
     gap: 16px;
   }
   nav a {
-    font-size: 11px;
+    font-size: 13px;
   }
   nav a:last-child {
     display: none;
@@ -412,7 +412,7 @@ footer .demo-note {
     margin: 10px auto -5px;
   }
   .hero-note {
-    font-size: 9px;
+    font-size: 11px;
   }
   .product-tiles {
     grid-template-columns: 1fr;
@@ -440,7 +440,7 @@ footer .demo-note {
     gap: 8px;
   }
   .tasks button {
-    font-size: 12px;
+    font-size: 14px;
     padding: 11px 16px;
   }
   .kit {
@@ -472,7 +472,53 @@ footer .demo-note {
     padding: 45px 24px;
   }
   .rank {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.08em;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero {
+  background: #ecf0f2;
+  min-height: 790px;
+}
+.hero > img {
+  height: 440px;
+  width: min(1100px, 94%);
+  object-fit: contain;
+  margin: auto;
+}
+.product-tiles article img {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+}
+.kit-visual img {
+  width: 100%;
+  height: 430px;
+  object-fit: contain;
+}
+@media (max-width: 650px) {
+  .hero {
+    min-height: 690px;
+  }
+  .hero > img {
+    height: 300px;
+  }
+  .product-tiles article img {
+    height: 270px;
+  }
+  .kit-visual img {
+    height: 300px;
   }
 }

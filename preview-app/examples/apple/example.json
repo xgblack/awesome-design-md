@@ -1,6 +1,6 @@
 {
-  "title": "Quiet One",
-  "description": "原创桌面音响产品展厅：三种色款、分层声学概念、具体金属底座与编织连接线，以及两款机型比较。",
+  "title": "HomePod mini",
+  "description": "以 Apple 官方 HomePod mini 影像呈现产品细节、家庭声音场景与配色对照。",
   "status": "ready",
   "features": {
     "moods": ["minimal", "cinematic"],
@@ -23,9 +23,11 @@
   "interactions": ["configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "本项目独立虚构演示，非品牌官方页面；业务操作仅在当前页面内存中生效。",
-    "Inter Variable 为本地可分发替代，不含品牌专有字体。",
-    "提升网孔/织物与结构层次；配件由字符替换为独立产品形体，比较机型各有独立图。所有声学内容为原创概念，不是实测。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "比较对象为同一 HomePod mini 的表面配色，不是不同声学机型。彩色特写保持官方原始取景。"
   ],
   "references": [
     {
@@ -35,44 +37,29 @@
   ],
   "assets": [
     {
-      "file": "assets/braided-cable.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-hero.webp",
+      "source": "Apple · https://www.apple.com/v/homepod-mini/o/images/overview/media-hero/hero_endframe__duismdpxrcq6_large_2x.jpg · https://www.apple.com/homepod-mini/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/desk-stand.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-white.webp",
+      "source": "Apple · https://www.apple.com/v/homepod-mini/o/images/overview/product-viewer/colors_white__ntxplohjqhui_large_2x.jpg · https://www.apple.com/homepod-mini/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/speaker-chalk.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-black.webp",
+      "source": "Apple · https://www.apple.com/v/homepod-mini/o/images/overview/product-viewer/colors_midnight__bug5dqceexyq_large_2x.jpg · https://www.apple.com/homepod-mini/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/speaker-exploded.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-blue.webp",
+      "source": "Apple · https://www.apple.com/v/homepod-mini/o/images/overview/product-viewer/colors_blue__dhuqgzaad12e_large_2x.jpg · https://www.apple.com/homepod-mini/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/speaker-mini.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/speaker-night.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/speaker-studio.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/speaker-tide.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-room.webp",
+      "source": "Apple · https://www.apple.com/v/homepod-mini/o/images/overview/product-stories/surround_sound__b8amy17vcx8i_large_2x.jpg · https://www.apple.com/homepod-mini/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

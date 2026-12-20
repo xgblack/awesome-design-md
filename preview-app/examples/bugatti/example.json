@@ -1,6 +1,6 @@
 {
-  "title": "AUREL Atelier / An exercise in restraint",
-  "description": "探索原创高性能 GT 的外观、座舱材质与工艺；概念规格，无采购或性能实测。",
+  "title": "BUGATTI / The art of listening.",
+  "description": "通过 Bugatti Newsroom 的 Tourbillon 声学与工艺幕后影像，切换观察主题并阅读工艺笔记。",
   "status": "ready",
   "features": {
     "moods": ["luxury", "cinematic"],
@@ -16,16 +16,18 @@
     "headingWeight": ["regular"],
     "geometry": ["pill", "square"],
     "layering": ["lines"],
-    "visualMedia": ["render"],
+    "visualMedia": ["photo"],
     "motion": ["feedback"],
     "scenarios": ["product"]
   },
   "interactions": ["configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "原创虚构品牌与概念产品，非官方页面；操作仅在当前页面内存生效，不提交真实业务。",
-    "本地 Saira Condensed 400 / Cormorant Garamond / JetBrains Mono 替代三款商业字形。",
-    "全新原创 GT 车身、机械轮毂与座舱材质渲染；旧天文钟素材保留但不再被使用。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "车型首屏保持声学测试摄影，主题画廊切换声学、聆听和表面工艺影像，不模拟涂装。"
   ],
   "references": [
     {
@@ -39,24 +41,19 @@
   ],
   "assets": [
     {
-      "file": "assets/aurel-argent.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-study-1.webp",
+      "source": "Bugatti · https://bugatti-newsroom.imgix.net/6b23c37b37115cfcb93b407a/07-2612-bugatti-tourbillon-bts-ep-20-pt2.jpg?auto=format,compress&w=1920 · https://newsroom.bugatti.com/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/aurel-noir.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-study-2.webp",
+      "source": "Bugatti · https://bugatti-newsroom.imgix.net/6b23c352c87e7309e5787c37/06-2612-bugatti-tourbillon-bts-ep-20-pt2.jpg?auto=format,compress&w=1920 · https://newsroom.bugatti.com/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/aurel-ivory.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/cabin.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-study-3.webp",
+      "source": "Bugatti · https://bugatti-newsroom.imgix.net/6b23c329c87e7309e5787c36/05-2612-bugatti-tourbillon-bts-ep-20-pt2.jpg?auto=format,compress&w=1920 · https://newsroom.bugatti.com/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

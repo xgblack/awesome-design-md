@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -153,7 +153,7 @@ header > button {
   padding: 0 24px;
 }
 .intro > p {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.17em;
 }
 h1 {
@@ -180,7 +180,7 @@ h1 {
   color: #fff;
 }
 #pin-status {
-  font-size: 11px;
+  font-size: 13px;
   color: #666;
   padding: 10px 3%;
 }
@@ -220,7 +220,7 @@ h1 {
   display: block;
   padding: 0 12px 14px;
   color: #777;
-  font-size: 10px;
+  font-size: 12px;
 }
 .editorial {
   background: #e5e5e0;
@@ -235,7 +235,7 @@ h1 {
   padding: 55px;
 }
 .editorial span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.1em;
 }
 .editorial h2 {
@@ -254,7 +254,7 @@ h1 {
 }
 footer {
   padding: 35px 3%;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.9;
   color: #666;
 }
@@ -336,7 +336,7 @@ dialog h2 {
     column-gap: 10px;
   }
   .pin span {
-    font-size: 11px;
+    font-size: 13px;
     padding: 10px 9px 5px;
   }
   .pin small {
@@ -373,4 +373,13 @@ dialog h2 {
 header > button,
 #save-pin {
   border-radius: 16px;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

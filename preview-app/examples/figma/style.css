@@ -289,7 +289,7 @@ select {
   min-height: 90px;
 }
 .sticky > button:last-child {
-  font-size: 10px;
+  font-size: 12px;
   border: 0;
   background: transparent;
   color: #444;
@@ -325,10 +325,10 @@ input {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 14px;
 }
 .board-bottom button {
-  font-size: 12px;
+  font-size: 14px;
   padding: 9px 14px;
   color: #111;
   background: transparent;
@@ -439,7 +439,7 @@ dialog button {
     padding: 45px 24px 60px;
   }
   .tape {
-    font-size: 8px;
+    font-size: 10px;
     letter-spacing: 0;
   }
   .hero h1 {
@@ -466,7 +466,7 @@ dialog button {
     margin-bottom: 25px;
   }
   .intro > span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .board-band {
     padding: 40px 16px;
@@ -489,7 +489,7 @@ dialog button {
   .board-title > span {
     display: block;
     margin-bottom: 10px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .stickies {
     display: block;
@@ -574,13 +574,13 @@ dialog button {
   background: #fff;
 }
 .components > small {
-  font-size: 10px;
+  font-size: 12px;
 }
 .components > button[data-component] {
   display: block;
   width: 100%;
   text-align: left;
-  font-size: 11px;
+  font-size: 13px;
   padding: 12px;
   border: 1px solid transparent;
   background: white;
@@ -601,14 +601,14 @@ dialog button {
   margin: 25px 0;
 }
 .components label {
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 23px;
 }
 .components input,
 .components select {
   width: 100%;
   min-width: 0;
-  font-size: 11px;
+  font-size: 13px;
   border: 1px solid #a99ab9;
   border-radius: 5px;
   padding: 10px;
@@ -618,7 +618,7 @@ dialog button {
   background: #151018;
   color: white;
   border-radius: 100px;
-  font-size: 11px;
+  font-size: 13px;
   padding: 10px 15px;
 }
 .design-canvas {
@@ -645,7 +645,7 @@ dialog button {
   gap: 14px;
   padding: 15px;
   border-bottom: 1px solid #e5e0ea;
-  font-size: 8px;
+  font-size: 10px;
 }
 .app-nav > b {
   font-size: 15px;
@@ -661,7 +661,7 @@ dialog button {
   background: #f6d4bc;
   border-radius: 100%;
   padding: 6px;
-  font-size: 8px;
+  font-size: 10px;
 }
 .app-content {
   padding: 24px;
@@ -680,7 +680,7 @@ dialog button {
   line-height: 1.1;
 }
 .app-content > p {
-  font-size: 10px;
+  font-size: 12px;
   color: #756d80;
 }
 .product-card {
@@ -704,7 +704,7 @@ dialog button {
   overflow-wrap: anywhere;
 }
 .product-card p {
-  font-size: 9px;
+  font-size: 11px;
   color: #756d80;
   line-height: 1.7;
 }
@@ -716,7 +716,7 @@ dialog button {
   margin-top: 20px;
 }
 .product-card b {
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 480;
   background: #e7d6f5;
   padding: 5px 8px;
@@ -731,7 +731,7 @@ dialog button {
   border: 0;
   border-radius: 100px;
   color: white;
-  font-size: 9px;
+  font-size: 11px;
   padding: 10px 14px;
   min-height: 35px;
   margin-top: 18px;
@@ -753,7 +753,7 @@ dialog button {
   flex-shrink: 0;
 }
 .phone-top {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 540;
   margin-bottom: 25px;
 }
@@ -776,7 +776,7 @@ dialog button {
   margin-top: 15px;
 }
 .phone-card h4 {
-  font-size: 12px;
+  font-size: 14px;
   margin: 14px 0;
   line-height: 1.4;
 }
@@ -802,12 +802,12 @@ dialog button {
     monospace;
 }
 .review p {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.7;
   overflow-wrap: anywhere;
 }
 .review label {
-  font-size: 11px;
+  font-size: 13px;
 }
 .review form > div {
   display: flex;
@@ -815,20 +815,20 @@ dialog button {
   margin-top: 10px;
 }
 .review input {
-  font-size: 11px;
+  font-size: 13px;
   min-width: 0;
   width: 100%;
   padding: 11px;
 }
 .review button {
-  font-size: 10px;
+  font-size: 12px;
   white-space: nowrap;
   padding: 10px 13px;
 }
 .components #error,
 .review #comment-error {
   color: #9c2929;
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.7;
 }
 @media (max-width: 700px) {
@@ -839,7 +839,7 @@ dialog button {
   .design-toolbar span {
     display: block;
     margin-bottom: 8px;
-    font-size: 8px;
+    font-size: 10px;
   }
   .design-layout {
     display: flex;
@@ -894,4 +894,13 @@ dialog button {
   display: inline-flex;
   align-items: center;
   width: fit-content;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -12,10 +12,10 @@ test('三问答全才给器材组合，结果图随印制任务改变', async ({
   await page.locator('#binding').selectOption('yes')
   await page.getByRole('button', { name: '查看推荐组合' }).click()
   await expect(page.locator('#recommendation')).toContainText('骑马钉')
-  await expect(page.locator('#recommended-device')).toHaveAttribute('src', /photo-printer/)
+  await expect(page.locator('#recommended-device')).toHaveAttribute('src', /official-tank/)
   await page.locator('#print-kind').selectOption('text')
   await page.getByRole('button', { name: '查看推荐组合' }).click()
-  await expect(page.locator('#recommended-device')).toHaveAttribute('src', /document-printer/)
+  await expect(page.locator('#recommended-device')).toHaveAttribute('src', /official-deskjet/)
   await expect(page.locator('#recommendation')).toContainText('100gsm')
 })
 test('帮助分支可返回且不暗示实际执行维修', async ({ page }) => {

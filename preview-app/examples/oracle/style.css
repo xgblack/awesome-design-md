@@ -149,7 +149,7 @@ nav {
   margin-left: auto;
 }
 header > span {
-  font-size: 10px;
+  font-size: 12px;
   color: #68615c;
 }
 .subnav {
@@ -158,7 +158,7 @@ header > span {
   display: flex;
   gap: 35px;
   padding: 18px 6%;
-  font-size: 12px;
+  font-size: 14px;
   position: sticky;
   top: 0;
   z-index: 3;
@@ -171,7 +171,7 @@ header > span {
   padding: 65px 9% 75px;
 }
 .hero > span {
-  font-size: 12px;
+  font-size: 14px;
   color: #68615c;
 }
 .hero h1 {
@@ -267,7 +267,7 @@ button {
   padding: 18px 12px;
   background: #dfdad4;
   border-left: 5px solid #aba199;
-  font-size: 9px;
+  font-size: 11px;
   font-style: normal;
   letter-spacing: 0.5px;
 }
@@ -281,20 +281,20 @@ button {
   font-size: 14px;
 }
 .index-box p {
-  font-size: 9px;
+  font-size: 11px;
   color: #c7bfb9;
   margin: 20px 0 0;
 }
 .archive-illustration > small {
   grid-column: 1/4;
-  font-size: 8px;
+  font-size: 10px;
   color: #77716c;
 }
 .materials {
   padding: 75px 9%;
 }
 .materials > div:first-child > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #68615c;
 }
 .materials h2 {
@@ -305,7 +305,7 @@ button {
   color: #68615c;
 }
 .search {
-  font-size: 12px;
+  font-size: 14px;
   max-width: 480px;
   margin-top: 35px;
 }
@@ -328,7 +328,7 @@ button {
   border-bottom: 1px solid #e4e1dd;
 }
 .document-row > span {
-  font-size: 10px;
+  font-size: 12px;
   color: #68615c;
 }
 .document-row h3 {
@@ -343,7 +343,7 @@ button {
 }
 .document-row button {
   padding: 10px 16px;
-  font-size: 12px;
+  font-size: 14px;
   background: white;
   color: #312d2a;
   border: 1px solid #d4cfca;
@@ -370,7 +370,7 @@ footer {
   display: flex;
   justify-content: space-between;
   padding: 40px 6%;
-  font-size: 11px;
+  font-size: 13px;
   color: #68615c;
 }
 footer strong {
@@ -378,7 +378,7 @@ footer strong {
   color: #312d2a;
 }
 dialog > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #68615c;
 }
 dialog h2 {
@@ -412,7 +412,7 @@ dialog p {
     gap: 25px;
     white-space: nowrap;
     overflow: auto;
-    font-size: 10px;
+    font-size: 12px;
   }
   .subnav > a:first-child {
     margin: 0;
@@ -447,7 +447,7 @@ dialog p {
     padding: 15px 8px;
   }
   .index-box {
-    font-size: 11px;
+    font-size: 13px;
     padding: 20px 10px;
   }
   .materials {
@@ -464,7 +464,7 @@ dialog p {
     font-size: 19px;
   }
   .document-row p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .teal {
     display: block;
@@ -487,4 +487,13 @@ dialog p {
 
 .approach h2 {
   text-wrap: balance;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

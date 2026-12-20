@@ -246,3 +246,7 @@ Before opening a PR, please [open an issue](https://github.com/VoltAgent/awesome
 MIT License - see [LICENSE](LICENSE)
 
 This repository is a curated collection of design system documents extracted from public websites. All DESIGN.md files are provided "as is" without warranty. The extracted design tokens represent publicly visible CSS values. We do not claim ownership of any site's visual identity. These documents exist to help AI agents generate consistent UI.
+
+### Preview media
+
+The independent examples in preview-app/ include official brand images and third-party photography. These assets retain their original rights and are excluded from the repository MIT license. Individual sources, authors, licenses, and conversion details are recorded in [preview media notices](preview-app/public/licenses/official-media/README.md). Official brand imagery has no additional open redistribution permission. Review the applicable rights before publishing or redistributing those assets.

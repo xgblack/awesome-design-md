@@ -164,7 +164,7 @@ button {
   overflow: hidden;
 }
 .hero > span {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.8px;
   color: #686b82;
 }
@@ -220,7 +220,7 @@ button {
   position: absolute;
   top: 270px;
   left: 40px;
-  font-size: 8px;
+  font-size: 10px;
   color: #686b82;
   letter-spacing: 0.5px;
 }
@@ -250,7 +250,7 @@ button {
   margin: 30px 0;
 }
 .controls label {
-  font-size: 12px;
+  font-size: 14px;
   color: #686b82;
 }
 .controls input,
@@ -291,7 +291,7 @@ button {
   font-weight: 600;
 }
 .collection-row small {
-  font-size: 12px;
+  font-size: 14px;
   color: #686b82;
 }
 .collection-row p {
@@ -301,7 +301,7 @@ button {
 .collection-row button {
   background: #f0eaff;
   color: #5741d8;
-  font-size: 12px;
+  font-size: 14px;
   padding: 12px;
 }
 .collection-row button[aria-pressed='true'] {
@@ -319,7 +319,7 @@ button {
   margin-top: 30px;
 }
 .compare > div > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #686b82;
 }
 .compare p {
@@ -327,7 +327,7 @@ button {
   font-size: 14px;
 }
 #notice {
-  font-size: 12px;
+  font-size: 14px;
   color: #5741d8;
   min-height: 20px;
 }
@@ -339,7 +339,7 @@ button {
   gap: 12%;
 }
 .guide small {
-  font-size: 11px;
+  font-size: 13px;
   color: #686b82;
 }
 .guide h2 {
@@ -362,7 +362,7 @@ button {
   position: absolute;
   left: 0;
   top: 4px;
-  font-size: 12px;
+  font-size: 14px;
   color: #686b82;
 }
 .guide h3 {
@@ -376,7 +376,7 @@ button {
 }
 footer {
   padding: 40px 8%;
-  font-size: 12px;
+  font-size: 14px;
   color: #686b82;
 }
 dialog {
@@ -420,7 +420,7 @@ dialog h2 {
   }
   header .primary {
     margin-left: auto;
-    font-size: 10px;
+    font-size: 12px;
     padding: 12px;
   }
   .hero {
@@ -428,7 +428,7 @@ dialog h2 {
     min-height: 0;
   }
   .hero > span {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.2px;
   }
   .hero h1 {
@@ -468,7 +468,7 @@ dialog h2 {
   .controls input,
   .controls select {
     width: 100%;
-    font-size: 12px;
+    font-size: 14px;
     padding: 10px;
   }
   .collection-row {
@@ -488,7 +488,7 @@ dialog h2 {
     display: none;
   }
   .collection-row button {
-    font-size: 10px;
+    font-size: 12px;
     padding: 10px;
   }
   .compare {
@@ -514,4 +514,13 @@ dialog h2 {
   #comparison-body section {
     margin-bottom: 15px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

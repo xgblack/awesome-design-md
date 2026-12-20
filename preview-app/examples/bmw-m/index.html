@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>APEX / 性能汽车文化档案 · 独立风格示例</title>
+    <title>BMW M / 性能汽车文化档案 · 独立风格示例</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <header>
-      <a href="#">APEX<span aria-hidden="true"></span></a>
+      <a href="#">BMW M<span aria-hidden="true"></span></a>
       <nav aria-label="章节">
         <a href="#stories">THE ARCHIVE</a><a href="#engineering">ENGINEERING</a>
       </nav>
@@ -16,19 +16,16 @@
     </header>
     <main>
       <section class="hero">
-        <img
-          src="../_shared/photos/sportscar.webp"
-          alt="室内停放的双门跑车，许可汽车文化参考摄影"
-        />
+        <img src="./assets/official-bmw-m4.webp" alt="BMW M4 实车摄影，Vauxford，CC BY-SA 4.0" />
         <div>
           <p>THE MOMENT BEFORE.</p>
-          <h1>EVERY LINE.<br />EVERY SECOND.</h1>
+          <h1 lang="en">EVERY LINE.<br />EVERY SECOND.</h1>
           <p class="hero-deck">
             从整备、视线，到出发前的一次深呼吸。<br />关于性能汽车，也关于保持清醒。
           </p>
           <a href="#stories">EXPLORE THE ARCHIVE <span aria-hidden="true">↗</span></a>
         </div>
-        <small>STATIC AUTOMOTIVE REFERENCE / 非本刊车型或真实赛事记录</small>
+        <small>STATIC AUTOMOTIVE REFERENCE / BMW M4 / 非赛事记录</small>
       </section>
       <section id="technical" class="technical">
         <div>
@@ -57,16 +54,16 @@
           <h2>STORIES FROM<br />THE PADDOCK.</h2>
           <div class="filters">
             <label
-              >车型主题<select id="model">
-                <option value="all">全部车型</option>
-                <option value="gt">四门 GT</option>
-                <option value="coupe">双门跑车</option>
+              >阅读主题<select id="model">
+                <option value="all">全部主题</option>
+                <option value="gt">车身造型</option>
+                <option value="coupe">静态与图解</option>
               </select></label
             ><label
               >档案场景<select id="track">
                 <option value="all">全部场景</option>
                 <option value="body">车身观察</option>
-                <option value="garage">整备车库</option>
+                <option value="garage">静态展示</option>
                 <option value="course">封闭场地概念</option>
               </select></label
             >
@@ -74,20 +71,20 @@
         </div>
         <div class="stories">
           <article data-model="gt" data-track="body">
-            <button class="photo" data-gallery="0" aria-label="查看四门 GT 车身档案相册">
-              <img src="../_shared/photos/car.webp" alt="四门汽车侧后方的许可道路摄影" />
+            <button class="photo" data-gallery="0" aria-label="查看 BMW M4 车身档案相册">
+              <img src="./assets/official-bmw-m4.webp" alt="BMW M4 前侧方实车摄影" />
             </button>
-            <p>GT / BODY STUDY / 01</p>
+            <p>M4 / BODY STUDY / 01</p>
             <h3>一段曲线之前。</h3>
-            <p>尾灯、肩线与光的交界。借一张道路摄影观察车身比例，不将它称为封闭赛道实拍。</p>
+            <p>车头、肩线与光的交界。从 M4 的前侧方影像观察车身比例。</p>
           </article>
           <article data-model="coupe" data-track="garage">
-            <button class="photo" data-gallery="1" aria-label="查看双门跑车整备档案相册">
-              <img src="../_shared/photos/sportscar.webp" alt="室内停放的双门跑车许可摄影" />
+            <button class="photo" data-gallery="1" aria-label="查看静态与图解整备档案相册">
+              <img src="./assets/official-bmw-m4.webp" alt="室内停放的静态与图解许可摄影" />
             </button>
-            <p>COUPÉ / GARAGE / 02</p>
-            <h3>在车库，安静下来。</h3>
-            <p>熄火后留下的轮廓和机械感。一次静态的准备观察，不是品牌车型评测。</p>
+            <p>M4 / STATIC STUDY / 02</p>
+            <h3>让细节，慢慢浮现。</h3>
+            <p>借同一张影像的近景构图，观察轮毂与前部线条。</p>
           </article>
           <article data-model="coupe" data-track="course">
             <button class="photo" data-gallery="2" aria-label="查看原创封闭场地图解相册">
@@ -142,7 +139,12 @@
         <p>独立虚构文化档案。仅使用许可摄影与原创工程插画；无赛事报名、性能实测或道路竞速功能。</p>
       </section>
     </main>
-    <footer>APEX / INDEPENDENT MOTORSPORT EDITORIAL STUDY</footer>
+    <footer>
+      BMW M / INDEPENDENT MOTORSPORT EDITORIAL STUDY
+      <p class="demo-note">
+        BMW M 非官方设计示例。M4 摄影 Vauxford，CC BY-SA 4.0。原图与许可见示例详情。
+      </p>
+    </footer>
     <dialog id="photo-viewer" aria-label="汽车文化档案相册">
       <button id="viewer-close">CLOSE ×</button><img id="gallery-image" alt="所选档案影像" />
       <div>

@@ -91,7 +91,7 @@ header > a {
 nav {
   display: flex;
   gap: 25px;
-  font-size: 12px;
+  font-size: 14px;
 }
 nav a {
   text-decoration: none;
@@ -140,7 +140,7 @@ main {
   background: none;
   border: 0;
   color: var(--dim);
-  font-size: 10px;
+  font-size: 12px;
   padding: 2px;
 }
 .black {
@@ -151,10 +151,10 @@ main {
   color: white;
   padding: 12px 22px;
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
 }
 .caption {
-  font-size: 10px !important;
+  font-size: 12px !important;
   color: #777 !important;
   margin-top: 18px;
 }
@@ -179,7 +179,7 @@ h2 {
 }
 label {
   display: block;
-  font-size: 11px;
+  font-size: 13px;
   margin: 24px 0 9px;
 }
 select {
@@ -188,7 +188,7 @@ select {
   padding: 10px 15px;
   background: white;
   width: 100%;
-  font-size: 12px;
+  font-size: 14px;
 }
 .terminal {
   border: 1px solid var(--line);
@@ -199,7 +199,7 @@ select {
   display: flex;
   gap: 5px;
   align-items: center;
-  font-size: 9px;
+  font-size: 11px;
   color: #777;
 }
 .traffic i {
@@ -219,11 +219,11 @@ textarea {
   border-radius: 8px;
   padding: 12px;
   background: #fcfcfc;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
 }
 .output-label {
-  font-size: 10px;
+  font-size: 12px;
   margin: 18px 0 8px;
   display: flex;
   justify-content: space-between;
@@ -238,7 +238,7 @@ pre {
   margin: 0 0 18px;
 }
 #feedback {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   min-height: 16px;
 }
@@ -265,7 +265,7 @@ footer {
   border-top: 1px solid var(--line);
   padding: 28px 6%;
   text-align: center;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 @media (max-width: 650px) {
@@ -274,7 +274,7 @@ footer {
   }
   nav {
     gap: 17px;
-    font-size: 11px;
+    font-size: 13px;
   }
   main {
     padding: 0 7%;
@@ -291,7 +291,7 @@ footer {
     gap: 10px;
   }
   .install code {
-    font-size: 10px;
+    font-size: 12px;
     overflow-wrap: anywhere;
   }
   .try {
@@ -326,7 +326,7 @@ footer {
   margin-top: 14px;
 }
 #model-note {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--dim);
   line-height: 1.8;
 }
@@ -343,4 +343,13 @@ footer {
   .install {
     max-width: 370px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

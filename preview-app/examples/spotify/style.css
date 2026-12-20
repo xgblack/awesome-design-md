@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -133,7 +133,7 @@ button {
 }
 .library > a span {
   color: var(--accent);
-  font-size: 11px;
+  font-size: 13px;
   margin-left: 8px;
 }
 .library nav {
@@ -156,13 +156,13 @@ button {
   margin-top: 45px;
 }
 .library p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.9;
   color: var(--muted);
   margin-top: 30px;
 }
 .library small {
-  font-size: 10px;
+  font-size: 12px;
   color: #929292;
   line-height: 1.8;
 }
@@ -178,16 +178,16 @@ button {
   width: 42px;
   height: 42px;
   background: #3a5547;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
 }
 .library-collection b {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
 }
 .library-collection small {
   display: block;
-  font-size: 9px;
+  font-size: 11px;
   margin-top: 4px;
 }
 main {
@@ -202,7 +202,7 @@ header {
   margin-bottom: 24px;
 }
 header p {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.15em;
   color: var(--muted);
 }
@@ -220,7 +220,7 @@ header input {
   min-height: 44px;
   width: 280px;
   padding: 12px 18px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .genre-filters {
   display: flex;
@@ -232,7 +232,7 @@ header input {
   background: #242424;
   border-radius: 99px;
   padding: 10px 16px;
-  font-size: 11px;
+  font-size: 13px;
   min-height: 36px;
 }
 .genre-filters [aria-pressed='true'] {
@@ -286,13 +286,13 @@ header input {
   margin: 19px 0 8px;
 }
 .albums p {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   line-height: 1.7;
   margin-bottom: 2px;
 }
 #search-status {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   margin-top: 18px;
 }
@@ -300,7 +300,7 @@ header input {
   background: var(--surface);
   border-radius: 7px;
   padding: 24px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 #search-empty button {
@@ -320,11 +320,11 @@ header input {
   line-height: 1.5;
 }
 .section-head > span {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
 }
 .section-head button {
-  font-size: 11px;
+  font-size: 13px;
   text-decoration: underline;
 }
 .track-row,
@@ -338,7 +338,7 @@ header input {
 .table-label {
   border-bottom: 1px solid var(--line);
   color: #999;
-  font-size: 10px;
+  font-size: 12px;
   padding-bottom: 15px;
 }
 .track-row {
@@ -348,7 +348,7 @@ header input {
   background: #242424;
 }
 .track-row > span {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--muted);
 }
 .track-row > button {
@@ -365,7 +365,7 @@ header input {
 }
 .track-row small {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   margin-top: 7px;
   line-height: 1.6;
@@ -380,7 +380,7 @@ header input {
   margin-top: 28px;
 }
 .composition-info > div > p {
-  font-size: 9px;
+  font-size: 11px;
   color: #aaa;
   letter-spacing: 0.1em;
 }
@@ -390,17 +390,17 @@ header input {
 }
 .composition-info span {
   color: #aaa;
-  font-size: 10px;
+  font-size: 12px;
 }
 .composition-info > p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.9;
   margin: 8px 0;
   color: #ccc;
 }
 .composition-info > small {
   grid-column: 1/-1;
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.8;
   color: #999;
 }
@@ -422,18 +422,18 @@ header input {
   color: var(--accent);
 }
 #queue-items button {
-  font-size: 11px;
+  font-size: 13px;
   padding: 8px 13px;
   border: 1px solid #555;
   border-radius: 99px;
 }
 #queue-status {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
   line-height: 1.8;
 }
 footer {
-  font-size: 10px;
+  font-size: 12px;
   color: #999;
   line-height: 1.8;
   padding: 35px 0 45px;
@@ -467,12 +467,12 @@ footer {
 .now small {
   display: block;
   color: #bbb;
-  font-size: 10px;
+  font-size: 12px;
   margin-top: 8px;
 }
 .now > span {
   display: block;
-  font-size: 9px;
+  font-size: 11px;
   color: #999;
   margin-top: 5px;
 }
@@ -488,7 +488,7 @@ footer {
   gap: 25px;
 }
 .transport button {
-  font-size: 12px;
+  font-size: 14px;
 }
 #play {
   background: var(--accent);
@@ -497,14 +497,14 @@ footer {
   width: 46px;
   height: 46px;
   font-weight: 700;
-  font-size: 11px;
+  font-size: 13px;
 }
 .progress {
   display: flex;
   gap: 12px;
   align-items: center;
   margin-top: 9px;
-  font-size: 9px;
+  font-size: 11px;
   color: var(--muted);
 }
 .progress label {
@@ -517,7 +517,7 @@ footer {
   display: block;
 }
 .volume {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
 }
 .volume input {
@@ -538,12 +538,12 @@ footer {
   box-shadow: 0 12px 40px #000c;
 }
 #audio-error p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
   margin: 0 0 8px;
 }
 #audio-error button {
-  font-size: 11px;
+  font-size: 13px;
   color: #fff;
   text-decoration: underline;
 }
@@ -608,7 +608,7 @@ footer {
   }
   .library nav a {
     padding: 15px 0;
-    font-size: 11px;
+    font-size: 13px;
   }
   main {
     margin-left: 0;
@@ -629,7 +629,7 @@ footer {
     margin-bottom: 18px;
   }
   .genre-filters button {
-    font-size: 10px;
+    font-size: 12px;
     padding: 9px 12px;
     min-height: 40px;
   }
@@ -640,19 +640,19 @@ footer {
     padding: 7px;
   }
   .albums h2 {
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.5;
     margin: 13px 0 6px;
   }
   .albums p {
-    font-size: 9px;
+    font-size: 11px;
   }
   .album-play {
     width: 28px;
     height: 28px;
     right: 12px;
     bottom: 84px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .section-head {
     align-items: start;
@@ -666,7 +666,7 @@ footer {
   .section-head > span {
     max-width: 100px;
     line-height: 1.7;
-    font-size: 9px;
+    font-size: 11px;
   }
   .track-row,
   .table-label {
@@ -675,10 +675,10 @@ footer {
     padding: 9px 0;
   }
   .track-row > button {
-    font-size: 12px;
+    font-size: 14px;
   }
   .track-row small {
-    font-size: 9px;
+    font-size: 11px;
   }
   .composition-info {
     grid-template-columns: 1fr;
@@ -688,7 +688,7 @@ footer {
     font-size: 17px;
   }
   .composition-info > p {
-    font-size: 11px;
+    font-size: 13px;
   }
   .player {
     grid-template-columns: minmax(0, 1fr) 150px;
@@ -699,13 +699,13 @@ footer {
     display: none;
   }
   .now {
-    font-size: 12px;
+    font-size: 14px;
   }
   .now small {
-    font-size: 9px;
+    font-size: 11px;
   }
   .now > span {
-    font-size: 8px;
+    font-size: 10px;
     line-height: 1.6;
   }
   .transport > div:first-child {
@@ -717,14 +717,14 @@ footer {
   }
   .progress {
     gap: 5px;
-    font-size: 8px;
+    font-size: 10px;
   }
   .volume {
     grid-column: 1/-1;
     display: flex;
     align-items: center;
     gap: 14px;
-    font-size: 9px;
+    font-size: 11px;
     margin-top: 4px;
   }
   .volume input {
@@ -735,10 +735,10 @@ footer {
   #queue-items > div {
     gap: 7px;
     padding: 12px 0;
-    font-size: 11px;
+    font-size: 13px;
   }
   #queue-items button {
-    font-size: 10px;
+    font-size: 12px;
     padding: 7px 10px;
     flex-shrink: 0;
   }
@@ -768,4 +768,13 @@ footer {
   .album-play {
     display: none;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

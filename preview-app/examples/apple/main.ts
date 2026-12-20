@@ -3,21 +3,21 @@ import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) =>
   document.querySelector<T>(selector)!
 const speakerImages: Record<string, string> = {
-  chalk: new URL('./assets/speaker-chalk.webp', import.meta.url).href,
-  night: new URL('./assets/speaker-night.webp', import.meta.url).href,
-  tide: new URL('./assets/speaker-tide.webp', import.meta.url).href,
+  chalk: new URL('./assets/official-white.webp', import.meta.url).href,
+  night: new URL('./assets/official-black.webp', import.meta.url).href,
+  tide: new URL('./assets/official-blue.webp', import.meta.url).href,
 }
 const colors: Record<string, [string, string]> = {
-  chalk: ['粉笔白', '为你的空间留白'],
-  night: ['夜幕黑', '让声音静静浮现'],
-  tide: ['潮汐蓝', '把海的颜色带回家'],
+  chalk: ['白色', '为你的空间留白'],
+  night: ['午夜色', '让声音静静浮现'],
+  tide: ['蓝色', '把海的颜色带回家'],
 }
 document.querySelectorAll<HTMLButtonElement>('[data-color]').forEach(
   (b) =>
     (b.onclick = () => {
       const key = b.dataset.color!
       $('#speaker').setAttribute('src', speakerImages[key])
-      $('#speaker').setAttribute('alt', colors[key][0] + '桌面音响原创渲染')
+      $('#speaker').setAttribute('alt', colors[key][0] + 'HomePod mini 官方配色特写')
       $('#color-name').textContent = colors[key].join(' · ')
       document
         .querySelectorAll('[data-color]')
@@ -29,16 +29,16 @@ $('#compare-open').onclick = () => dialog.showModal()
 $('#compare-bottom').onclick = () => dialog.showModal()
 $('#close').onclick = () => dialog.close()
 const models: Record<string, { height: string; placement: string; image: string }> = {
-  One: { height: '18 cm', placement: '书桌 / 客厅', image: speakerImages.chalk },
+  One: { height: '白色编织表面', placement: '书桌 / 客厅', image: speakerImages.chalk },
   Mini: {
-    height: '12 cm',
+    height: '午夜色编织表面',
     placement: '床头 / 书架',
-    image: new URL('./assets/speaker-mini.webp', import.meta.url).href,
+    image: new URL('./assets/official-black.webp', import.meta.url).href,
   },
   Studio: {
-    height: '28 cm',
-    placement: '大房间',
-    image: new URL('./assets/speaker-studio.webp', import.meta.url).href,
+    height: '蓝色编织表面',
+    placement: '彩色家居',
+    image: new URL('./assets/official-blue.webp', import.meta.url).href,
   },
 }
 function compare() {
@@ -50,9 +50,9 @@ function compare() {
     checked
       .map((i) => {
         const m = models[i.value]
-        return `<tr><td><div class="comparison-product"><img src="${m.image}" alt="Quiet ${i.value} 独立机型产品图"><span>${i.value}</span></div></td><td>${m.height}</td><td>${m.placement}</td></tr>`
+        return `<tr><td><div class="comparison-product"><img src="${m.image}" alt="HomePod mini 官方配色特写"><span>${{ One: '白色', Mini: '午夜色', Studio: '蓝色' }[i.value]}</span></div></td><td>${m.height}</td><td>${m.placement}</td></tr>`
       })
-      .join('') || '<tr><td colspan="3">尚未选择机型。用上方选项开始比较。</td></tr>'
+      .join('') || '<tr><td colspan="3">尚未选择配色。用上方选项开始比较。</td></tr>'
 }
 document.querySelectorAll<HTMLInputElement>('.choice input').forEach(
   (input) =>

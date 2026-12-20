@@ -1,6 +1,6 @@
 {
-  "title": "Vista · 抬头，遇见更多",
-  "description": "原创智能眼镜产品展厅，切镜框/镜片与视角，校验佩戴组件并形成本地配置摘要。",
+  "title": "Meta AI glasses / See more.",
+  "description": "使用 Meta 官方智能眼镜开箱影像，切换完整场景与纵向近景，阅读对应的本地设计笔记。",
   "status": "ready",
   "features": {
     "moods": ["minimal", "cinematic"],
@@ -10,7 +10,7 @@
     "headingScale": ["regular"],
     "headingWeight": ["medium"],
     "geometry": ["pill", "rounded", "small-radius"],
-    "visualMedia": ["render", "photo", "ui"],
+    "visualMedia": ["photo"],
     "accentHues": ["blue", "neutral"],
     "temperature": ["neutral"],
     "chroma": ["mono"],
@@ -20,12 +20,14 @@
     "typography": ["sans"],
     "motion": ["feedback"]
   },
-  "interactions": ["configure", "media"],
+  "interactions": ["configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "原创智能眼镜以 SVG 绘制镜框/镜片/镜腿/传感器光影后本地栅格为 WebP；八张独立图覆盖双色与两种镜片，附可编辑SVG源。",
-    "Optimistic 专有字体用本地 Inter 300/500 替代，白底/大媒体角/钴蓝配置动作保留。森林摄影来源见共享 sources.json。",
-    "语境复核：原规范为智能眼镜/Quest硬件；已替换相机为八张原创眼镜渲染，旧相机资产保留但不引用。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "两种构图来自同一官方开箱场景，不表示不同镜片或型号。移除旧虚构鼻托兼容配置，保留影像和笔记导览。"
   ],
   "references": [
     {
@@ -35,49 +37,14 @@
   ],
   "assets": [
     {
-      "file": "assets/glasses-graphite-clear.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
+      "file": "assets/official-unboxing.webp",
+      "source": "Meta · https://static.xx.fbcdn.net/rsrc.php/v1/yp/r/rKiyQm3KlGL.jpg · https://www.meta.com/ai-glasses/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/glasses-graphite-detail.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "assets/glasses-graphite-side.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "assets/glasses-graphite-sun.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "assets/glasses-sand-clear.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "assets/glasses-sand-detail.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "assets/glasses-sand-side.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "assets/glasses-sand-sun.webp",
-      "source": "本项目原创 SVG 硬件概念图光影渲染；同名 SVG 为可编辑源",
-      "license": "本项目原创"
-    },
-    {
-      "file": "../_shared/photos/forest.webp",
-      "source": "共享 sources.json",
-      "license": "Unsplash License"
+      "file": "assets/official-unboxing-mobile.webp",
+      "source": "Meta · https://static.xx.fbcdn.net/rsrc.php/v1/yA/r/oU97pXEfr6d.jpg · https://www.meta.com/ai-glasses/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

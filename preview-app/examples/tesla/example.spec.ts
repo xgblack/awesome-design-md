@@ -1,11 +1,15 @@
 import { test, expect } from '@playwright/test'
-test('tesla: 不同车型和车漆对应独立车身', async ({ page }) => {
+test('tesla: 车型与观察视角对应真实官方影像', async ({ page }) => {
   await page.goto('examples/tesla/index.html')
   await page.locator('#model-select').selectOption('x')
-  await page.locator('[data-paint=red]').click()
-  await expect(page.locator('#car-image')).toHaveAttribute('src', /x-red/)
-  await expect(page.locator('#model-name')).toHaveText('Still X')
-  await expect(page.locator('#seats')).toHaveText('5 SEATS')
+  await page.locator('[data-view=interior]').click()
+  await expect(page.locator('#car-image')).toHaveAttribute('src', /modely-interior/)
+  await expect(page.locator('#model-name')).toHaveText('Model Y')
+  await expect(page.locator('#car-image')).toHaveAttribute('alt', /Model Y.*座舱/)
+  await page.locator('#model-select').selectOption('s')
+  await expect(page.locator('#car-image')).toHaveAttribute('src', /model3-interior/)
+  await page.locator('[data-view=road]').click()
+  await expect(page.locator('#car-image')).toHaveAttribute('src', /model3-road/)
 })
 test('tesla: 意向草稿的缺项与编辑', async ({ page }) => {
   await page.goto('examples/tesla/index.html')

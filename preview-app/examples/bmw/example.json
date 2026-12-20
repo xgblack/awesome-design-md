@@ -1,6 +1,6 @@
 {
-  "title": "Polar E / 城市电动出行",
-  "description": "City 紧凑五座、Tour 长车身五座、Space 高顶七座的独立车型目录，按需求筛选并配置车身/轮毂。",
+  "title": "BMW i / The everyday, electric.",
+  "description": "以 BMW i3、i4 与 iX 实车摄影组织车型画廊，按车身类别筛选并查看对应影像。",
   "status": "ready",
   "features": {
     "moods": ["minimal", "cinematic"],
@@ -16,16 +16,18 @@
     "headingWeight": ["bold"],
     "geometry": ["square"],
     "layering": ["solid"],
-    "visualMedia": ["render", "photo"],
+    "visualMedia": ["photo"],
     "motion": ["feedback"],
     "scenarios": ["product", "calculator"]
   },
   "interactions": ["filter", "configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "本项目独立虚构演示，非品牌官方页面；业务操作仅在当前页面内存中生效。",
-    "Inter Variable 为本地可分发替代，不含品牌专有字体。",
-    "三车型轮廓、窗形与轴距分别绘制；两色与两种轮毂各有对应本地图，不用CSS滤镜冒充配色/型号。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "实车摄影来自 Wikimedia Commons，作者和 CC BY-SA 许可逐项列于素材来源。图片转换与裁切沿用原许可。",
+    "不模拟续航、车漆、轮毂或座位配置。车型选择仅切换真实对应摄影。"
   ],
   "references": [
     {
@@ -35,69 +37,19 @@
   ],
   "assets": [
     {
-      "file": "assets/city-blue-18.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-bmw-i3.webp",
+      "source": "© M 93 · https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/BMW_i3_50_xDrive_First_Edition_%28NA0%29_%E2%80%93_f2_20082026.jpg/1920px-BMW_i3_50_xDrive_First_Edition_%28NA0%29_%E2%80%93_f2_20082026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail · https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_%28NA0%29_%E2%80%93_f2_20082026.jpg",
+      "license": "CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
-      "file": "assets/city-blue-20.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-bmw-i4.webp",
+      "source": "Alexander Migl · https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/BMW_i4_IMG_6695.jpg/1920px-BMW_i4_IMG_6695.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail · https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-      "file": "assets/city-silver-18.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/city-silver-20.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/space-blue-18.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/space-blue-20.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/space-silver-18.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/space-silver-20.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/tour-blue-18.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/tour-blue-20.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/tour-silver-18.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "assets/tour-silver-20.webp",
-      "source": "本项目原创 SVG 场景/产品形体；同名SVG为可编辑源，本地栅格为WebP",
-      "license": "本项目原创，可随示例分发"
-    },
-    {
-      "file": "../_shared/photos/architecture.webp",
-      "source": "共享photos/sources.json",
-      "license": "Unsplash License"
+      "file": "assets/official-bmw-ix.webp",
+      "source": "Alexander Migl · https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BMW_iX_IAA_2021_1X7A0204.jpg/1920px-BMW_iX_IAA_2021_1X7A0204.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail · https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg",
+      "license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

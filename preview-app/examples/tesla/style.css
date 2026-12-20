@@ -66,7 +66,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   opacity: 0.72;
 }
@@ -124,12 +124,12 @@ nav {
 }
 nav a {
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
 }
 .model {
   height: 100vh;
-  min-height: 850px;
+  min-height: 720px;
   position: relative;
   isolation: isolate;
 }
@@ -162,11 +162,11 @@ h1,
   margin: 14px 0 12px;
 }
 .model-heading > a {
-  font-size: 11px;
+  font-size: 13px;
   text-underline-offset: 4px;
 }
 .model-heading > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #414950;
 }
 .model-actions {
@@ -188,7 +188,7 @@ h1,
   padding: 14px 24px;
   text-decoration: none;
   text-align: center;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.4;
   font-weight: 500;
   background: #f4f4f4;
@@ -204,7 +204,7 @@ h1,
   left: 24px;
   right: 24px;
   text-align: center;
-  font-size: 9px;
+  font-size: 11px;
   color: #464d50;
 }
 .second .model-heading {
@@ -226,7 +226,7 @@ h1,
   object-fit: contain;
 }
 .config-options > p:first-child {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.5px;
   color: #68717a;
 }
@@ -237,7 +237,7 @@ h2 {
   line-height: 1.1;
 }
 .config-options label {
-  font-size: 11px;
+  font-size: 13px;
   display: block;
   margin-bottom: 12px;
 }
@@ -247,25 +247,25 @@ h2 {
   background: white;
   border: 1px solid #bbb;
   border-radius: 4px;
-  font-size: 12px;
+  font-size: 14px;
 }
-.paint-options {
+.view-options {
   display: flex;
   gap: 8px;
   margin: 26px 0 20px;
 }
-.paint-options button {
+.view-options button {
   padding: 11px 14px;
   border: 1px solid #bbb;
   border-radius: 4px;
   background: white;
-  font-size: 11px;
+  font-size: 13px;
 }
-.paint-options [aria-pressed='true'] {
+.view-options [aria-pressed='true'] {
   border: 2px solid #3e6ae1;
 }
 #paint-note {
-  font-size: 11px;
+  font-size: 13px;
   color: #606b73;
 }
 .config-options dl {
@@ -276,7 +276,7 @@ h2 {
   justify-content: space-between;
   border-bottom: 1px solid #ddd;
   padding: 16px 0;
-  font-size: 11px;
+  font-size: 13px;
   gap: 18px;
 }
 .config-options dt {
@@ -287,7 +287,7 @@ h2 {
 }
 .config-options .demo-note {
   margin-top: 26px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .energy {
   height: 850px;
@@ -316,7 +316,7 @@ h2 {
   text-align: center;
 }
 .energy-copy p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.9;
 }
 .energy-copy .dark {
@@ -339,14 +339,14 @@ h2 {
   font-size: 13px;
 }
 .visit .demo-note {
-  font-size: 11px;
+  font-size: 13px;
 }
 .visit form {
   display: grid;
   gap: 12px;
 }
 .visit label {
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 10px;
 }
 .visit input,
@@ -364,7 +364,7 @@ h2 {
   margin-top: 16px;
 }
 #visit-result {
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.9;
   color: #56616c;
 }
@@ -372,14 +372,14 @@ h2 {
   justify-self: start;
   border: 0;
   background: none;
-  font-size: 11px;
+  font-size: 13px;
   text-decoration: underline;
 }
 footer {
   text-align: center;
   color: #666;
   padding: 25px 24px 40px;
-  font-size: 9px;
+  font-size: 11px;
 }
 footer p {
   line-height: 1.8;
@@ -424,11 +424,11 @@ footer p {
   }
   .light,
   .dark {
-    font-size: 12px;
+    font-size: 14px;
     padding: 14px 22px;
   }
   .scene-label {
-    font-size: 8px;
+    font-size: 10px;
     bottom: 4%;
   }
   .second .model-heading {
@@ -445,11 +445,11 @@ footer p {
   .config-options h2 {
     font-size: 33px;
   }
-  .paint-options {
+  .view-options {
     gap: 7px;
   }
-  .paint-options button {
-    font-size: 10px;
+  .view-options button {
+    font-size: 12px;
     padding: 10px 13px;
   }
   .energy {
@@ -465,7 +465,7 @@ footer p {
     bottom: 35px;
   }
   .energy-copy p {
-    font-size: 11px;
+    font-size: 13px;
     background: #daddcfca;
     padding: 12px;
     border-radius: 4px;
@@ -482,7 +482,7 @@ footer p {
     min-height: 46px;
   }
   footer {
-    font-size: 8px;
+    font-size: 10px;
   }
 }
 
@@ -502,4 +502,155 @@ footer p {
   .model > picture > img {
     object-position: center center;
   }
+}
+
+/* Official landscape and portrait assets preserve the vehicle in both viewports. */
+header {
+  height: 64px;
+  color: #fff;
+}
+header .wordmark {
+  font-size: 18px;
+  letter-spacing: 5px;
+}
+nav a {
+  font-size: 14px;
+}
+.model {
+  height: 100svh;
+}
+.model-heading {
+  top: 13%;
+  color: #fff;
+}
+.model-heading > a,
+.model-heading > span {
+  color: inherit;
+  font-size: 14px;
+}
+.model-heading > p {
+  font-size: 20px;
+  margin: 12px 0;
+}
+.model-actions {
+  bottom: 7%;
+  gap: 20px;
+}
+.model-actions .light {
+  background: #3e6ae1;
+  color: #fff;
+}
+.model-actions .dark {
+  background: #fff;
+  color: #171a20;
+}
+.light,
+.dark {
+  font-size: 14px;
+  min-height: 44px;
+}
+.config {
+  padding: 112px 7%;
+}
+.config-image {
+  background: #f4f4f4;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.config-image img {
+  object-fit: cover;
+  height: auto;
+  aspect-ratio: 16 / 10;
+}
+.config-options label,
+.config-options select,
+.view-options button,
+#view-note {
+  font-size: 14px;
+}
+.view-options button {
+  flex: 1;
+}
+.view-options [aria-pressed='true'] {
+  border-color: #3e6ae1;
+  background: #f0f4fe;
+}
+.config-options dl > div {
+  font-size: 13px;
+}
+.energy .model-heading {
+  color: #171a20;
+}
+.energy-copy {
+  background: #ffffffed;
+  border-radius: 4px;
+  padding: 20px 28px;
+}
+.energy-copy p {
+  margin: 0;
+  font-size: 14px;
+}
+.visit label,
+#visit-result {
+  font-size: 13px;
+}
+footer {
+  font-size: 14px;
+}
+@media (max-width: 650px) {
+  header {
+    height: 60px;
+    padding-inline: 24px;
+  }
+  header .wordmark {
+    font-size: 14px;
+    letter-spacing: 3px;
+  }
+  .model {
+    min-height: 700px;
+    height: 100svh;
+  }
+  .model-heading {
+    top: 100px;
+  }
+  .model-heading > p {
+    font-size: 18px;
+  }
+  .model-actions {
+    bottom: 5%;
+    gap: 12px;
+  }
+  .second .model-heading {
+    top: 70px;
+  }
+  .config {
+    padding: 64px 24px;
+  }
+  .config-image img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .energy {
+    height: 780px;
+  }
+  .energy > img {
+    object-position: 47% center;
+  }
+  .energy-copy {
+    padding: 20px;
+  }
+  .energy-copy p {
+    background: none;
+    padding: 0;
+    font-size: 13px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

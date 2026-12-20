@@ -69,7 +69,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.6;
   opacity: 0.7;
 }
@@ -208,7 +208,7 @@ select {
 }
 #search-status,
 .rail-note {
-  font-size: 12px;
+  font-size: 13px;
 }
 .rail-note {
   border-top: 1px solid;
@@ -255,7 +255,7 @@ h3 {
   margin: 7px 0;
 }
 .ribbon a {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
 }
 .ribbon img {
@@ -310,7 +310,7 @@ button {
   font-size: 14px;
 }
 .fixture {
-  font-size: 11px;
+  font-size: 12px;
 }
 .new {
   background: var(--yellow);
@@ -328,7 +328,7 @@ table {
   width: 100%;
   table-layout: fixed;
   border-collapse: collapse;
-  font-size: 12px;
+  font-size: 13px;
 }
 caption {
   text-align: left;
@@ -358,7 +358,7 @@ footer {
   border-top: 5px solid;
   padding: 15px;
   text-align: center;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.7;
 }
 footer nav {
@@ -392,7 +392,7 @@ footer nav a {
     font-size: 18px;
   }
   header b {
-    font-size: 9px;
+    font-size: 11px;
     padding: 4px;
   }
   .banner {
@@ -459,7 +459,7 @@ footer nav a {
     font-size: 18px;
   }
   .ribbon p {
-    font-size: 12px;
+    font-size: 13px;
   }
   .ribbon img {
     width: 110px;
@@ -487,9 +487,18 @@ footer nav a {
   th,
   td {
     padding: 6px 3px;
-    font-size: 10px;
+    font-size: 12px;
   }
   h1 {
     font-size: 22px;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

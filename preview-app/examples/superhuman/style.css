@@ -159,7 +159,7 @@ header button {
   color: #d3cfe8;
   background: transparent;
   border-color: #59566f;
-  font-size: 11px;
+  font-size: 13px;
   padding: 9px 12px;
 }
 .hero {
@@ -189,7 +189,7 @@ header button {
   max-width: 650px;
 }
 .hero span {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.7px;
   color: #cbc7df;
 }
@@ -221,7 +221,7 @@ header button {
   gap: 65px;
 }
 .ritual span {
-  font-size: 10px;
+  font-size: 12px;
   color: #706b7b;
   letter-spacing: 0.8px;
 }
@@ -246,7 +246,7 @@ header button {
   align-items: center;
 }
 .focus span {
-  font-size: 10px;
+  font-size: 12px;
   color: #706b7b;
 }
 .focus h2 {
@@ -260,7 +260,7 @@ header button {
   color: #706b7b;
 }
 .focus label {
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 30px;
 }
 select {
@@ -281,7 +281,7 @@ select {
   border: 1px solid #e1dee7;
 }
 .timer small {
-  font-size: 9px;
+  font-size: 11px;
   color: #706b7b;
   letter-spacing: 0.4px;
 }
@@ -303,7 +303,7 @@ output {
   color: white;
 }
 .timer p {
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 20px;
 }
 .closing {
@@ -334,7 +334,7 @@ output {
 footer {
   padding: 35px 6%;
   color: #777;
-  font-size: 11px;
+  font-size: 13px;
 }
 dialog > button {
   display: block;
@@ -342,7 +342,7 @@ dialog > button {
   margin: 12px 0;
 }
 dialog p {
-  font-size: 12px;
+  font-size: 14px;
   color: #6f6a73;
 }
 dialog h2 {
@@ -363,7 +363,7 @@ dialog h2 {
   }
   header button {
     margin-left: auto;
-    font-size: 9px;
+    font-size: 11px;
     padding: 9px;
   }
   .hero {
@@ -387,14 +387,14 @@ dialog h2 {
     letter-spacing: -1px;
   }
   .hero span {
-    font-size: 8px;
+    font-size: 10px;
     letter-spacing: 0.1px;
   }
   .hero p {
     font-size: 16px;
   }
   .pill {
-    font-size: 12px;
+    font-size: 14px;
     padding: 15px 19px;
   }
   .ritual {
@@ -423,13 +423,13 @@ dialog h2 {
     padding: 28px 20px;
   }
   .timer small {
-    font-size: 8px;
+    font-size: 10px;
   }
   output {
     font-size: 69px;
   }
   .timer button {
-    font-size: 12px;
+    font-size: 14px;
     padding: 12px 16px;
   }
   .closing {
@@ -470,7 +470,7 @@ dialog h2 {
 }
 .mail-toolbar button {
   padding: 9px 15px;
-  font-size: 12px;
+  font-size: 14px;
   border: 0;
   background: transparent;
 }
@@ -508,11 +508,11 @@ dialog h2 {
   font-size: 14px;
 }
 .mail-item small {
-  font-size: 11px;
+  font-size: 13px;
   color: #73706d;
 }
 .mail-item > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #706b7b;
 }
 .mail-reader {
@@ -520,7 +520,7 @@ dialog h2 {
   min-width: 0;
 }
 .mail-reader > #mail-sender {
-  font-size: 12px;
+  font-size: 14px;
 }
 .mail-reader h3 {
   font-size: 26px;
@@ -539,7 +539,7 @@ dialog h2 {
   margin: 22px 0;
 }
 .mail-tools button {
-  font-size: 11px;
+  font-size: 13px;
   padding: 10px 13px;
 }
 .mail-reader label {
@@ -557,10 +557,10 @@ dialog h2 {
 .mail-reader form button {
   background: #1b1938;
   color: #fff;
-  font-size: 12px;
+  font-size: 14px;
 }
 .mail-reader #mail-status {
-  font-size: 12px;
+  font-size: 14px;
   margin-top: 16px;
 }
 .mail-empty {
@@ -601,4 +601,13 @@ dialog h2 {
   .mail-tools {
     flex-wrap: wrap;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -152,7 +152,7 @@ nav {
   margin-left: auto;
 }
 header > span {
-  font-size: 11px;
+  font-size: 13px;
   color: #586878;
 }
 .breadcrumb {
@@ -355,7 +355,7 @@ select {
 }
 .materials small {
   display: block;
-  font-size: 11px;
+  font-size: 13px;
   color: #586878;
   margin-top: 15px;
 }
@@ -405,7 +405,7 @@ footer strong {
   }
   .breadcrumb {
     padding: 16px 22px;
-    font-size: 11px;
+    font-size: 13px;
   }
   .service-tabs {
     padding: 0 22px;
@@ -474,4 +474,13 @@ footer strong {
 /* Balance dynamic enterprise headings instead of orphaned single characters. */
 .hero h1 {
   text-wrap: balance;
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

@@ -90,6 +90,8 @@ vp run build
 
 **同源 iframe 是文档和样式隔离，不是恶意代码沙箱。** 本工程仅运行仓库内审阅过的示例，不支持执行上传/粘贴的任意 HTML，不嵌入品牌在线官网，也不加载第三方业务脚本。
 
-照片、原创向量、合成媒体、许可朗读样本和开源近似字体随项目本地加载。每页元数据记录实际来源及替代；共享摄影见 `examples/_shared/photos/sources.json`，NASA发射资料图保留具体任务与署名，不当作虚构产品实拍；LibriVox预录朗读见 `examples/_shared/audio/sources.json`，不声称AI生成或音色克隆。来源记录与字体完整许可证随生产资源保留在 `public/licenses/`。Pinterest 等独有资源的许可在本页目录及详情中说明。使用摄影不表示图中人物/品牌为虚构产品代言。示例不是品牌官方页面，也不提供真实交易、AI 推理或媒体生成服务。
+官方产品影像、许可摄影、原创向量、合成媒体、许可朗读样本和开源近似字体均随项目本地加载。每页元数据记录实际来源及替代；共享摄影见 `examples/_shared/photos/sources.json`，NASA发射资料图保留具体任务与署名，不当作虚构产品实拍；LibriVox预录朗读见 `examples/_shared/audio/sources.json`，不声称AI生成或音色克隆。来源记录与字体完整许可证随生产资源保留在 `public/licenses/`。Pinterest 等独有资源的许可在本页目录及详情中说明。使用摄影不表示图中人物/品牌为虚构产品代言。示例不是品牌官方页面，也不提供真实交易、AI 推理或媒体生成服务。
 
 新增/维护方式见 [examples/README.md](examples/README.md)。
+
+品牌产品页按 2026-12-20 的用户要求采用真实对应的官方影像或许可实车摄影，并保持可操作的本地页面。素材来源与权利逐项记录于 [official-media](public/licenses/official-media/README.md)。品牌影像和商标的权利不包含在仓库 MIT 许可内，公开再分发授权尚需核对。原始规范保持不变。

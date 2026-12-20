@@ -94,7 +94,7 @@ nav {
   display: flex;
   gap: 28px;
   align-items: center;
-  font-size: 11px;
+  font-size: 13px;
 }
 nav a {
   text-decoration: none;
@@ -107,7 +107,7 @@ nav a {
   padding: 13px 20px;
   display: inline-block;
   text-decoration: none;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
 }
 .hero {
@@ -149,7 +149,7 @@ h1 {
   gap: 30px;
 }
 .head > label {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 select {
@@ -158,7 +158,7 @@ select {
   border: 1px solid #ffffff40;
   border-radius: 8px;
   padding: 11px 15px;
-  font-size: 11px;
+  font-size: 13px;
   margin-left: 9px;
 }
 h2 {
@@ -202,7 +202,7 @@ h2 {
   color: #d5d5df;
 }
 .code-window > p {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   line-height: 1.8;
   border-top: 1px solid #ffffff16;
@@ -220,7 +220,7 @@ h2 {
   gap: 15px;
   padding: 20px 25px;
   border-bottom: 1px solid #eee;
-  font-size: 8px;
+  font-size: 10px;
   color: #84817b;
   letter-spacing: 0.5px;
 }
@@ -247,7 +247,7 @@ h2 {
   margin: 30px 0;
 }
 .letter p {
-  font-size: 12px;
+  font-size: 14px;
   color: #68635b;
   line-height: 1.9;
 }
@@ -255,7 +255,7 @@ h2 {
   margin-top: 30px;
 }
 .letter .sign {
-  font-size: 10px;
+  font-size: 12px;
   margin-top: 35px;
 }
 #letter-action {
@@ -263,14 +263,14 @@ h2 {
   border-radius: 6px;
   padding: 15px;
   margin-top: 22px;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.7;
   background: #f7f6f3;
 }
 .letter-foot {
   border-top: 1px solid #eee;
   padding: 18px 30px;
-  font-size: 8px;
+  font-size: 10px;
   color: #8b867d;
 }
 .sequence {
@@ -281,7 +281,7 @@ h2 {
   border-top: 1px solid #ffffff16;
 }
 .sequence > div > p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
   line-height: 1.9;
 }
@@ -307,7 +307,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
   margin: 20px 0;
 }
@@ -326,7 +326,7 @@ h2 {
   flex-wrap: wrap;
 }
 .actions button {
-  font-size: 10px;
+  font-size: 12px;
   padding: 10px 15px;
 }
 .actions > button:not(.white) {
@@ -350,7 +350,7 @@ h2 {
 }
 .notes a {
   display: inline-block;
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 24px;
   text-underline-offset: 6px;
 }
@@ -359,7 +359,7 @@ footer {
   border-top: 1px solid #ffffff16;
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 @media (max-width: 650px) {
@@ -376,7 +376,7 @@ footer {
     gap: 0;
   }
   nav .white {
-    font-size: 9px;
+    font-size: 11px;
     padding: 11px 13px;
   }
   .hero {
@@ -387,7 +387,7 @@ footer {
     letter-spacing: -1.5px;
   }
   .hero > p {
-    font-size: 12px;
+    font-size: 14px;
   }
   .studio {
     padding: 50px 6%;
@@ -410,7 +410,7 @@ footer {
     padding: 20px;
   }
   .code-window pre {
-    font-size: 10px;
+    font-size: 12px;
   }
   .letter-body {
     padding: 28px;
@@ -437,8 +437,17 @@ footer {
     font-size: 51px;
   }
   footer {
-    font-size: 9px;
+    font-size: 11px;
     gap: 20px;
     line-height: 1.8;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

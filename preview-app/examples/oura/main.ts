@@ -3,21 +3,21 @@ import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!
 import '@fontsource-variable/cormorant-garamond'
 const images = {
-  silver: new URL('./assets/luma-silver.svg', import.meta.url).href,
-  gold: new URL('./assets/luma-gold.svg', import.meta.url).href,
-  black: new URL('./assets/luma-black.svg', import.meta.url).href,
+  silver: new URL('./assets/official-silver.webp', import.meta.url).href,
+  gold: new URL('./assets/official-gold.webp', import.meta.url).href,
+  black: new URL('./assets/official-stealth.webp', import.meta.url).href,
 }
 const materials: Record<string, [string, string]> = {
   silver: ['Silver', '冷银金属，映出柔和的日常光线。'],
   gold: ['Gold', '暖金表面，让精巧硬件也成为日常首饰。'],
-  black: ['Midnight', '深色金属，把内圈细节安静地留给自己。'],
+  black: ['Stealth', '深色金属，把内圈细节安静地留给自己。'],
 }
 document.querySelectorAll<HTMLButtonElement>('[data-finish]').forEach(
   (b) =>
     (b.onclick = () => {
       const k = b.dataset.finish! as keyof typeof images
       $('#ring-image').setAttribute('src', images[k])
-      $('#ring-image').setAttribute('alt', materials[k][0] + ' 智能指环原创渲染')
+      $('#ring-image').setAttribute('alt', materials[k][0] + ' 智能指环官方产品影像')
       $('#finish-name').textContent = materials[k][0]
       $('#finish-note').textContent = materials[k][1]
       document

@@ -66,7 +66,7 @@ dialog::backdrop {
   display: none !important;
 }
 .demo-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   opacity: 0.72;
 }
@@ -126,7 +126,7 @@ dt,
 footer > span:last-child {
   font-family: 'JetBrains Mono Variable', monospace;
   font-weight: 400;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 2px;
 }
 button {
@@ -167,7 +167,7 @@ h1 {
   padding: 17px 27px;
   text-decoration: none;
   display: inline-block;
-  font-size: 12px;
+  font-size: 14px;
 }
 .small-index {
   position: absolute;
@@ -240,7 +240,7 @@ h2 {
   align-items: center;
   gap: 12px;
   letter-spacing: 1px;
-  font-size: 10px;
+  font-size: 12px;
 }
 .finish-controls i {
   width: 30px;
@@ -276,10 +276,9 @@ h2 {
   object-fit: cover;
 }
 .cabin-copy {
-  position: absolute;
-  top: 7%;
-  right: 10%;
-  text-align: right;
+  position: static;
+  margin-top: 40px;
+  text-align: left;
 }
 .cabin-copy h2 {
   font-size: 48px;
@@ -316,7 +315,7 @@ dl {
   margin-top: 65px;
 }
 dt {
-  font-size: 10px;
+  font-size: 12px;
   color: #888;
 }
 dd {
@@ -327,7 +326,7 @@ dd {
   letter-spacing: 3px;
 }
 dl span {
-  font-size: 12px;
+  font-size: 14px;
   color: #888;
 }
 footer {
@@ -381,7 +380,7 @@ dialog .serif {
     display: none;
   }
   header button {
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 1px;
   }
   .hero {
@@ -393,11 +392,11 @@ dialog .serif {
     letter-spacing: 3px;
   }
   .hero .micro {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 1px;
   }
   .hero-sub {
-    font-size: 11px;
+    font-size: 13px;
   }
   .hero > img {
     width: 100%;
@@ -409,7 +408,7 @@ dialog .serif {
     left: 24px;
   }
   .outline {
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 1px;
     padding: 15px 20px;
   }
@@ -462,7 +461,7 @@ dialog .serif {
     flex-wrap: wrap;
   }
   .hotspots button {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.6px;
   }
   #craft-note {
@@ -487,9 +486,67 @@ dialog .serif {
   footer > span:last-child {
     display: block;
     margin-top: 30px;
-    font-size: 9px;
+    font-size: 11px;
   }
   dialog {
     padding: 25px;
+  }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Art direction for the referenced product photography. */
+
+.hero {
+  min-height: 950px;
+  padding: 35px 24px 65px;
+}
+.hero > img {
+  width: min(1100px, 90%);
+  height: 510px;
+  margin: 30px auto;
+  object-fit: cover;
+}
+.finish-visual img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.cabin > img {
+  object-fit: cover;
+}
+@media (max-width: 650px) {
+  .hero {
+    min-height: 780px;
+    padding-top: 28px;
+  }
+  .hero > img {
+    width: 100%;
+    height: 330px;
+    margin: 32px auto;
+    object-position: 45% center;
+  }
+  .hero h1 {
+    font-size: 44px;
+    letter-spacing: 2px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 700px;
+  }
+  .hero > img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
   }
 }

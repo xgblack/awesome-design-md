@@ -1,6 +1,6 @@
 {
-  "title": "GridWorks / Edge Resources",
-  "description": "「GridWorks 边缘计算资源库」——筛选演示套件并比较技术规格。",
+  "title": "NVIDIA / Edge Resources",
+  "description": "使用 Jetson Orin 官方模组与开发套件影像，提供本地用途筛选和最多两项产品参考对照。",
   "status": "ready",
   "features": {
     "moods": ["tech"],
@@ -16,17 +16,18 @@
     "headingWeight": ["bold"],
     "geometry": ["square", "small-radius"],
     "layering": ["lines"],
-    "visualMedia": ["render", "ui"],
+    "visualMedia": ["photo", "render"],
     "motion": ["feedback"],
     "scenarios": ["directory", "product"]
   },
   "interactions": ["filter", "configure"],
   "viewports": ["desktop", "mobile"],
   "notes": [
-    "本项目独立虚构演示，非品牌官方页面；业务操作仅在当前页面内存中生效。",
-    "Inter Variable 为本地可分发替代，不含品牌专有字体。",
-    "新增独立PCB/机箱渲染：可见铜色走线、内存封装、立体散热鳍片、GPIO和接口；不是中央文字方块。",
-    "补足接口、部署边界与按字段双套比较/逐项移除，未添加虚构跑分。"
+    "非官方设计示例。交互仅在本页内存中生效，不连接品牌业务服务。",
+    "产品影像按来源原貌展示，照片中的车型、配色或构图不冒充其他配置。",
+    "Inter 等本地开源字体作为近似替代，不包含品牌专有字体。",
+    "官方影像和商标归品牌及相关权利人，未随仓库 MIT 许可证再授权。完整来源见 public/licenses/official-media/。",
+    "产品形态区分系统模组与开发套件。部署类别为演示场景，实际接口与兼容性需按具体载板和设备文档核对。"
   ],
   "references": [
     {
@@ -36,24 +37,24 @@
   ],
   "assets": [
     {
-      "file": "assets/edge-board.svg",
-      "source": "本项目原创矢量产品/场景插画",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-hero.webp",
+      "source": "NVIDIA · https://www.nvidia.com/content/nvidiaGDC/us/en_US/autonomous-machines/embedded-systems/jetson-orin/_jcr_content/root/responsivegrid/nv_container_copy/nv_container/nv_teaser.coreimg.jpeg/1787666714936/jetson-agx-orin-family-v1-2c50-d-2x.jpeg · https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/edge-eight-v2.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-agx.webp",
+      "source": "NVIDIA · https://www.nvidia.com/content/nvidiaGDC/us/en_US/autonomous-machines/embedded-systems/jetson-orin/_jcr_content/root/responsivegrid/nv_container_copy_1594721673/nv_container/nv_teaser.coreimg.jpeg/1787666716551/nvidia-jetson-agx-orin-3c33-d-2x.jpeg · https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/field-four-v2.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-nx.webp",
+      "source": "NVIDIA · https://www.nvidia.com/content/nvidiaGDC/us/en_US/autonomous-machines/embedded-systems/jetson-orin/_jcr_content/root/responsivegrid/nv_container_copy_1594721673/nv_container/nv_teaser_copy.coreimg.jpeg/1787666716561/nvidia-jetson-orin-nx-3c33-d-2x.jpeg · https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     },
     {
-      "file": "assets/studio-twelve-v2.svg",
-      "source": "本项目原创产品/环境矢量渲染",
-      "license": "本项目原创，可随示例分发"
+      "file": "assets/official-nano.webp",
+      "source": "NVIDIA · https://www.nvidia.com/content/nvidiaGDC/us/en_US/autonomous-machines/embedded-systems/jetson-orin/_jcr_content/root/responsivegrid/nv_container_1336425203/nv_image.coreimg.jpeg/1787666715871/jetson-orin-nano-super-dev-kit-ari.jpeg · https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "license": "品牌版权所有，未授予开源再分发许可"
     }
   ]
 }

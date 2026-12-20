@@ -92,21 +92,21 @@ header > a {
   text-decoration: none;
 }
 header > a span {
-  font-size: 12px;
+  font-size: 14px;
   margin-left: 6px;
   font-weight: 400;
 }
 nav {
   display: flex;
   gap: 28px;
-  font-size: 12px;
+  font-size: 14px;
   align-items: center;
 }
 nav a {
   text-decoration: none;
 }
 nav span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: #adbdc4;
 }
@@ -120,7 +120,7 @@ nav span {
   align-items: center;
 }
 .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 1.4px;
 }
@@ -147,7 +147,7 @@ h1 {
   border-radius: 999px;
   padding: 14px 24px;
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   margin-top: 20px;
 }
@@ -178,7 +178,7 @@ h1 {
 .terminal small {
   position: relative;
   z-index: 1;
-  font-size: 9px;
+  font-size: 11px;
   color: #8eaab5;
 }
 .leaf {
@@ -224,7 +224,7 @@ h2 {
   margin-bottom: 30px;
 }
 label {
-  font-size: 10px;
+  font-size: 12px;
   display: block;
 }
 select {
@@ -235,7 +235,7 @@ select {
   padding: 10px 14px;
   background: white;
   color: var(--ink);
-  font-size: 11px;
+  font-size: 13px;
 }
 .cards {
   display: grid;
@@ -251,7 +251,7 @@ select {
   flex-direction: column;
 }
 .tag {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.5px;
   align-self: start;
   border-radius: 999px;
@@ -278,7 +278,7 @@ select {
   margin: 25px 0 13px;
 }
 .course p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
   margin: 0 0 22px;
 }
@@ -287,7 +287,7 @@ select {
   border: 1px solid #9aaea2;
   border-radius: 999px;
   padding: 10px 17px;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--ink);
   margin-top: auto;
   align-self: start;
@@ -301,7 +301,7 @@ select {
   border-top: 1px solid var(--line);
 }
 .path p {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dim);
 }
 #path-list {
@@ -314,7 +314,7 @@ select {
   border: 1px solid #9aaea2;
   border-radius: 999px;
   padding: 10px 17px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .closing {
   background: var(--teal);
@@ -322,7 +322,7 @@ select {
   padding: 75px 6%;
 }
 .closing > span {
-  font-size: 9px;
+  font-size: 11px;
   color: #9bb5c1;
   letter-spacing: 1.4px;
 }
@@ -333,7 +333,7 @@ footer {
   padding: 28px 6%;
   display: flex;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dim);
 }
 @media (max-width: 700px) {
@@ -361,7 +361,7 @@ footer {
     padding: 20px;
   }
   .terminal pre {
-    font-size: 11px;
+    font-size: 13px;
   }
   .catalog {
     padding: 55px 6%;
@@ -413,4 +413,13 @@ footer {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
   }
+}
+
+/* Keep headings readable across the independent desktop and mobile layouts. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }

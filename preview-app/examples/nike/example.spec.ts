@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-test('nike: 路面过滤', async ({ page }) => {
+test('nike: 跑鞋类别过滤', async ({ page }) => {
   await page.goto('examples/nike/index.html')
   await page.locator('[data-surface=trail]').click()
   await expect(page.locator('[data-surface-product]:visible')).toHaveCount(1)
@@ -19,9 +19,9 @@ test('nike: 尺码必选与训练包去重', async ({ page }) => {
 
 test('nike: 独立鞋款详情和逐项移除', async ({ page }) => {
   await page.goto('examples/nike/index.html')
-  await page.locator('button.choose[data-shoe="Trail Note"]').click()
-  await expect(page.locator('#shoe-image')).toHaveAttribute('src', /trail-note/)
-  await expect(page.locator('#shoe-description')).toContainText('深齿外底')
+  await page.locator('button.choose[data-shoe="Zoom Fly 6"]').click()
+  await expect(page.locator('#shoe-image')).toHaveAttribute('src', /official-zoom-fly/)
+  await expect(page.locator('#shoe-description')).toContainText('Zoom Fly 6')
   await page.locator('#size').selectOption('40')
   await page.locator('#add-kit').click()
   await page.keyboard.press('Escape')

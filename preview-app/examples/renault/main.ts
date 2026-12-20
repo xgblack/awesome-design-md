@@ -1,110 +1,68 @@
 import '@fontsource-variable/inter'
+import '@fontsource-variable/manrope'
 import { announceReady } from '../_shared/runtime.ts'
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!
-import '@fontsource-variable/manrope'
-const assets = {
-  sun: {
-    family: new URL('./assets/brik-sun-family.svg', import.meta.url).href,
-    studio: new URL('./assets/brik-sun-studio.svg', import.meta.url).href,
-    cargo: new URL('./assets/brik-sun-cargo.svg', import.meta.url).href,
-  },
-  chalk: {
-    family: new URL('./assets/brik-chalk-family.svg', import.meta.url).href,
-    studio: new URL('./assets/brik-chalk-studio.svg', import.meta.url).href,
-    cargo: new URL('./assets/brik-chalk-cargo.svg', import.meta.url).href,
-  },
-  blue: {
-    family: new URL('./assets/brik-blue-family.svg', import.meta.url).href,
-    studio: new URL('./assets/brik-blue-studio.svg', import.meta.url).href,
-    cargo: new URL('./assets/brik-blue-cargo.svg', import.meta.url).href,
-  },
-}
-const modules = {
+const views = {
   family: {
-    name: '家庭同行',
-    seats: '6座概念',
-    layout: '三排座椅',
-    desc: '为朋友、孩子和计划之外的同行者，留好座位。',
+    name: '前侧视角',
+    src: new URL('./assets/official-yellow.webp', import.meta.url).href,
+    description: '方正轮廓与明亮色彩。',
   },
   studio: {
-    name: '移动工坊',
-    seats: '2座概念',
-    layout: '侧向货架',
-    desc: '把手工具、作品和材料，变成一间会移动的小工坊。',
+    name: '车尾视角',
+    src: new URL('./assets/official-white.webp', import.meta.url).href,
+    description: '从尾灯到车顶，延续鲜明个性。',
   },
   cargo: {
-    name: '街区配送',
-    seats: '2座概念',
-    layout: '箱件装载区',
-    desc: '为最后一段街区运输，留出方正而直接的装载空间。',
+    name: '正面视角',
+    src: new URL('./assets/official-blue.webp', import.meta.url).href,
+    description: '一眼可辨的 Renault 5 表情。',
   },
 }
-let mode: keyof typeof modules = 'family',
-  color: keyof typeof assets = 'sun'
-const colorNames = { sun: '阳光黄', chalk: '粉笔白', blue: '海港蓝' }
-function configure() {
-  const m = modules[mode],
-    rack = $<HTMLInputElement>('#rack')
-  rack.disabled = mode !== 'studio'
-  if (rack.disabled) rack.checked = false
-  $('#config-image').setAttribute('src', assets[color][mode])
-  $('#config-image').setAttribute('alt', colorNames[color] + m.name + '模块车原创渲染')
-  $('#config-caption').textContent = m.layout + ' / ' + m.seats
-  $('#seat-count').textContent = m.seats
-  $('#layout-label').textContent = m.layout + (rack.checked ? ' + 固定工具架' : '')
-  $('#summary').textContent = colorNames[color] + ' / ' + m.name
-  $('#compatibility').textContent =
-    mode === 'studio'
-      ? rack.checked
-        ? '已加入固定工具架，仅为车内配置概念。'
-        : '移动工坊允许附加固定工具架。'
-      : m.name + '保留' + (mode === 'family' ? '座椅通道' : '箱件装载区') + '，不兼容固定工具架。'
+type View = keyof typeof views
+const keys = Object.keys(views) as View[]
+let selected: View = 'family'
+function select(key: View) {
+  selected = key
+  const view = views[key]
+  $('#config-image').setAttribute('src', view.src)
+  $('#config-image').setAttribute('alt', 'Renault 5 E-Tech 官方' + view.name + '摄影')
+  $('#config-caption').textContent = view.name + ' / Renault 5 E-Tech'
+  $('#summary').textContent = view.description
+  document
+    .querySelectorAll<HTMLInputElement>('input[name=view]')
+    .forEach((input) => (input.checked = input.value === key))
 }
-document.querySelectorAll<HTMLInputElement>('input[name=module]').forEach(
-  (r) =>
-    (r.onchange = () => {
-      mode = r.value as typeof mode
-      configure()
-    }),
-)
-document.querySelectorAll<HTMLButtonElement>('[data-color]').forEach(
-  (b) =>
-    (b.onclick = () => {
-      color = b.dataset.color as typeof color
-      document
-        .querySelectorAll('[data-color]')
-        .forEach((x) => x.setAttribute('aria-pressed', String(x === b)))
-      configure()
-    }),
-)
-$('#rack').onchange = configure
-function range() {
-  const use = $<HTMLSelectElement>('#use-case').value
-  const list = (Object.keys(modules) as (keyof typeof modules)[]).filter(
-    (k) => use === 'all' || use === k,
-  )
+document
+  .querySelectorAll<HTMLInputElement>('input[name=view]')
+  .forEach((input) => (input.onchange = () => select(input.value as View)))
+$('#view-next').onclick = () => select(keys[(keys.indexOf(selected) + 1) % keys.length])
+function render() {
+  const filter = $<HTMLSelectElement>('#use-case').value
+  const visible = keys.filter((key) => filter === 'all' || filter === key)
   $('#range-cards').replaceChildren(
-    ...list.map((k) => {
-      const m = modules[k],
-        a = document.createElement('article')
-      a.innerHTML = `<img alt="BRIK ${m.name}四轮模块车概念"><h3>BRIK / ${m.name}</h3><p>${m.desc}</p><button type="button">探索这套布局 ↗</button>`
-      a.querySelector('img')!.src =
-        assets[k === 'family' ? 'sun' : k === 'studio' ? 'chalk' : 'blue'][k]
-      a.querySelector('button')!.onclick = () => {
-        mode = k
-        document
-          .querySelectorAll<HTMLInputElement>('input[name=module]')
-          .forEach((r) => (r.checked = r.value === k))
-        configure()
+    ...visible.map((key) => {
+      const view = views[key],
+        article = document.createElement('article')
+      const image = document.createElement('img'),
+        title = document.createElement('h3'),
+        paragraph = document.createElement('p'),
+        button = document.createElement('button')
+      image.src = view.src
+      image.alt = 'Renault 5 官方' + view.name + '摄影'
+      title.textContent = view.name
+      paragraph.textContent = view.description
+      button.textContent = '探索这个视角 ↗'
+      button.onclick = () => {
+        select(key)
         $('#configure').scrollIntoView({ behavior: 'smooth' })
       }
-      return a
+      article.append(image, title, paragraph, button)
+      return article
     }),
   )
-  $('#range-status').textContent = `${list.length} 种内部布局概念，均为四轮模块车。`
+  $('#range-status').textContent = visible.length + ' 个官方产品视角。'
 }
-$('#use-case').onchange = range
-range()
-configure()
-
+$('#use-case').onchange = render
+render()
 void announceReady('renault')
