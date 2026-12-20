@@ -2725,6 +2725,417 @@
     display: block;
   }
 }
+
+/* Design Atlas shell alignment. The canvas uses a quiet desktop rail and a
+   single workbench surface. Existing page controls remain unchanged inside it. */
+@layer layout {
+  .app-frame {
+    min-height: 100vh;
+    display: flex;
+    background: #f7f8fa;
+  }
+
+  .app-content {
+    min-width: 0;
+    min-height: 100vh;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .site-rail {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    width: 76px;
+    height: 100vh;
+    flex: 0 0 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding: 26px 14px;
+    border-right: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  .rail-mark {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--ink);
+    color: #fff;
+    font-family: var(--display);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+  }
+
+  .rail-mark:hover {
+    color: #fff;
+    background: #273341;
+  }
+
+  .rail-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .rail-nav > a,
+  .rail-repo {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: #788494;
+  }
+
+  .rail-nav > a:hover,
+  .rail-repo:hover {
+    color: var(--ink);
+    background: var(--subtle);
+  }
+
+  .rail-nav > a.active {
+    color: var(--blue);
+    background: var(--blue-soft);
+  }
+
+  .rail-nav > a > span:not(.nav-count),
+  .rail-repo > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .rail-nav .nav-count {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    min-width: 15px;
+    height: 15px;
+    padding: 0 3px;
+    border-radius: 8px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 9px;
+    line-height: 15px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .rail-spacer {
+    flex: 1;
+  }
+
+  .rail-repo {
+    margin-top: auto;
+  }
+
+  .site-header {
+    min-height: 82px;
+    padding: 20px 36px;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  .site-header .brand-symbol,
+  .site-header .brand-descriptor {
+    display: none;
+  }
+
+  .site-header .brand {
+    gap: 0;
+  }
+
+  .site-header .brand-name {
+    font-size: 21px;
+    letter-spacing: -0.7px;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header-favorites {
+    display: none;
+  }
+
+  .header-actions .button {
+    min-height: 42px;
+  }
+
+  .gallery-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 30px;
+    padding-top: 32px;
+    padding-bottom: 48px;
+  }
+
+  .desktop-filters {
+    position: sticky;
+    top: 24px;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+  }
+
+  .gallery-heading {
+    margin-bottom: 24px;
+  }
+
+  .gallery-heading .page-heading h1 {
+    font-size: 38px;
+  }
+
+  .collection-count {
+    align-self: flex-end;
+    gap: 7px;
+  }
+
+  .collection-count strong {
+    color: var(--ink);
+    font-size: 20px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .search-row {
+    gap: 10px;
+  }
+
+  .search-row .search-box {
+    min-height: 48px;
+  }
+
+  .search-row > .compare-entry {
+    display: none;
+  }
+
+  .gallery-controls {
+    margin-top: 13px;
+    border-bottom: 0;
+  }
+
+  .gallery-intro {
+    margin: 12px 0 17px;
+  }
+
+  .gallery-grid {
+    gap: 16px;
+  }
+
+  .style-card {
+    border-radius: 15px;
+  }
+
+  .card-content {
+    padding: 10px 15px 0;
+  }
+
+  .card-foot {
+    gap: 6px;
+  }
+
+  .github-copy-button {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 6px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 10px;
+  }
+
+  .github-copy-button:hover {
+    color: var(--blue);
+    background: var(--blue-soft);
+  }
+
+  .site-footer {
+    margin-top: auto;
+  }
+
+  .detail-layout {
+    grid-template-columns: minmax(0, 1fr) 286px;
+    gap: 22px;
+  }
+
+  .detail-rail section {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    margin-bottom: 14px;
+  }
+
+  .detail-rail .rail-disclaimer {
+    padding: 0 3px;
+    border: 0;
+    background: transparent;
+  }
+
+  .github-source-card .source-path {
+    padding: 10px 11px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--canvas);
+  }
+
+  .github-source-card .rail-actions {
+    flex-direction: row;
+  }
+
+  .github-source-card .rail-actions .button {
+    flex: 1;
+    padding-inline: 8px;
+  }
+}
+
+@layer responsive {
+  @media (max-width: 1250px) and (min-width: 761px) {
+    .gallery-layout {
+      grid-template-columns: 196px minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .detail-layout {
+      grid-template-columns: minmax(0, 1fr) 256px;
+      gap: 18px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .app-frame {
+      display: block;
+    }
+
+    .site-rail {
+      display: none;
+    }
+
+    .site-header {
+      min-height: 68px;
+      padding: 15px 20px;
+      gap: 12px;
+    }
+
+    .site-header .brand-symbol {
+      display: block;
+    }
+
+    .site-header .brand-descriptor {
+      display: none;
+    }
+
+    .site-header .brand-symbol {
+      width: 28px;
+      height: 28px;
+    }
+
+    .site-header .brand {
+      gap: 9px;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+
+    .site-header .brand-name {
+      font-size: 19px;
+    }
+
+    .header-actions {
+      gap: 5px;
+      margin-left: auto;
+    }
+
+    .header-actions .header-repo {
+      display: none;
+    }
+
+    .header-compare {
+      min-width: 42px;
+      width: 42px;
+      padding: 0;
+    }
+
+    .header-compare span:not(.button-count) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    .main-nav {
+      display: none;
+    }
+
+    .header-favorites {
+      display: inline-flex;
+      min-width: 42px;
+      width: 42px;
+      padding: 0;
+    }
+
+    .header-favorites span:not(.button-count) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    .gallery-layout {
+      padding-top: 27px;
+    }
+
+    .desktop-filters {
+      display: none;
+    }
+
+    .gallery-heading .page-heading h1 {
+      font-size: 30px;
+    }
+
+    .collection-count {
+      display: none;
+    }
+
+    .search-row > .compare-entry {
+      display: none;
+    }
+
+    .detail-rail section {
+      padding: 16px;
+    }
+
+    .github-source-card .rail-actions {
+      flex-direction: row;
+    }
+  }
+}
 @layer responsive {
   @media (max-width: 760px) {
     .preview-caption {

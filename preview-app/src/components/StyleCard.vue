@@ -13,7 +13,7 @@ defineProps<{
   favorite: boolean
   selected: boolean
 }>()
-defineEmits<{ favorite: [id: string]; compare: [id: string] }>()
+defineEmits<{ favorite: [id: string]; compare: [id: string]; github: [id: string] }>()
 </script>
 <template>
   <article class="style-card" :class="{ selected }" :data-style="style.id">
@@ -60,6 +60,12 @@ defineEmits<{ favorite: [id: string]; compare: [id: string] }>()
           ><span class="status-dot" />{{
             style.preview === 'ready' ? '已有示例' : '示例待制作'
           }}</span
+        ><button
+          class="github-copy-button"
+          :aria-label="`复制 ${style.name} 的 GitHub 链接`"
+          @click.stop="$emit('github', style.id)"
+        >
+          <Icon name="copy" :size="14" />GitHub</button
         ><a :href="sourceHref">阅读规范<Icon name="arrow" :size="15" /></a>
       </div>
     </div>

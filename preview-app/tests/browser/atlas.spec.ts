@@ -30,6 +30,36 @@ test('gallery, basis, URL restoration and document reader stay connected', async
   await page.goBack()
   await expect(page.locator('.markdown-body')).toBeVisible()
 })
+
+test('style cards and detail pages copy the exact GitHub source link', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: {
+        writeText: (value: string) => {
+          ;(window as unknown as { __copiedGithub?: string }).__copiedGithub = value
+          return Promise.resolve()
+        },
+      },
+    })
+  })
+  await page.goto('#/discover?q=tesla')
+  await page.getByRole('button', { name: '复制 Tesla 的 GitHub 链接', exact: true }).click()
+  await expect(page.locator('.toast')).toContainText('已复制 Tesla 的 GitHub 链接')
+  await expect
+    .poll(() =>
+      page.evaluate(() => (window as unknown as { __copiedGithub?: string }).__copiedGithub),
+    )
+    .toBe('https://github.com/xgblack/awesome-design-md/tree/main/design-md/tesla')
+
+  await page.getByRole('link', { name: '查看 Tesla 详情' }).click()
+  await page.getByRole('button', { name: '复制 GitHub 链接', exact: true }).first().click()
+  await expect(page.locator('.toast')).toContainText('已复制 Tesla 的 GitHub 链接')
+  await expect(page.locator('.github-source-card a')).toHaveAttribute(
+    'href',
+    'https://github.com/xgblack/awesome-design-md/tree/main/design-md/tesla',
+  )
+})
 test('basis applies directly on desktop and remains a cancellable draft on phones', async ({
   page,
 }, info) => {

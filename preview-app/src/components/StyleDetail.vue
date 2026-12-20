@@ -6,6 +6,7 @@ import { labelFor, facetTitles, visualKeys } from '../data/facets.ts'
 import { documentUrl } from '../documents.ts'
 import { copyText, fetchDocument } from '../lib/documents.ts'
 import type { StyleEntry } from '../types.ts'
+import { githubStyleUrl } from '../lib/github.ts'
 const props = defineProps<{
   style: StyleEntry
   tab: 'preview' | 'spec'
@@ -18,6 +19,7 @@ const props = defineProps<{
 const emit = defineEmits<{
   favorite: [id: string]
   compare: [id: string]
+  github: [id: string]
   tab: [tab: 'preview' | 'spec']
   mode: [mode: 'read' | 'raw']
   viewport: [viewport: 'desktop' | 'mobile']
@@ -116,6 +118,8 @@ async function getSource(action: 'copy' | 'download') {
           @click="emit('favorite', style.id)"
         >
           <Icon name="bookmark" :size="17" />{{ favorite ? '已收藏' : '收藏风格' }}</button
+        ><button class="button github-button" @click="emit('github', style.id)">
+          <Icon name="copy" :size="16" />复制 GitHub 链接</button
         ><button
           class="button"
           :class="{ 'is-active': selected }"
@@ -382,6 +386,21 @@ async function getSource(action: 'copy' | 'download') {
               </p>
             </details>
           </details>
+        </section>
+        <section class="github-source-card">
+          <div class="rail-label">
+            <h2>GitHub 规范</h2>
+            <Icon name="external" :size="15" />
+          </div>
+          <p class="source-path">{{ githubStyleUrl(style.id) }}</p>
+          <div class="rail-actions">
+            <a class="button" :href="githubStyleUrl(style.id)" target="_blank" rel="noopener">
+              打开仓库<Icon name="external" :size="15" />
+            </a>
+            <button class="button primary" @click="emit('github', style.id)">
+              <Icon name="copy" :size="16" />复制链接
+            </button>
+          </div>
         </section>
         <section>
           <h2>原始规范</h2>
